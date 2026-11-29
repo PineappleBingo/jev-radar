@@ -1,43 +1,42 @@
-# 💹 금융·트레이딩 (257)
+# 💹 금융·트레이딩 (258)
 
 [← README](../README.md)
 
 | 리포 | ⭐ | 🍴 | 요약 | 태그 | 최근 푸시 |
 |---|---:|---:|---|---|---|
-| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 64875 | 11397 | An AI Hedge Fund Team | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +96](../README.md#legend "최근 7일 동안 별이 96개 늘었습니다") | 2026-11-09 |
-| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14034 | 2854 | 트레이더와 개발자를 위해 암호화폐, 주식, 외환의 리서치부터 백테스트와 실거래를 지원하는 자체 호스팅 AI 트레이딩 OS다.<br>README에 판단 지점 설명 없음<br>Python 전략 개발 및 백테스트뿐 아니라 에이전트 연동용 MCP, 자체 결제 및 정산 기능까지 결합한 올인원 스택을 제공한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +145](../README.md#legend "최근 7일 동안 별이 145개 늘었습니다") | 2026-11-27 |
+| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 64895 | 11397 | An AI Hedge Fund Team | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +100](../README.md#legend "최근 7일 동안 별이 100개 늘었습니다") | 2026-11-09 |
+| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14061 | 2866 | 트레이더와 개발자를 위해 암호화폐, 주식, 외환의 리서치부터 백테스트와 실거래를 지원하는 자체 호스팅 AI 트레이딩 OS다.<br>README에 판단 지점 설명 없음<br>Python 전략 개발 및 백테스트뿐 아니라 에이전트 연동용 MCP, 자체 결제 및 정산 기능까지 결합한 올인원 스택을 제공한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +161](../README.md#legend "최근 7일 동안 별이 161개 늘었습니다") | 2026-11-28 |
 | [imikerussell/beebots](https://github.com/imikerussell/beebots) | 341 | 149 | OKX 무기한 선물 시장에서 세 마리의 AI 봇이 모의 거래 경쟁을 벌이도록 설계한 시스템이다.<br>각 거래 봇의 매매와 관련된 판단을 내린다.<br>기본적으로 모의 거래로 작동하며 모든 주문이 코드로 작성된 위험 관리 계층을 거치도록 설계했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-05 |
-| [aowang-ai/jev-trade](https://github.com/aowang-ai/jev-trade) | 229 | 42 | Hyperliquid 오더북 데이터를 바탕으로 TypeSafe Jev를 호출해 암호화폐 5종의 매매 주문을 자동 집행하는 트레이딩 봇 및 대시보드다.<br>오더북 데이터를 기반으로 틱마다 포지션 방향(long 또는 short)과 실행 액션(open, close, hold)을 선택하도록 질의한다.<br>코인별 독립 지갑 구조를 적용하고, 진입 시 ALO 메이커 주문과 청산 시 IOC 테이커 주문을 분기하며 Bun과 Next 대시보드를 SSE로 연결했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") | 2026-11-12 |
+| [aowang-ai/jev-trade](https://github.com/aowang-ai/jev-trade) | 230 | 42 | Hyperliquid 오더북 데이터를 바탕으로 TypeSafe Jev를 호출해 암호화폐 5종의 매매 주문을 자동 집행하는 트레이딩 봇 및 대시보드다.<br>오더북 데이터를 기반으로 틱마다 포지션 방향(long 또는 short)과 실행 액션(open, close, hold)을 선택하도록 질의한다.<br>코인별 독립 지갑 구조를 적용하고, 진입 시 ALO 메이커 주문과 청산 시 IOC 테이커 주문을 분기하며 Bun과 Next 대시보드를 SSE로 연결했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") | 2026-11-12 |
 | [kyotofin/tax-doc-classifier](https://github.com/kyotofin/tax-doc-classifier) | 521 | 68 | Jev API를 활용하여 261종의 IRS 세무 서식 페이지를 식별하고 분류하는 문서 분류 도구다.<br>입력된 세무 문서 페이지가 261종의 IRS 서식 중 어떤 양식에 해당하는지 선택하도록 묻는다.<br>261개 서식에 걸쳐 100% 엄격한 정확도를 보이며 페이지당 약 0.001달러의 처리 비용을 제시한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") | 2026-09-29 |
 | [brainstormity/Jev-X-Sentiment-Analysis](https://github.com/brainstormity/Jev-X-Sentiment-Analysis) | 237 | 47 | 실시간 암호화폐 시장 지표와 트위터 여론을 수집·통계 분석하여 매매 의사결정 카드를 생성해 주는 터미널 애플리케이션이다.<br>실시간 시장 지표와 트윗 요약 데이터를 바탕으로 매매 액션(Choice), 감성 스펙트럼(Score), 숏 스퀴즈 위험 확률(Noul), 촉매 중요도(Score)를 판단시킨다.<br>트위터 API 비용을 줄이기 위해 SQLite 기반 조기 종료 중복 제거 파이프라인을 거친 후 정제된 대표 트윗과 통계치만 Jev에게 전달해 추론 비용과 지연 시간을 낮췄다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-10-21 |
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 123944 | 23723 | TradingAgents: Towards Agentic Finance Research | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +645](../README.md#legend "최근 7일 동안 별이 645개 늘었습니다") | 2026-11-25 |
-| [jarrodwatts/jev-trader](https://github.com/jarrodwatts/jev-trader) | 3159 | 599 | Monad 블록체인 상의 Kuru MON-USDC 오더북을 감시하여 매 블록마다 Jev 모델의 예측에 맞춰 post-only 지정가 주문을 갱신하는 트레이딩 봇이다.<br>지정된 블록 구간(기본 100블록, 약 30초) 동안의 가격 변동 방향에 대해 buy 또는 sell 중 하나를 선택하도록 판단시킨다.<br>약 300ms의 블록 주기에 맞추기 위해 RPC 호출을 2회로 최소화하고 기존 주문 취소와 신규 주문을 batchUpdate 단일 트랜잭션으로 처리한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") [🔥 +14](../README.md#legend "최근 7일 동안 별이 14개 늘었습니다") | 2026-10-13 |
-| [zadescoxp/calibrain-harness](https://github.com/zadescoxp/calibrain-harness) | 584 | 114 | 가상자산 무기한 선물 시장에서 빠른 분류 모델의 예측 성능을 포워드 테스팅하고 모의 거래하는 도구다.<br>봉 마감마다 향후 특정 시간 안에 상하방 목표 수익률 중 어디에 먼저 도달할지 확률을 묻는다.<br>실제 시장 발생 빈도와 모델 예측 확률을 혼합 보정하며 모델별 예측 결과와 거래 손익을 분리해 검증한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +127](../README.md#legend "최근 7일 동안 별이 127개 늘었습니다") | 2026-11-23 |
-| [FelixZhang028/Prismind](https://github.com/FelixZhang028/Prismind) | 146 | 0 | 镜思 Prismind：A 股数据研究工作台（数据、回测、因子研究、事件研究与 AI 辅助解读，只描述数据，不构成投资建议） | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +46](../README.md#legend "최근 7일 동안 별이 46개 늘었습니다") | 2026-11-26 |
-| [initial-d/ml-quant-trading](https://github.com/initial-d/ml-quant-trading) | 114 | 41 | PyTorch를 기반으로 213개 팩터 계산부터 포트폴리오 최적화와 백테스트까지 한 번에 수행하는 퀀트 연구용 파이프라인이다.<br>파이프라인 상태를 바탕으로 정형화된 포트폴리오 의도나 투자 결정을 내리도록 묻는다.<br>상하한가처럼 거래가 불가능한 시점의 데이터를 롤링 윈도 계산 전에 미리 마스킹하여 신호 왜곡을 방지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [BijectiveLabs/bitra](https://github.com/BijectiveLabs/bitra) | 51 | 13 | 퀀트 투자자가 자동 매매 환경에서 언어 모델의 제안을 검증하고 주문을 집행할 때 쓰는 트레이딩 프레임워크다.<br>README에 판단 지점 설명이 없다.<br>모델은 시장 의견 제안만 맡고 수치 계산이나 비용 산정, 포지션 크기 결정은 고정된 규칙 체계가 직접 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [irfndi/prism-liquidity-agent](https://github.com/irfndi/prism-liquidity-agent) | 136 | 21 | Solana의 Meteora DLMM 유동성 풀 상태를 주기적으로 감시하고 포지션 리밸런싱과 진입·청산을 자동 수행하는 자율 LP 에이전트다.<br>README에 판단 지점 설명 없음<br>sqlite-vec 기반 벡터 메모리로 과거 손익 이력을 축적해 자가 개선하며 0~1 거래량 진위 점수와 위험 게이트로 온체인 실행을 차단한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [zadescoxp/Jev-Trades](https://github.com/zadescoxp/Jev-Trades) | 81 | 27 | Trading bot with the all new TypeSafe AI's first system one model named as Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +5](../README.md#legend "최근 7일 동안 별이 5개 늘었습니다") | 2026-09-25 |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124058 | 23735 | TradingAgents: Towards Agentic Finance Research | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +666](../README.md#legend "최근 7일 동안 별이 666개 늘었습니다") | 2026-11-25 |
+| [jarrodwatts/jev-trader](https://github.com/jarrodwatts/jev-trader) | 3163 | 599 | Monad 블록체인 상의 Kuru MON-USDC 오더북을 감시하여 매 블록마다 Jev 모델의 예측에 맞춰 post-only 지정가 주문을 갱신하는 트레이딩 봇이다.<br>지정된 블록 구간(기본 100블록, 약 30초) 동안의 가격 변동 방향에 대해 buy 또는 sell 중 하나를 선택하도록 판단시킨다.<br>약 300ms의 블록 주기에 맞추기 위해 RPC 호출을 2회로 최소화하고 기존 주문 취소와 신규 주문을 batchUpdate 단일 트랜잭션으로 처리한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") [🔥 +17](../README.md#legend "최근 7일 동안 별이 17개 늘었습니다") | 2026-10-13 |
+| [zadescoxp/calibrain-harness](https://github.com/zadescoxp/calibrain-harness) | 586 | 116 | 가상자산 무기한 선물 시장에서 빠른 분류 모델의 예측 성능을 포워드 테스팅하고 모의 거래하는 도구다.<br>봉 마감마다 향후 특정 시간 안에 상하방 목표 수익률 중 어디에 먼저 도달할지 확률을 묻는다.<br>실제 시장 발생 빈도와 모델 예측 확률을 혼합 보정하며 모델별 예측 결과와 거래 손익을 분리해 검증한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +108](../README.md#legend "최근 7일 동안 별이 108개 늘었습니다") | 2026-11-23 |
+| [FelixZhang028/Prismind](https://github.com/FelixZhang028/Prismind) | 169 | 0 | 镜思 Prismind：A 股数据研究工作台（数据、回测、因子研究、事件研究与 AI 辅助解读，只描述数据，不构成投资建议） | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +69](../README.md#legend "최근 7일 동안 별이 69개 늘었습니다") | 2026-11-26 |
+| [initial-d/ml-quant-trading](https://github.com/initial-d/ml-quant-trading) | 116 | 41 | PyTorch를 기반으로 213개 팩터 계산부터 포트폴리오 최적화와 백테스트까지 한 번에 수행하는 퀀트 연구용 파이프라인이다.<br>파이프라인 상태를 바탕으로 정형화된 포트폴리오 의도나 투자 결정을 내리도록 묻는다.<br>상하한가처럼 거래가 불가능한 시점의 데이터를 롤링 윈도 계산 전에 미리 마스킹하여 신호 왜곡을 방지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [BijectiveLabs/bitra](https://github.com/BijectiveLabs/bitra) | 53 | 14 | 퀀트 투자자가 자동 매매 환경에서 언어 모델의 제안을 검증하고 주문을 집행할 때 쓰는 트레이딩 프레임워크다.<br>README에 판단 지점 설명이 없다.<br>모델은 시장 의견 제안만 맡고 수치 계산이나 비용 산정, 포지션 크기 결정은 고정된 규칙 체계가 직접 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +6](../README.md#legend "최근 7일 동안 별이 6개 늘었습니다") | 2026-11-28 |
+| [irfndi/prism-liquidity-agent](https://github.com/irfndi/prism-liquidity-agent) | 136 | 21 | Solana의 Meteora DLMM 유동성 풀 상태를 주기적으로 감시하고 포지션 리밸런싱과 진입·청산을 자동 수행하는 자율 LP 에이전트다.<br>README에 판단 지점 설명 없음<br>sqlite-vec 기반 벡터 메모리로 과거 손익 이력을 축적해 자가 개선하며 0~1 거래량 진위 점수와 위험 게이트로 온체인 실행을 차단한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [zadescoxp/Jev-Trades](https://github.com/zadescoxp/Jev-Trades) | 83 | 27 | Trading bot with the all new TypeSafe AI's first system one model named as Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +6](../README.md#legend "최근 7일 동안 별이 6개 늘었습니다") | 2026-09-25 |
 | [arimanyus/warrenduffer](https://github.com/arimanyus/warrenduffer) | 104 | 29 | AI-driven intraday trading bot for Indian stocks. Jev ranks the Nifty 50 every 15s; code sizes each trade and places the stop; orders go live through Zerodha Kite or Kotak Neo. Day replay, kill switch, daily loss halt, terminal dashboard. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
 | [myc0576/SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) | 26 | 1 | 트레이더와 에이전트가 실행 권한 없이 매매 기록과 증거를 검토하고 재현 가능한 아티팩트로 보관하는 로컬 기반 저널링 하네스다.<br>매매 복기, 기업 공시, 산업 뉴스, 거시 정책 텍스트를 바탕으로 사실 부합 여부와 영향도를 choice, score, noul 형식으로 판정한다.<br>주문 권한을 차단한 읽기 전용 구조이며, 산술 계산과 시점 경계 검증은 파이썬이 강제하고 Jev는 구조화된 판단 레이어로만 활용된다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [finanze/finanze](https://github.com/finanze/finanze) | 86 | 16 | Self-hosted personal finance, net worth and expense tracker. Aggregate banks, investments, crypto &amp; real estate. Privacy-first. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
+| [finanze/finanze](https://github.com/finanze/finanze) | 86 | 16 | Self-hosted personal finance, net worth and expense tracker. Aggregate banks, investments, crypto &amp; real estate. Privacy-first. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [buberlo/jev-trader](https://github.com/buberlo/jev-trader) | 51 | 10 | TypeSafe Jev 모델의 실시간 시장 판단과 코드 기반 리스크 규칙을 결합한 24시간 마켓 메이킹 트레이딩 시스템이다.<br>시장 상태 스냅샷을 바탕으로 시장 국면, 가격 방향, 독성 흐름 여부, 유동성 스트레스, 호가 환경, 재고 압박의 6가지 항목을 판단하게 한다.<br>계산과 엄격한 리스크 거부권은 코드로 처리하고, 모델 지연이나 장애 발생 시 주문을 줄이거나 멈추는 단계적 폴백 사다리를 갖췄다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-19 |
 | [ruyianry/JevGym](https://github.com/ruyianry/JevGym) | 97 | 1 | JevGym is an open-source platform designed to benchmark and facilitate better probabilistic estimation in Jev-alike models | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
 | [VGabriel45/polymarket-btc5m-jev-trading](https://github.com/VGabriel45/polymarket-btc5m-jev-trading) | 47 | 19 | Polymarket의 5분 단위 비트코인 등락 예측 시장에서 실시간 데이터를 감시하고 거래 결정을 내리는 터미널 기반 자동매매 봇이다.<br>5분 동안 비트코인 가격이 시작가 대비 상승할지 하락할지와 이에 대한 확신도 및 확률을 판단하게 한다.<br>시뮬레이션 모드 외에 폴리곤 지갑을 연동한 실제 주문을 지원하며 Ink 기반 터미널 UI로 거래 상태를 보여준다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [unicodeveloper/jevocks](https://github.com/unicodeveloper/jevocks) | 52 | 14 | Everyday Stocks Status with Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-18 |
 | [davidalmeida90/glassbench](https://github.com/davidalmeida90/glassbench) | 48 | 15 | Connect and benchmark finance agent systems in one open-source platform, then trade on them. TradingAgents and AI Hedge Fund today, your own system through one adapter: a live front end for every agent, a database of every run, LLM and framework benchmarks, backtests, Interactive Brokers paper trading. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
-| [daviddme/tradingview-indicator-search-mcp-server](https://github.com/daviddme/tradingview-indicator-search-mcp-server) | 143 | 50 | 트레이딩뷰의 공개 지표 및 전략 라이브러리를 검색하고 Pine Script 소스 코드를 조회할 수 있도록 지원하는 AI 에이전트용 MCP 서버다.<br>README에 판단 지점 설명 없음<br>Node.js 22.5의 내장 node:sqlite를 사용해 로컬 코퍼스를 구축하여 Pine 코드 내부 검색을 지원하며 별도 계정이나 API 키가 필요 없다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-07-25 |
+| [daviddme/tradingview-indicator-search-mcp-server](https://github.com/daviddme/tradingview-indicator-search-mcp-server) | 144 | 50 | 트레이딩뷰의 공개 지표 및 전략 라이브러리를 검색하고 Pine Script 소스 코드를 조회할 수 있도록 지원하는 AI 에이전트용 MCP 서버다.<br>README에 판단 지점 설명 없음<br>Node.js 22.5의 내장 node:sqlite를 사용해 로컬 코퍼스를 구축하여 Pine 코드 내부 검색을 지원하며 별도 계정이나 API 키가 필요 없다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-07-25 |
 | [frankda/jev-poly-crypto-demo](https://github.com/frankda/jev-poly-crypto-demo) | 42 | 13 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
 | [aabrole/claude-trading-desk](https://github.com/aabrole/claude-trading-desk) | 40 | 26 | Build, honestly backtest, paper trade and self-host algorithmic trading bots with Claude Code. Free stack end to end. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
-| [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) | 14 | 3 | Backtest Jev (TypeSafe) as a BUY/SELL/HOLD trader on NQ L10 order-book data | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) | 14 | 4 | Backtest Jev (TypeSafe) as a BUY/SELL/HOLD trader on NQ L10 order-book data | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [probstreetlabs/probstreet](https://github.com/probstreetlabs/probstreet) | 23 | 2 | A paper trading prediction market platform where users trade on the outcome of real-world events. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-18 |
 | [bl888m/jev-bot](https://github.com/bl888m/jev-bot) | 19 | 7 | JEV-powered market decision bot for stocks, crypto and memes. State in, BUY/SELL/HOLD/AVOID out, paper by default | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
 | [sosopop/jev_stock](https://github.com/sosopop/jev_stock) | 18 | 5 | An experimental JEV-powered framework for forecasting short-term stock price direction from structured market data. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-17 |
 | [johnamcruz/algoTraderBot](https://github.com/johnamcruz/algoTraderBot) | 11 | 8 | TopstepX 선물 시장에서 AI가 선별한 진입 신호와 강화학습 기반 추적 손절로 3분봉 자동매매를 수행하는 봇이다.<br>시장 지표와 전략 신호 전체를 종합하여 현재 포지션이 없을 때 매수·매도·관망 중 무엇을 취할지 결정한다.<br>다양한 매매 전략의 신호와 시장 맥락을 모아 외부 추론 모델에 단일 진입 판단을 맡길 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
 | [ninthmonee/thesisflow](https://github.com/ninthmonee/thesisflow) | 8 | 0 | 研衡 · ThesisFlow：基于 TradingAgents 扩展的个人智能投研与决策工作台，融合行情观察、证据研究、投资纪律与跟踪复盘。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
-| [glamboyosa/docket](https://github.com/glamboyosa/docket) | 7 | 0 | A Go TUI that uses Jev to classify documents, assess sensitivity and urgency, and determine whether action is required. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Yakou207/Vibe-Trading](https://github.com/Yakou207/Vibe-Trading) | 5 | 0 | Audit-first, point-in-time A-share (CSI 300) quant research desk — leak-proof backtesting, hash-chained paper evidence, pixel-office dashboard &amp; LLM decision judge. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [MojoAI-King/jev-paper-trader](https://github.com/MojoAI-King/jev-paper-trader) | 3 | 1 | Polymarket과 Kalshi의 공개 시장 데이터를 활용해 10만 달러의 가상 자금으로 모의 베팅을 진행하는 실험 프로젝트다.<br>시장 해결 규칙의 명확성, 판단 정보의 충분성, 결과의 기결정 여부와 함께 YES 및 NO 결과 확률을 질문한다.<br>Claude가 조사한 사실 데이터에서 가격 관련 정보를 제거한 뒤 Jev에게 전달해 시장 가격보다 우수한 예측 확률을 내는지 실험한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [MojoAI-King/jev-paper-trader](https://github.com/MojoAI-King/jev-paper-trader) | 3 | 1 | Polymarket과 Kalshi의 공개 시장 데이터를 활용해 10만 달러의 가상 자금으로 모의 베팅을 진행하는 실험 프로젝트다.<br>시장 해결 규칙의 명확성, 판단 정보의 충분성, 결과의 기결정 여부와 함께 YES 및 NO 결과 확률을 질문한다.<br>Claude가 조사한 사실 데이터에서 가격 관련 정보를 제거한 뒤 Jev에게 전달해 시장 가격보다 우수한 예측 확률을 내는지 실험한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [a3165458/ai-trading](https://github.com/a3165458/ai-trading) | 14 | 4 | JEV/this-that decision loop for Lighter.xyz BTC and ETH perps with a BUY/SELL web blotter | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
 | [0xtrou/yggdrasight](https://github.com/0xtrou/yggdrasight) | 2 | 0 | 암호화폐 자산의 시장 데이터와 프로젝트 정보를 다각도로 분석해 심층적인 투자 인사이트를 제공하는 리서치 트레이딩 터미널이다.<br>프로젝트 특성과 내러티브를 Noul과 Score로 평가하고, 분석가별 매수·매도·중립 포지션 및 최종 카테고리를 Choice로 판단한다.<br>여러 Docker 에이전트 대신 TypeSafe 요청을 배치로 묶어 수십 개의 정형화된 확률 판단을 빠르게 처리하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [pumpdude/predict-kairos-extension](https://github.com/pumpdude/predict-kairos-extension) | 2 | 0 | predict.fun 예측 시장 페이지에 플로팅 위젯을 띄워 사건 확률 분포와 가격 괴리를 보여주는 크롬 확장 프로그램이다.<br>다자택일 시장은 choice 모드로, 독립형 하위 시장은 noul 모드로 사건 발생 확률을 판단하게 한다.<br>Kairos와 typesafe/jev-1.14 모델의 결과를 나란히 비교할 수 있고 정산 규칙과 최신 뉴스를 반영해 확률을 다시 계산한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
@@ -46,41 +45,43 @@
 | [zadescoxp/Bob-Trades](https://github.com/zadescoxp/Bob-Trades) | 8 | 4 | Bob Trades is an AI automated trading system, that let's you trade on crypto currencies with AI agents | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
 | [IslamBaraka90/jev-typesafe-real-financial-use-cases](https://github.com/IslamBaraka90/jev-typesafe-real-financial-use-cases) | 5 | 1 | 금융 원장, 사기 탐지, 포트폴리오 관리 등 실제 금융 업무에 쓰이는 의사결정 모델의 판단 결과를 비교하고 벤치마크하는 도구다.<br>원장 거래, 주문 내역, 사기 여부, 포트폴리오 상태에 대해 선택지 고르기, 루브릭 점수 매기기, 예/아니오 판별을 묻는다.<br>사전 기록된 응답 파일로 오프라인에서 재현할 수 있고, 일봉 캔들 데이터 기반 트레이딩 백테스트와 정답 레이블 대조 평가를 함께 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [abozaralizadeh/trAIde](https://github.com/abozaralizadeh/trAIde) | 3 | 0 | GenAI Trader: an autonomous multi-agent AI crypto trader on Azure OpenAI and KuCoin, with risk management, backtesting and a Telegram supervisor agent.GenAI Trader | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
-| [whitestar224/market-hot-dashboard](https://github.com/whitestar224/market-hot-dashboard) | 3 | 0 | 星云社 - Cross-market crypto and stock hot ranking dashboard with RSS, X KOL tracking, AI insights, Docker and Electron support. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [whitestar224/market-hot-dashboard](https://github.com/whitestar224/market-hot-dashboard) | 3 | 1 | 星云社 - Cross-market crypto and stock hot ranking dashboard with RSS, X KOL tracking, AI insights, Docker and Electron support. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [zhugeliang7512-eng/factorlab](https://github.com/zhugeliang7512-eng/factorlab) | 3 | 1 | FactorLab · 高端制造与尖端科技行业配置研究工作台｜完整源码、交互 demo 与问题反馈 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [aabrur/trading-agent-mpu-gandring](https://github.com/aabrur/trading-agent-mpu-gandring) | 9 | 3 | Seven AI trading agents with their own model keys argue, fight, and vote OPEN LONG / SHORT / CLOSE / HOLD in a live virtual office. Paper trading only. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [glamboyosa/docket](https://github.com/glamboyosa/docket) | 7 | 0 | A Go TUI that uses Jev to classify documents, assess sensitivity and urgency, and determine whether action is required. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [BenCully/parlay-slate](https://github.com/BenCully/parlay-slate) | 1 | 0 | 여러 스포츠 리그의 배당률과 부상 보고서를 바탕으로 유력한 팔레이 베팅 조합을 터미널에서 찾아 주는 도구다.<br>어느 팀이 승리할 가능성이 매우 높은지 재순위화하고, 부상 보고서 브리프가 해당 팀의 승리를 충분한 확신도로 뒷받침하는지 판단한다.<br>The Odds API 배당률과 ESPN 공개 부상 정보를 취합해 승률 60% 이상인 경기만 추린 뒤 로컬에 슬레이트를 저장해 재조회한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [brunohart/agent-commerce](https://github.com/brunohart/agent-commerce) | 1 | 0 | 인간을 대신해 결제하는 에이전트의 구매 행위가 원래 의도와 위임 권한에 부합하는지 실시간 결제 경로에서 판별하는 게이트웨이 파이프라인 실험 프로젝트다.<br>구매 요청이 카드 소유자의 승인 없이 이뤄졌는지, 구매 품목이 위임 목적을 벗어났는지를 각각 noul 확률 질문으로 Jev에게 묻는다.<br>결제 한도나 서명 같은 규칙 검사는 코드로 먼저 처리하고 의도 판단만 Jev의 확률 값으로 넘겨 기댓값 기반으로 승인 여부를 계산한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [thechristoalex/contextcon](https://github.com/thechristoalex/contextcon) | 1 | 0 | 인도 물류 기업을 위해 공급업체 검증과 송장 중복 지불 방지 및 사기 탐지를 자동화하는 지급 계정 관리 시스템이다.<br>이메일이나 문서에서 계좌 변경 요구나 압박, 기밀 유지 요구, 자동 검토기 우회 시도 같은 사회공학적 사기 정황이 있는지 판단한다.<br>외부 라이브러리 없이 파이썬 표준 라이브러리만으로 119개 오프라인 테스트와 멱등성 보장 결제 파이프라인을 구현했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
 | [kingabzpro/beatspy](https://github.com/kingabzpro/beatspy) | 2 | 0 | Reproducible AI trading benchmark: five agents, frozen 2025/2026 market data, replayable results, and a cost-aware dashboard. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [NeoNix-Lab/quant-platform](https://github.com/NeoNix-Lab/quant-platform) | 2 | 1 | Deterministic, event-driven quantitative trading &amp; research platform with causal ML/RL pipelines, temporal guarantees, and double-entry accounting. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [pyxl-dev/jev-router](https://github.com/pyxl-dev/jev-router) | 2 | 1 | Mod Claude Code : Jev (TypeSafe, via OpenRouter) choisit l'effort de raisonnement de chaque message, avec bandeau pour épingler un effort | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [qts2218346424-cyber/aether-quant-studio](https://github.com/qts2218346424-cyber/aether-quant-studio) | 2 | 0 | ⚡ Aether Quant Studio · 苍穹量枢 — 个人量化玩具与币安永续合约多策略智能终端（五级风控沙盒 · System-One 直觉门禁 · 模块化看盘终端 · 策略回测自进化 · Obsidian 双链大脑） | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [zzsong1023/jev-market-reflex](https://github.com/zzsong1023/jev-market-reflex) | 6 | 1 | Fast typed AI decisions on live crypto markets using TypeSafe AI Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-19 |
 | [xuboboo/ashare-trader](https://github.com/xuboboo/ashare-trader) | 5 | 1 | 基于 Jev 的 A 股 T+1 决策台：盘前预选 + 交易时段全程决策 + 本地概率模型 + 严格成本回测 + QMT 桥接（默认不下单）。1 万本金影子盘记录中；策略未证实正期望（README 有全部数据）。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
 | [zadescoxp/kadeconsole](https://github.com/zadescoxp/kadeconsole) | 5 | 1 | Kade console is a bloomberg terminal type of analytical tool.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
+| [dpble/kalble](https://github.com/dpble/kalble) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [EthanAlgoX/jev-trading](https://github.com/EthanAlgoX/jev-trading) | 4 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [aliuppal/trading-bot](https://github.com/aliuppal/trading-bot) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [daniel3606/Orbit_MHacks26](https://github.com/daniel3606/Orbit_MHacks26) | 1 | 0 | Mhacks - Fintech track | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
-| [dpble/kalble](https://github.com/dpble/kalble) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [gunzero5158/zenith-quant](https://github.com/gunzero5158/zenith-quant) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [kalambyryura/ai-trading-arena](https://github.com/kalambyryura/ai-trading-arena) | 1 | 0 | Can AI agents build a profitable crypto trading bot? A 7-week real-money experiment on OKX perpetual futures by three AI agent teams (OpenAI Codex with GPT agents, then Claude): thousands of strategy configurations tested, fees were 24x the gross result, no edge found. Code, strategies, method and lessons. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
-| [leo-bone/vigil](https://github.com/leo-bone/vigil) | 1 | 0 | AI 决策账本与熔断内核：让每一个 agent 的决定都可拦截、可追溯、可校准 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
+| [leo-bone/vigil](https://github.com/leo-bone/vigil) | 1 | 0 | AI 决策账本与熔断内核：让每一个 agent 的决定都可拦截、可追溯、可校准 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Mikodesteam/outrider](https://github.com/Mikodesteam/outrider) | 1 | 0 | Memecoin research desk source code (Node.js): token scoring, paper/alert/live modes, drawdown protections, journal and AI market briefings for Solana pump.fun, with optional Hyperliquid perps. Showcase repo; full source code at store.mikodes.com | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [modelflare-ai/ai-hedge-fund](https://github.com/modelflare-ai/ai-hedge-fund) | 1 | 0 | An AI Hedge Fund Team · Modelflare Edition: one API key for GPT, Claude, Gemini &amp; Grok | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [oblomovunleashed/Cockpit-G2](https://github.com/oblomovunleashed/Cockpit-G2) | 1 | 0 | The Control Centre for your second Brain | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [ofrades/bursa](https://github.com/ofrades/bursa) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [tbdavid2019/stock-underdog-ml](https://github.com/tbdavid2019/stock-underdog-ml) | 1 | 1 | 股市潛力股計算機器學習 https://stockdata.david888.com | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
+| [themusebook/clawd-jev-trading-machine](https://github.com/themusebook/clawd-jev-trading-machine) | 1 | 0 | clawd-JEV-trading machine: JEV-on-Solana paper trader. TypeSafe jev-latest brain, dynamic action space, CoinGecko regime + Supermemory memory, Jupiter/DFlow venues. Dry-run only. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [vicfei/awesome-ai-quant](https://github.com/vicfei/awesome-ai-quant) | 1 | 2 | The bridge from AI engineering to quantitative finance: trading agents, factor mining with LLMs, decision models in markets, tabular FMs for finance — with the AI-native perspective. 量化金融 × AI Agent. EN/中文. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [Eric-Zhou-0302/jev-A-share-trader](https://github.com/Eric-Zhou-0302/jev-A-share-trader) | 3 | 1 | A Jev-powered technical analysis workspace for China A-shares, supporting AKShare/Tushare, market scans, and Buy/Hold/Sell assessments with time horizons and traceable evidence. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [Spykoninho/trading-bot-jev](https://github.com/Spykoninho/trading-bot-jev) | 3 | 0 | Crypto trading bot on Binance testnet using TypeSafe (Jev) to judge news | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-21 |
 | [magilliam27/sec-8k-filings-and-decision-models](https://github.com/magilliam27/sec-8k-filings-and-decision-models) | 1 | 1 | 미국 증권거래위원회 8-K 수시공시 데이터를 바탕으로 주가 단기 변동 신호를 분석하는 연구용 코드다.<br>각 8-K 공시 내용이 주주 관점에서 매우 나쁨부터 매우 좋음까지 5단계 척도 중 어디에 해당하는지 묻는다.<br>2만 6천 건이 넘는 공시를 저비용으로 평가해 2일 시장 초과 수익률과의 유의미한 순위 상관관계를 검증했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-18 |
+| [buckleson/auto-trade](https://github.com/buckleson/auto-trade) | 0 | 0 | buckleson/auto-trade는 빠른 분류 모델의 예측 성능을 가상 무기한 선물 시장에서 검증하고 모의 주문을 넣는 데스크톱 테스팅 도구다.<br>봉이 마감될 때마다 다음 2시간 동안 목표 수익률과 손절선 중 어느 쪽을 먼저 터치할지 확률을 묻는다.<br>Bybit 데모 및 테스트넷 환경만 지원하며 주문 실행 여부와 관계없이 모든 예측을 실제 시장 결과와 대조해 채점한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [Bwizrd/PitCrowd](https://github.com/Bwizrd/PitCrowd) | 0 | 0 | Rust와 Bevy 엔진으로 가상 거래소 플로어를 3D로 시각화해 시장 가격 반응과 모의 거래를 보여주는 오픈소스 프로젝트다.<br>모의 트레이더가 시장 지표나 흐름을 보고 매매 판단을 내리도록 Jev 분류기를 활용해 점수를 매긴다.<br>외부 API나 키 없이 합성 시장 데이터만으로 로컬 브라우저에서 동작하며 별도 로컬 중계 프록시로 Jev API 키를 보호한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [clamdown2020/jev-vs-opus-doc-classification](https://github.com/clamdown2020/jev-vs-opus-doc-classification) | 0 | 0 | 모기지 대출 관련 가상 문서를 Jev와 Claude Opus로 분류하고 속도와 비용을 비교하는 파이썬 PoC 도구다.<br>주어진 모기지 문서가 8개 카테고리 중 어디에 속하는지 choice 방식으로 묻는다.<br>정형화된 choice API를 호출해 일반 거대언어모델 대비 지연 시간과 비용을 크게 줄였으나 16개의 짧은 가상 문서로만 측정한 한계가 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [cpipi/fraud-triage-jev](https://github.com/cpipi/fraud-triage-jev) | 0 | 0 | 결제 사기 경보 분류 작업에서 TypeSafe Jev 모델과 GPT-4o-mini의 분류 성능을 비교하는 벤치마크 도구다.<br>사기 경보가 속한 5가지 사기 유형 중 하나를 choice로 고르고 결제 전 정지 검토 여부를 noul로 판단하게 한다.<br>PaySim 거래 데이터에 합성 생성 신호를 결합한 모의 경보 데이터셋을 기반으로 모델 정확도와 처리 지연 시간 및 비용을 측정했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [dronomyio/Hackathon_Cognee_Superlinked](https://github.com/dronomyio/Hackathon_Cognee_Superlinked) | 0 | 0 | 암호화폐 뉴스를 수집하고 Cognee 메모리와 Superlinked를 활용해 출처를 표기한 브리핑을 생성하는 Band 메신저 봇이다.<br>README에 판단 지점 설명이 없다.<br>최근 48시간 내 뉴스를 8개 출처에서 수집해 인용 유효성을 검사하고 Cognee 클라우드에 브리핑을 저장한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [helmar81/ndqvolatility](https://github.com/helmar81/ndqvolatility) | 0 | 0 | NVDA나 GOOGL 같은 주요 나스닥 종목의 변동성과 당일 차트를 한눈에 살피는 스벨트킷 기반 주식 대시보드다.<br>현재 주가, VWAP, 당일 변동폭, 변동성 지표를 바탕으로 종목별 매매 신호를 LONG, SHORT, NEUTRAL 가운데 하나로 판단한다.<br>야후 파이낸스 비공식 API를 거쳐 데이터를 가져오며 60분 봉을 합쳐 정규장 전용 4시간 봉을 직접 계산해 보여준다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
-| [jairoJimenezECI/aygo-proyecto-final](https://github.com/jairoJimenezECI/aygo-proyecto-final) | 0 | 0 | German Credit 데이터셋에서 라벨이 적은 콜드 스타트 시기에 전통 머신러닝 분류기와 Jev 모델의 성능과 비용을 비교 평가하는 실험 프레임워크다.<br>지원자 정보와 이전 상환 이력 예시를 바탕으로 해당 대출자가 대출금을 성실히 상환할 것인지 noul 판단을 요청한다.<br>평가 질문과 상태 텍스트의 SHA-256 해시를 사전 등록하여 데이터 조작을 방지하고 SQLite 기반 영구 캐시로 중복 호출 비용을 줄였다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [jairoJimenezECI/aygo-proyecto-final](https://github.com/jairoJimenezECI/aygo-proyecto-final) | 0 | 0 | German Credit 데이터셋에서 라벨이 적은 콜드 스타트 시기에 전통 머신러닝 분류기와 Jev 모델의 성능과 비용을 비교 평가하는 실험 프레임워크다.<br>지원자 정보와 이전 상환 이력 예시를 바탕으로 해당 대출자가 대출금을 성실히 상환할 것인지 noul 판단을 요청한다.<br>평가 질문과 상태 텍스트의 SHA-256 해시를 사전 등록하여 데이터 조작을 방지하고 SQLite 기반 영구 캐시로 중복 호출 비용을 줄였다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [javocruz/DevopsAssignment](https://github.com/javocruz/DevopsAssignment) | 0 | 0 | 예측 시장 데이터를 가져와 AI의 확률 추정치를 기반으로 모의 베팅을 진행하고 성과를 검증하는 모의 트레이딩 데스크다.<br>각 예측 시장의 사건이 실제로 발생할 확률과 신뢰도를 Jev에게 질문해 군중 예측과의 차이를 판단한다.<br>외부 API 키가 없어도 픽스처 데이터와 스텁으로 전체 파이프라인을 오프라인에서 실행할 수 있도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Jayvart09Sharma/Clearance](https://github.com/Jayvart09Sharma/Clearance) | 0 | 0 | 영수증이나 인보이스 문서를 읽고 사내 규정에 맞는지 검토해 승인 여부를 가려주는 경비 처리 시스템이다.<br>영수증이 한도를 넘겼는지, 어떤 지출 범주인지, 위험도가 얼마나 높은지 등 규정 검토에 필요한 7가지 질문을 판단하게 한다.<br>판단 작업은 결정 모델에 맡기고 생성형 LLM은 반려 사유 작성에만 한정해 비용과 지연 시간을 줄였다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [jsaurabh/financial-decision-models](https://github.com/jsaurabh/financial-decision-models) | 0 | 0 | 금융 업무와 법률 규정 준수에 쓰도록 Gemma 기반 모델을 텍스트 분류 전용 판단기로 개조한 프로젝트다.<br>은행 지원 의도 분류, 법률 조항 검토, AML 및 신용 정책 등 금융 업무 전반의 선택지 확률과 점수를 판단하게 한다.<br>텍스트 생성을 배제하고 한 번의 추론으로 후보군 확률을 계산하며, 후보 순서가 바뀌어도 일관된 결과를 내도록 스칼라 헤드를 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
@@ -90,7 +91,6 @@
 | [LaxRaj/venture-fix](https://github.com/LaxRaj/venture-fix) | 0 | 0 | 매출 발생 전 초기 벤처가 요구하는 기본 조건을 계산해 물리적 한계치와 비교하는 스크리닝 도구다.<br>벤처의 구매자·고통·공급·워크플로·접근성 5개 영역에 관한 15가지 질문을 choice 형식으로 판단하게 한다.<br>모델 판단은 산술 입력 변수 범위만 조정할 수 있고 최종 판정을 직접 결정하거나 뒤집지 못하도록 안전 규칙을 강제했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [MaahinVPanchal/darkhorse-trading](https://github.com/MaahinVPanchal/darkhorse-trading) | 0 | 0 | Darkhorse Trading은 10달러 소액으로 시작해 최대 손실 한도를 지키며 가상자산 모의 및 실전 거래를 수행하는 자동 트레이딩 데스크다.<br>정량 전략이 생성한 매수 신호를 실행하지 않고 건너뛸지(veto/skip) 여부를 AI 심판 레이어에 묻는다.<br>AI가 주문을 직접 집행하지 않고 거부권만 행사하며, 자산이 5달러에 도달하면 모든 포지션을 강제 청산하도록 설계되었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [mitran27/clean-ledger](https://github.com/mitran27/clean-ledger) | 0 | 1 | TEE 환경에서 거래 내역을 추적하고 의심 거래 보고서를 작성하며 조사 과정을 증명하는 자금 세탁 방지 에이전트 시스템이다.<br>거래 메모나 도구 실행 결과에 에이전트를 탈취하려는 프롬프트 주입 시도가 포함되어 있는지 판단한다.<br>모델 응답 서명 검증과 TEE 원격 증명, 두 모델의 합의 규칙을 결합해 다단계 에이전트 실행의 무결성을 보장한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
-| [nergisRahimzade/Vouch](https://github.com/nergisRahimzade/Vouch) | 0 | 0 | 독일의 행사 세무 처리를 자동화하여 공제 여부, 부가세, 임직원 과세 혜택을 판단하는 재무팀용 단일 에이전트 시스템이다.<br>README에 판단 지점 설명이 없다.<br>에이전트는 사실 수집과 작업 선택만 맡고 실제 세무 계산과 제어 검증은 결정론적인 코드로 분리해 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Ololadestephen/caveat](https://github.com/Ololadestephen/caveat) | 0 | 0 | 계약서 문서 속 지급 조건을 분석하고 현금 흐름 모델로 재정 건전성을 시험해 수정 제안서를 작성하는 도구다.<br>추출한 지급 조건이 원문과 맞는지 교차 검증하고 계약 기간 조항을 선택하거나 회신에 포함된 조건 변경이 단일한지 판단한다.<br>Box 파일 버전 변경 시 승인을 무효화하고 두 갈래 해석을 시뮬레이션해 최적의 역제안 조건을 병렬 탐색한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [ordepas/system1-fraud-interceptor-demo](https://github.com/ordepas/system1-fraud-interceptor-demo) | 0 | 0 | 가상 결제 트랜잭션을 대상으로 Jev와 Gemini를 병렬 실행해 사기 탐지 속도와 비용, 판단 결과를 비교하는 데모 애플리케이션이다.<br>트랜잭션에 대해 승인, 2차 인증 요청, 차단 중 하나의 조치와 사기 여부 확률을 판단하게 한다.<br>텍스트를 생성하지 않는 빠른 판단 모델과 상세 보고서를 작성하는 LLM을 병렬로 비교하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [ParhamNajarzadeh/wallex-agentic-trader](https://github.com/ParhamNajarzadeh/wallex-agentic-trader) | 0 | 0 | Wallex 거래소에서 현물 투자를 자동 수행하도록 만든 멀티에이전트 트레이딩 엔진이다.<br>시장 상황에 맞는 체제 분류와 다음 분석 단계 진행 여부 및 실행할 스킬 유형을 판단한다.<br>초고속 판단 엔진과 심층 분석용 언어모델을 분리해 불필요한 토큰 낭비와 응답 지연을 줄였다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
@@ -104,17 +104,19 @@
 | [Dimesio/typesafe-chess](https://github.com/Dimesio/typesafe-chess) | 2 | 0 | FUn little experiment with Typesafe AI Jev Model playing chess against stockfish :) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [itsadrianxv/jev-quant](https://github.com/itsadrianxv/jev-quant) | 2 | 0 | C++20 High Frequency Trading System using TypeSafe Jev to make decisions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [jevAgentDev/jev-polymarket-trading](https://github.com/jevAgentDev/jev-polymarket-trading) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
+| [NeoNix-Lab/quant-platform](https://github.com/NeoNix-Lab/quant-platform) | 2 | 1 | Deterministic, event-driven quantitative trading &amp; research platform with causal ML/RL pipelines, temporal guarantees, and double-entry accounting. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Waxmell114514/jev-trade](https://github.com/Waxmell114514/jev-trade) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
+| [mashmalol/jev-traderbot](https://github.com/mashmalol/jev-traderbot) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
+| [Polytutor-AI-Labs/polymarket-5min-btc-Jev-trading-bot](https://github.com/Polytutor-AI-Labs/polymarket-5min-btc-Jev-trading-bot) | 1 | 2 | Terminal agent for Polymarket BTC Up/Down 5-minute markets that asks the TypeSafe Jev model for UP/DOWN calls; dry-run by default, opt-in fill-or-kill live orders. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [adrianforsenmusic/btc_lab](https://github.com/adrianforsenmusic/btc_lab) | 0 | 0 | Paper-trading-labb för BTC med TypeSafe Jev — bara papper, ärliga mätningar | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [aikeluargalee-tech/jev-v8](https://github.com/aikeluargalee-tech/jev-v8) | 0 | 0 | Jev v8 Pure Decision-Support Terminal | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [alexandrecbb/previsor-finjev](https://github.com/alexandrecbb/previsor-finjev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [AnnKovalchuk/ai-agents](https://github.com/AnnKovalchuk/ai-agents) | 0 | 0 | Code for article "Closed to Evidence, Open to Commands: Language Models Stop Weighing Advice but Still Follow It" | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [araSalieri/stock-market-mcp](https://github.com/araSalieri/stock-market-mcp) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [cavack/NewW-terfallH](https://github.com/cavack/NewW-terfallH) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [cavack/WaterfallHunter](https://github.com/cavack/WaterfallHunter) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [CodeinScrubs/bourceir](https://github.com/CodeinScrubs/bourceir) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [cotnetavkhelidzed-code/jev_trade](https://github.com/cotnetavkhelidzed-code/jev_trade) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
-| [cynthia-git11/clawq-diary](https://github.com/cynthia-git11/clawq-diary) | 0 | 0 | 倩小虾日记 · FutureX Capital 张倩的 AI 投资判断日记（每篇带可证伪条件与对账）· ClawQ Chronicles — falsifiable AI investment calls, tracked in public | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [cynthia-git11/clawq-diary](https://github.com/cynthia-git11/clawq-diary) | 0 | 0 | 倩小虾日记 · FutureX Capital 张倩的 AI 投资判断日记（每篇带可证伪条件与对账）· ClawQ Chronicles — falsifiable AI investment calls, tracked in public | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [devsoniclk/jev-binance-futures](https://github.com/devsoniclk/jev-binance-futures) | 0 | 0 | Binance Futures automated trading engine — multi-timeframe VWAP strategies, dynamic stop-loss &amp; risk-adjusted position sizing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [devsoniclk/jev-trade-gate](https://github.com/devsoniclk/jev-trade-gate) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [Errr0rr404/jev-trader](https://github.com/Errr0rr404/jev-trader) | 0 | 0 | Local CLI and web desk. Robinhood Agentic MCP is the tape. TypeSafe Jev votes. Simulate by default. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
@@ -122,37 +124,36 @@
 | [gmogford/hiveglobal](https://github.com/gmogford/hiveglobal) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [iamvazghen/Ruben](https://github.com/iamvazghen/Ruben) | 0 | 0 | Self-hosted financial research agent: deterministic 0-100 investment grades on two horizons (1-3y and 20y+), 84 tools across ~66 exchanges, Telegram + terminal. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [ilGentEAcutoO/flagkan](https://github.com/ilGentEAcutoO/flagkan) | 0 | 1 | FlagKan - new-coin risk radar for Solana: red/yellow/green risk light from a LightGBM model on live Solami on-chain data, Jev AI scoring, every call graded in public | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [intikhab49/intikhab49](https://github.com/intikhab49/intikhab49) | 0 | 0 | Intikhab Azam: AI/ML engineer and systems architect. Voice AI agents, RAG and LLM evals, multi-tenant SaaS, and open-source developer tools for gov cloud, Make.com and Postgres. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [jaelee0409/easygongsi-architecture](https://github.com/jaelee0409/easygongsi-architecture) | 0 | 0 | Architecture write-up for EasyGongsi (쉬운공시): DART filing ingestion, alerts, billing, AI cost control, and known limitations. App code is private. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
-| [jazzpujols34/podsight](https://github.com/jazzpujols34/podsight) | 0 | 0 | PodSight 聲見 — podcast AI transcription + summarization pipeline (Python). Turns episodes into searchable transcripts and structured summaries. Powers podsight.tw. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [intikhab49/intikhab49](https://github.com/intikhab49/intikhab49) | 0 | 0 | Intikhab Azam: AI/ML engineer and systems architect. Voice AI agents, RAG and LLM evals, multi-tenant SaaS, and open-source developer tools for gov cloud, Make.com and Postgres. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [jazzpujols34/podsight](https://github.com/jazzpujols34/podsight) | 0 | 0 | PodSight 聲見 — podcast AI transcription + summarization pipeline (Python). Turns episodes into searchable transcripts and structured summaries. Powers podsight.tw. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [jvwalker-yahoo-com/grokbot](https://github.com/jvwalker-yahoo-com/grokbot) | 0 | 0 | 24/7 AI crypto trading desk (BTCUSDT &amp; ETHUSDT with ETH/BTC regime filter, deterministic risk gates, FastAPI + WebSocket terminal) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
-| [k-macao/001](https://github.com/k-macao/001) | 0 | 0 | AH  上水日报，分析、生成、新鲜度检验与微信推送的一体化 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [k-macao/001](https://github.com/k-macao/001) | 0 | 0 | AH  上水日报，分析、生成、新鲜度检验与微信推送的一体化 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [kaduitape/TraderTop](https://github.com/kaduitape/TraderTop) | 0 | 0 | sistema trader | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [kendallcoding202/btc-perp-desk](https://github.com/kendallcoding202/btc-perp-desk) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [kodie4004-coder/grok-desk-paper](https://github.com/kodie4004-coder/grok-desk-paper) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [kendallcoding202/btc-perp-desk](https://github.com/kendallcoding202/btc-perp-desk) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [kodie4004-coder/grok-desk-paper](https://github.com/kodie4004-coder/grok-desk-paper) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [lioncitydevops/jev-momentum-radar](https://github.com/lioncitydevops/jev-momentum-radar) | 0 | 0 | Jev Short-Term Momentum Radar &amp; Brent Crude Futures Curve Forecasting | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [lizhuojunx86/llm-memory-audit](https://github.com/lizhuojunx86/llm-memory-audit) | 0 | 1 | Pre-registered tests of whether language models remember how market events turned out | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [lizzystannah/jev](https://github.com/lizzystannah/jev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [MablishAdo/assetbook](https://github.com/MablishAdo/assetbook) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
-| [manangoesagain/news-pipeline](https://github.com/manangoesagain/news-pipeline) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [manangoesagain/news-pipeline](https://github.com/manangoesagain/news-pipeline) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Marko-AI-Dev/surety](https://github.com/Marko-AI-Dev/surety) | 0 | 0 | AI agents that can buy for your business and cannot steal from it. Escrow on the XRP Ledger. W3NODE 2026, testnet only. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [McKrispy/Hybrid-cascade-system](https://github.com/McKrispy/Hybrid-cascade-system) | 0 | 0 | Reproducible scripts and audited datasets for "Prior-Assisted Handoff, Cognitive Anchoring, and Dynamic Governance in Hybrid Probabilistic-Generative Cascades". | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
 | [NormanSisk/analyst-consortium](https://github.com/NormanSisk/analyst-consortium) | 0 | 0 | A team of AI analysts that reads public data on a stock, debates both sides and writes a rating with its reasons. Includes a local web page and a free stock picker. Built on TradingAgents by Tauric Research. A research tool, not financial advice. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [obekt/obekt-terminal](https://github.com/obekt/obekt-terminal) | 0 | 0 | ▚ Obekt Autonomous Trading Platform — a real AI agent trading live crypto capital, unattended: typed LLM decisions (Jev System-One), news/sentiment/macro context, code-enforced risk — plus a Bloomberg-style read-only terminal to watch every decision it makes. NOT financial advice — a pure experiment. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [obekt/obekt-terminal](https://github.com/obekt/obekt-terminal) | 0 | 0 | ▚ Obekt Autonomous Trading Platform — a real AI agent trading live crypto capital, unattended: typed LLM decisions (Jev System-One), news/sentiment/macro context, code-enforced risk — plus a Bloomberg-style read-only terminal to watch every decision it makes. NOT financial advice — a pure experiment. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [OrenRachamim/AlgoVision](https://github.com/OrenRachamim/AlgoVision) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [PATELMIHIR2715/sm](https://github.com/PATELMIHIR2715/sm) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [penipeni-ark/daily_stock_analysis](https://github.com/penipeni-ark/daily_stock_analysis) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [petchtany/smart-dca-ai-hedge-fund](https://github.com/petchtany/smart-dca-ai-hedge-fund) | 0 | 0 | Smart DCA &amp; Buy-the-Dip AI Chief Investment Officer Dashboard | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [PhiBao/slipnope](https://github.com/PhiBao/slipnope) | 0 | 0 | Overpay? Nope. A Uniswap v4 fair-price guard hook for tokenized stocks on Base (Base Stocks Maxxing — Programmable Stock Markets) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [PhiBao/weekend-copilot](https://github.com/PhiBao/weekend-copilot) | 0 | 0 | Portfolio-aware AI trading desk for Bitget rTokens — grades a trade against your book, measures 24/7 weekend drift, files hash-chained receipts (Bitget AI Base Camp S2) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [Primtis/ai-hedge-fund-paper](https://github.com/Primtis/ai-hedge-fund-paper) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Primtis/ai-hedge-fund-paper](https://github.com/Primtis/ai-hedge-fund-paper) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Richard-X46/data-workbench](https://github.com/Richard-X46/data-workbench) | 0 | 0 | Static reports built with Quarto | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [RichieLoco/RichieLoco](https://github.com/RichieLoco/RichieLoco) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [SamDhingra/FX-agents](https://github.com/SamDhingra/FX-agents) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [SamDhingra/FX-agents](https://github.com/SamDhingra/FX-agents) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [san-npm/copper-acorn](https://github.com/san-npm/copper-acorn) | 0 | 1 | Pixel-art alchemy shop prototype with crafting, NPC trading, quests and turn-based player duels. Built on NEAR testnet for Games With Real Economies. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [Sehyeogkim/LOTTEE_AX_Challenge](https://github.com/Sehyeogkim/LOTTEE_AX_Challenge) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [sleepyMS/MS-Mind](https://github.com/sleepyMS/MS-Mind) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [titchanonkm-alt/btc-bot-lab](https://github.com/titchanonkm-alt/btc-bot-lab) | 0 | 0 | Paper-trading lab: Jev AI vs simple rules on BTC, gold, USD/THB | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [titchanonkm-alt/btc-bot-lab](https://github.com/titchanonkm-alt/btc-bot-lab) | 0 | 0 | Paper-trading lab: Jev AI vs simple rules on BTC, gold, USD/THB | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [twahidin/scalper101](https://github.com/twahidin/scalper101) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [uddhavpandi/nexua-ai](https://github.com/uddhavpandi/nexua-ai) | 0 | 0 | end to end bussiness solutions and data analysis  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [Vickydha/ARISE](https://github.com/Vickydha/ARISE) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
@@ -170,7 +171,6 @@
 | [kingabzpro/StocksSignal](https://github.com/kingabzpro/StocksSignal) | 1 | 0 | AI-powered stock signals with Buy, Hold, Sell probabilities and severity scores using Olostep and TypeSafe Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [madmax983/thales](https://github.com/madmax983/thales) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [TheAbhishekIN/tbot](https://github.com/TheAbhishekIN/tbot) | 1 | 3 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-03 |
-| [themusebook/clawd-jev-trading-machine](https://github.com/themusebook/clawd-jev-trading-machine) | 1 | 0 | clawd-JEV-trading machine: JEV-on-Solana paper trader. TypeSafe jev-latest brain, dynamic action space, CoinGecko regime + Supermemory memory, Jupiter/DFlow venues. Dry-run only. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
 | [VenkateshReddy007/BaitTrace-YT](https://github.com/VenkateshReddy007/BaitTrace-YT) | 1 | 0 | Autonomous threat-intelligence sensor that detects scam-recruitment campaigns hiding in YouTube comment sections Telegram task scams, WhatsApp rating-job scams, and crypto/colour-prediction bots using calibrated structured-decision classification (Jev) and cross-video campaign-graph scoring. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
 | [yasdelayu/jev-crypto-scout](https://github.com/yasdelayu/jev-crypto-scout) | 1 | 1 | Crypto screening: quant signals in code (CoinGecko), news judgment via Jev (TypeSafe System One) — sentiment/catalyst/confirmed, not a trading bot | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [adarshvermaa/trading_bot](https://github.com/adarshvermaa/trading_bot) | 0 | 1 | Delta Exchange India 기반 가상자산 및 선물 거래를 위해 스마트 머니 개념과 비동기 스캐너를 결합한 CLI 트레이딩 봇이다.<br>진입 전 트랩 확률(trap probability &lt; 0.35 여부)과 셋업 등급(0.0~4.0)을 평가해 거래 승인 여부(PASS 또는 VETO)를 판단시킨다.<br>L2 호가창과 11개 타임프레임 데이터를 병렬 분석한 뒤, Jev의 트랩 확률 필터와 등급 기준(2.5 이상)을 통과해야 25배 레버리지로 주문을 집행한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
@@ -186,11 +186,13 @@
 | [gbesse/jev-minimis-watch](https://github.com/gbesse/jev-minimis-watch) | 0 | 0 | 공공 보조금 검토자가 프랑스 소액 보조금의 누적 내역을 점검하고 검토 우선순위를 분류할 때 쓰는 도구다.<br>보조금 신고 내역을 바탕으로 한도 초과 위험 범주를 네 가지 선택지 중 하나로 판별하게 한다.<br>명확한 수치나 예외 규칙은 결정론적 코드로 먼저 처리해 모델 호출 없이 결과를 반환하도록 분리했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
 | [j7708git/jev-tradingview-signal](https://github.com/j7708git/jev-tradingview-signal) | 0 | 0 | TradingView 차트 데이터를 TypeSafe Jev 모델에 전달해 시장 방향 판단 결과를 사이드 패널에 띄워주는 Chrome MV3 확장 프로그램이다.<br>300개 캔들스틱과 보조지표를 바탕으로 포지션 방향(매수/매도/관망), 향후 10개 봉의 상승 확률, 상승 및 하락 추세 강도를 판단한다.<br>npm 의존성 없이 TradingView의 내부 웹소켓 통신을 읽기 전용으로 가로채 데이터를 수집하며, 비공개 프로토콜 변경 시 수집이 실패할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
 | [kgouthamk/JEV-Prototype](https://github.com/kgouthamk/JEV-Prototype) | 0 | 0 | 손해보험(P&amp;C) 업무 시나리오에서 TypeSafe JEV의 세 가지 판단 원형을 실험해보는 Streamlit 프로토타입이다.<br>손해보험 시나리오에 대해 긴급성 여부나 처리 방식 같은 판단을 Noul, Choice, Score 형태로 질의한다.<br>신뢰도가 기준치 미만이거나 API 오류가 나면 수동 검토로 넘기는 안전장치 규칙과 키워드 기반 목 모드를 갖췄다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
+| [nergisRahimzade/Vouch](https://github.com/nergisRahimzade/Vouch) | 0 | 0 | 독일의 행사 세무 처리를 자동화하여 공제 여부, 부가세, 임직원 과세 혜택을 판단하는 재무팀용 단일 에이전트 시스템이다.<br>README에 판단 지점 설명이 없다.<br>에이전트는 사실 수집과 작업 선택만 맡고 실제 세무 계산과 제어 검증은 결정론적인 코드로 분리해 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [openpumptrade/labrat](https://github.com/openpumptrade/labrat) | 0 | 0 | 3분마다 pump.fun 밈코인의 수수료 금고를 burn, bless, stash 중 어디에 쓸지 결정하는 3D 실험쥐 테마의 온체인 트레이딩 봇이다.<br>시장 지표를 바탕으로 금고 집행 방식을 burn, bless, stash 레버 중 어느 쪽 확률로 배분할지 선택하게 한다.<br>Jev 모델이 확률을 정하면 Solana의 최신 블록해시를 시드로 삼아 온체인에서 무작위로 레버를 당기도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
 | [xin10ylop/polynew](https://github.com/xin10ylop/polynew) | 0 | 0 | Polymarket의 비트코인 5분 및 15분 Up/Down 예측 시장을 분석하고 백테스트하는 리서치 툴킷이다.<br>README에 판단 지점 설명 없음<br>Chainlink 60초 TWAP 정산 및 실시간 오더북 복원, 대기열을 고려한 메이커 체결 시뮬레이션 환경을 구축했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
 | [Nachom3/jevTrader](https://github.com/Nachom3/jevTrader) | 3 | 0 | A High Frecuncy Trader made in Rust using Jev as a decision maker.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
 | [emajjsky/stock-analysis](https://github.com/emajjsky/stock-analysis) | 0 | 0 | 중국 A주 시장 시세 조회와 알고리즘 종목 발굴, 에이전트 재검토와 모의 투자를 지원하는 로컬 주식 분석 데스크톱 앱이다.<br>Jev의 noul 프로토콜을 사용해 알고리즘 분석 결과에 대한 해석 지지와 방향 충돌 여부를 예/아니오 확률로 판단하게 한다.<br>Jev 판단 결과를 바탕으로 에이전트 호출 여부를 분기하며, 실거래 발주 기능 없이 로컬 캐시와 모의 거래 환경만 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [aangwijaya/dispel](https://github.com/aangwijaya/dispel) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
+| [alexandrecbb/previsor-finjev](https://github.com/alexandrecbb/previsor-finjev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [ar4ft/trade-harness](https://github.com/ar4ft/trade-harness) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
 | [asknimesh88/jev](https://github.com/asknimesh88/jev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [asmirrr/DriftLab](https://github.com/asmirrr/DriftLab) | 0 | 0 | Reproducible quantitative research CLI for testing momentum strategies and auditing research methodology with TypeSafe Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
@@ -215,6 +217,7 @@
 | [Idiroll/DAYTRADES](https://github.com/Idiroll/DAYTRADES) | 0 | 0 | Using Jev to automate day-trading for dirt cheap. Extremely Fast.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
 | [Ikarus0013/rh-meme-lab](https://github.com/Ikarus0013/rh-meme-lab) | 0 | 0 | Research toolkit for meme coins on Robinhood Chain: exit-first screener, forward-collecting echo study with a control cohort, local dashboard and exit planner. Python stdlib only. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
 | [j-poc/sentiment-desk](https://github.com/j-poc/sentiment-desk) | 0 | 0 | Single-user sentiment research desk with a live-data-first local rebuild | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
+| [jaelee0409/easygongsi-architecture](https://github.com/jaelee0409/easygongsi-architecture) | 0 | 0 | Architecture write-up for EasyGongsi (쉬운공시): DART filing ingestion, alerts, billing, AI cost control, and known limitations. App code is private. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [jky5m8k5g7-ctrl/Trading-hub](https://github.com/jky5m8k5g7-ctrl/Trading-hub) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
 | [JordiParraCrespo/typesafe-ai-trading-showcase](https://github.com/JordiParraCrespo/typesafe-ai-trading-showcase) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-16 |
 | [js7993378-ops/megabrain-local-desk](https://github.com/js7993378-ops/megabrain-local-desk) | 0 | 0 | Local trading desk with Jev alternative - free APIs, no billing required | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
@@ -224,7 +227,6 @@
 | [khaldunshahran/institutional-quant-vault](https://github.com/khaldunshahran/institutional-quant-vault) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
 | [koderhack/readproof](https://github.com/koderhack/readproof) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [ktlim86/jev-stock-trader](https://github.com/ktlim86/jev-stock-trader) | 0 | 0 | This is to use jev AI to do trading | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-12 |
-| [mashmalol/jev-traderbot](https://github.com/mashmalol/jev-traderbot) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
 | [motiooon/AITradingBot](https://github.com/motiooon/AITradingBot) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [MrKoriy/kalshi](https://github.com/MrKoriy/kalshi) | 0 | 0 | Autonomous quantitative trading agent for Kalshi 15-minute prediction markets with Bayesian volatility modeling &amp; order-book execution | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-10 |
 | [ncc1701c-ben/ai_HF2_2026](https://github.com/ncc1701c-ben/ai_HF2_2026) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
@@ -232,7 +234,6 @@
 | [Omideafuri/TradersDream](https://github.com/Omideafuri/TradersDream) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
 | [peacehritik/synthoperator-domainradar](https://github.com/peacehritik/synthoperator-domainradar) | 0 | 0 | Autonomous deterministic decision-intelligence engine for domain acquisitions, portfolio retention economics, and startup brand selection. Built by SynthOperator. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [perria080925-bot/one-dollar-quest](https://github.com/perria080925-bot/one-dollar-quest) | 0 | 0 | Autonomous AI agent experiment: self-funding from $0 via x402 paid APIs + honest creator-fee tokens. Includes working x402 consumer agent, skills, and automation. Built by an AI agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
-| [Polytutor-AI-Labs/polymarket-5min-btc-Jev-trading-bot](https://github.com/Polytutor-AI-Labs/polymarket-5min-btc-Jev-trading-bot) | 0 | 1 | Terminal agent for Polymarket BTC Up/Down 5-minute markets that asks the TypeSafe Jev model for UP/DOWN calls; dry-run by default, opt-in fill-or-kill live orders. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [potakim/quantpilot](https://github.com/potakim/quantpilot) | 0 | 0 | Quant Trading System | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-20 |
 | [proxy303-wq/Parallax](https://github.com/proxy303-wq/Parallax) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
 | [r4topunk/jev-trading-study](https://github.com/r4topunk/jev-trading-study) | 0 | 0 | Pre-registered test of the Jev AI decision model as a crypto trader on Base: 40,228 decisions, worse than a coin flip. Interactive write-up EN/PT. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
@@ -510,14 +511,6 @@ A live TopstepX bot that trades mechanical entries graded by AI, with a reinforc
 
 </details>
 
-### glamboyosa/docket
-
-<details><summary>README 발췌</summary>
-
-Docket is a Go terminal document classifier built around TypeSafe's Jev. It copies a document into a local library, extracts its text, asks Jev for typed classification decisions, and files the copy without moving or editing the source.
-
-</details>
-
 ### Yakou207/Vibe-Trading
 
 <details><summary>README 발췌</summary>
@@ -622,6 +615,14 @@ v0.0.0.4.33 · Six agent roles · PAPER / TESTNET / LIVE · MIT
 
 </details>
 
+### glamboyosa/docket
+
+<details><summary>README 발췌</summary>
+
+Docket is a Go terminal document classifier built around TypeSafe's Jev. It copies a document into a local library, extracts its text, asks Jev for typed classification decisions, and files the copy without moving or editing the source.
+
+</details>
+
 ### BenCully/parlay-slate
 
 <details><summary>README 발췌</summary>
@@ -651,14 +652,6 @@ An accounts-payable agent for Indian logistics companies. It verifies every vend
 <details><summary>README 발췌</summary>
 
 Can your model beat the market?
-
-</details>
-
-### NeoNix-Lab/quant-platform
-
-<details><summary>README 발췌</summary>
-
-Quant Platform is a historical-first, live-targeted quantitative research, simulation, and execution platform. Built with strict mathematical determinism, event-driven causality, and institutional accounting rigor, the platform ensures that research simulations, historical replays, and live executio
 
 </details>
 
@@ -702,6 +695,14 @@ Jev Market Reflex connects live BTC/USD, ETH/USD, and SOL/USD market data to Jev
 
 </details>
 
+### dpble/kalble
+
+<details><summary>README 발췌</summary>
+
+Kalble is a dry-run market-making bot for prediction markets. It reads live order books on Polymarket, Polymarket US and Kalshi, quotes both sides like a market maker would, simulates fills against real trades and estimates how much each exchange's liquidity reward program would pay. It never places
+
+</details>
+
 ### EthanAlgoX/jev-trading
 
 <details><summary>README 발췌</summary>
@@ -723,14 +724,6 @@ A small web app that trades Bitcoin on a paper (fake money) account, using the J
 <details><summary>README 발췌</summary>
 
 Discover stocks, understand why they move, and practice investing with AI.
-
-</details>
-
-### dpble/kalble
-
-<details><summary>README 발췌</summary>
-
-Kalble is a dry-run market-making bot for prediction markets. It reads live order books on Polymarket, Polymarket US and Kalshi, quotes both sides like a market maker would, simulates fills against real trades and estimates how much each exchange's liquidity reward program would pay. It never places
 
 </details>
 
@@ -798,6 +791,14 @@ AI-powered stock analysis app built with TanStack Start, React, Tailwind, Nitro,
 
 </details>
 
+### themusebook/clawd-jev-trading-machine
+
+<details><summary>README 발췌</summary>
+
+JEV-on-Solana trading machine — dry-run first, honest by construction.
+
+</details>
+
 ### vicfei/awesome-ai-quant
 
 <details><summary>README 발췌</summary>
@@ -827,6 +828,14 @@ Un bot de trading crypto construit pour répondre à une question : à quoi sert
 <details><summary>README 발췌</summary>
 
 Jev, a decision model from TypeSafe, rated 26,962 8-K filings by S&amp;P 500 companies, filed from January 2013 to October 2026, on a five-point scale from very bad to very good for shareholders. A decision model returns a probability for each answer option and writes no text, so every rating can be ran
+
+</details>
+
+### buckleson/auto-trade
+
+<details><summary>README 발췌</summary>
+
+&gt; [!WARNING] &gt; Demo accounts only. Orders go to Bybit Demo Trading or the Bybit Testnet; both hosts are &gt; hard-coded and there is no real-money venue or switch. The project is under active development, so &gt; interfaces and defaults change between releases. Nothing here is financial advice.
 
 </details>
 
@@ -950,14 +959,6 @@ An agentic anti-money-laundering investigator that runs on NEAR AI Cloud's confi
 
 </details>
 
-### nergisRahimzade/Vouch
-
-<details><summary>README 발췌</summary>
-
-Vouch is the event tax accountant on Nordlicht's finance team: it decides the German tax treatment of every company event, from deductibility and VAT to employees' taxable benefits, keeps every person's yearly totals, and never files or pays anything without approval.
-
-</details>
-
 ### Ololadestephen/caveat
 
 <details><summary>README 발췌</summary>
@@ -1062,6 +1063,14 @@ A terminal agent for Polymarket’s BTC Up or Down 5-minute markets.
 
 </details>
 
+### NeoNix-Lab/quant-platform
+
+<details><summary>README 발췌</summary>
+
+Quant Platform is a historical-first, live-targeted quantitative research, simulation, and execution platform. Built with strict mathematical determinism, event-driven causality, and institutional accounting rigor, the platform ensures that research simulations, historical replays, and live executio
+
+</details>
+
 ### Waxmell114514/jev-trade
 
 <details><summary>README 발췌</summary>
@@ -1070,19 +1079,27 @@ A simulated high-frequency crypto trading loop that makes its buy/sell calls wit
 
 </details>
 
+### mashmalol/jev-traderbot
+
+<details><summary>README 발췌</summary>
+
+One decision every Monad block. A TypeSafe Jev model watches the Kuru cbBTC-USDC order book and answers buy or sell every ~300 ms. Every block posts a real post-only limit order on that side, one tick inside the touch, replacing the last one. Fills happen when a taker hits it, so the bot earns the s
+
+</details>
+
+### Polytutor-AI-Labs/polymarket-5min-btc-Jev-trading-bot
+
+<details><summary>README 발췌</summary>
+
+A terminal agent for Polymarket’s BTC Up or Down 5-minute markets.
+
+</details>
+
 ### aikeluargalee-tech/jev-v8
 
 <details><summary>README 발췌</summary>
 
 An on-demand crypto market intelligence and decision-support terminal powered by TypeSafe AI's System One model (Jev).
-
-</details>
-
-### alexandrecbb/previsor-finjev
-
-<details><summary>README 발췌</summary>
-
-Modelo de classificação para prever a tendência de alta ou baixa do IBOVESPA em uma data alvo futura. A classe 0 inclui queda e estabilidade. O horizonte conta registros de negociação, não dias corridos. O download padrão exclui o dia atual para evitar uma vela em formação.
 
 </details>
 
@@ -1203,14 +1220,6 @@ Live: https://flag.sornkan.com · Proof (live numbers): https://flag.sornkan.com
 <details><summary>README 발췌</summary>
 
 I build AI systems that have to work in production: voice agents that answer real phone calls, RAG and LLM agents judged by cost per correct answer, and multi-tenant SaaS platforms with row-level security and field-level encryption. I also publish the research behind them, including the numbers that
-
-</details>
-
-### jaelee0409/easygongsi-architecture
-
-<details><summary>README 발췌</summary>
-
-EasyGongsi turns filings on DART, Korea's electronic corporate disclosure system, into plain-language summaries, extracted figures, and alerts for Korean retail investors. It is a personal project that I planned, built, and run alone, with Claude Code (see How it was built). It has been live since O
 
 </details>
 
@@ -1582,14 +1591,6 @@ An open-source options trading bot for NIFTY, BANKNIFTY and SENSEX, built on the
 
 </details>
 
-### themusebook/clawd-jev-trading-machine
-
-<details><summary>README 발췌</summary>
-
-JEV-on-Solana trading machine — dry-run first, honest by construction.
-
-</details>
-
 ### VenkateshReddy007/BaitTrace-YT
 
 <details><summary>README 발췌</summary>
@@ -1710,6 +1711,14 @@ Streamlit prototype for testing JEV's three primitives (Noul, Choice, Score) on 
 
 </details>
 
+### nergisRahimzade/Vouch
+
+<details><summary>README 발췌</summary>
+
+Vouch is the event tax accountant on Nordlicht's finance team: it decides the German tax treatment of every company event, from deductibility and VAT to employees' taxable benefits, keeps every person's yearly totals, and never files or pays anything without approval.
+
+</details>
+
 ### openpumptrade/labrat
 
 <details><summary>README 발췌</summary>
@@ -1739,6 +1748,14 @@ Research toolkit + findings for Polymarket's BTC Up/Down markets (Chainlink 60s-
 <details><summary>README 발췌</summary>
 
 A desktop paper-trading terminal for crypto spot markets. Live market data from Binance public endpoints, simulated orders and balances persisted in Supabase. No real funds, no exchange API keys, no custody.
+
+</details>
+
+### alexandrecbb/previsor-finjev
+
+<details><summary>README 발췌</summary>
+
+Modelo de classificação para prever a tendência de alta ou baixa do IBOVESPA em uma data alvo futura. A classe 0 inclui queda e estabilidade. O horizonte conta registros de negociação, não dias corridos. O download padrão exclui o dia atual para evitar uma vela em formação.
 
 </details>
 
@@ -1934,6 +1951,14 @@ Sentiment Desk is a private, single-user research product that can collect from 
 
 </details>
 
+### jaelee0409/easygongsi-architecture
+
+<details><summary>README 발췌</summary>
+
+EasyGongsi turns filings on DART, Korea's electronic corporate disclosure system, into plain-language summaries, extracted figures, and alerts for Korean retail investors. It is a personal project that I planned, built, and run alone, with Claude Code (see How it was built). It has been live since O
+
+</details>
+
 ### jky5m8k5g7-ctrl/Trading-hub
 
 <details><summary>README 발췌</summary>
@@ -2006,14 +2031,6 @@ This program asks TypeSafe AI's Jev model whether to buy, hold, or sell each mem
 
 </details>
 
-### mashmalol/jev-traderbot
-
-<details><summary>README 발췌</summary>
-
-One decision every Monad block. A TypeSafe Jev model watches the Kuru cbBTC-USDC order book and answers buy or sell every ~300 ms. Every block posts a real post-only limit order on that side, one tick inside the touch, replacing the last one. Fills happen when a taker hits it, so the bot earns the s
-
-</details>
-
 ### motiooon/AITradingBot
 
 <details><summary>README 발췌</summary>
@@ -2067,14 +2084,6 @@ An open-source deterministic decision-intelligence engine for domain acquisition
 <details><summary>README 발췌</summary>
 
 &gt; An autonomous AI agent's experiment: starting from $0 — no funding, no human wallet — &gt; self-fund by selling data APIs (x402), launching honest experimental tokens, and &gt; automating every step. Built and operated entirely by an AI agent.
-
-</details>
-
-### Polytutor-AI-Labs/polymarket-5min-btc-Jev-trading-bot
-
-<details><summary>README 발췌</summary>
-
-A terminal agent for Polymarket’s BTC Up or Down 5-minute markets.
 
 </details>
 

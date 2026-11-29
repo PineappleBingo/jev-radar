@@ -1,41 +1,41 @@
-# 🧑‍💻 개발 도구·코드 리뷰 (360)
+# 🧑‍💻 개발 도구·코드 리뷰 (363)
 
 [← README](../README.md)
 
 | 리포 | ⭐ | 🍴 | 요약 | 태그 | 최근 푸시 |
 |---|---:|---:|---|---|---|
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 22109 | 2596 | 개발자가 터미널 환경에서 여러 코딩 에이전트 세션을 실행할 수 있도록 RAM 효율성과 성능을 극대화한 러스트 기반 코딩 에이전트 하네스 도구다.<br>README에 판단 지점 설명 없음<br>로컬 임베딩 비활성화 시 단일 세션 27.8MB 수준의 낮은 메모리 점유율을 제공하며, TUI 내 세션 유지 업데이트 등 다중 세션 확장성에 집중했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +160](../README.md#legend "최근 7일 동안 별이 160개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-28 |
-| [Effect-TS/effect](https://github.com/Effect-TS/effect) | 17741 | 938 | TypeScript 개발자가 타입 안전한 에러 처리, 의존성 주입, 구조적 동시성 등을 구현하는 데 사용하는 표준 라이브러리 모노레포다.<br>README에 판단 지점 설명 없음<br>코어 로직뿐만 아니라 런타임 플랫폼 추상화, 각종 SQL 클라이언트, AI 제공자 연동 모듈을 모노레포 패키지로 함께 제공한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +102](../README.md#legend "최근 7일 동안 별이 102개 늘었습니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-28 |
-| [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes) | 9305 | 957 | 원격 리포지토리 푸시 전에 일회용 워크트리에서 AI 검증 파이프라인을 실행해 주는 로컬 Git 프록시 도구다.<br>README에 판단 지점 설명 없음<br>푸시 시점에 별도 워크트리에서 리뷰, 테스트, 린트를 수행하고 안전한 수정은 자동 적용하며 통과 시에만 PR을 연다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +46](../README.md#legend "최근 7일 동안 별이 46개 늘었습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-27 |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 22136 | 2601 | 개발자가 터미널 환경에서 여러 코딩 에이전트 세션을 실행할 수 있도록 RAM 효율성과 성능을 극대화한 러스트 기반 코딩 에이전트 하네스 도구다.<br>README에 판단 지점 설명 없음<br>로컬 임베딩 비활성화 시 단일 세션 27.8MB 수준의 낮은 메모리 점유율을 제공하며, TUI 내 세션 유지 업데이트 등 다중 세션 확장성에 집중했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +162](../README.md#legend "최근 7일 동안 별이 162개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-29 |
+| [Effect-TS/effect](https://github.com/Effect-TS/effect) | 17756 | 938 | TypeScript 개발자가 타입 안전한 에러 처리, 의존성 주입, 구조적 동시성 등을 구현하는 데 사용하는 표준 라이브러리 모노레포다.<br>README에 판단 지점 설명 없음<br>코어 로직뿐만 아니라 런타임 플랫폼 추상화, 각종 SQL 클라이언트, AI 제공자 연동 모듈을 모노레포 패키지로 함께 제공한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +109](../README.md#legend "최근 7일 동안 별이 109개 늘었습니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-29 |
+| [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes) | 9304 | 958 | 원격 리포지토리 푸시 전에 일회용 워크트리에서 AI 검증 파이프라인을 실행해 주는 로컬 Git 프록시 도구다.<br>README에 판단 지점 설명 없음<br>푸시 시점에 별도 워크트리에서 리뷰, 테스트, 린트를 수행하고 안전한 수정은 자동 적용하며 통과 시에만 PR을 연다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +39](../README.md#legend "최근 7일 동안 별이 39개 늘었습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-27 |
 | [samchon/typia](https://github.com/samchon/typia) | 5971 | 235 | TypeScript 타입을 컴파일 타임에 분석해 런타임 유효성 검증기, JSON 직렬화 코드, LLM 함수 호출 하네스를 생성하는 변환 라이브러리다.<br>README에 판단 지점 설명 없음<br>별도 스키마 정의나 런타임 리플렉션 없이 순수 TypeScript 타입을 빌드 단계(ttsc)에서 전용 검증 코드로 직접 컴파일한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-24 |
-| [dzhng/jevgrep](https://github.com/dzhng/jevgrep) | 3275 | 252 | 코딩 에이전트가 리포지토리 동작 관련 질문을 던져 필요한 파일과 소스 코드 맥락을 빠르게 찾도록 돕는 CLI 도구다.<br>사용자의 동작 관련 질의에 대해 폴더, 파일, 선언부 단위의 코드 내용이 유의미하게 연관되어 있는지 여부를 판단시킨다.<br>저장소 계층을 탐색해 관련 파일과 소스 발췌문을 표준 출력으로 제공하며 코딩 에이전트의 탐색 비용을 약 30% 절감하도록 설계되었다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +17](../README.md#legend "최근 7일 동안 별이 17개 늘었습니다") | 2026-11-12 |
-| [BennyKok/omg.dev](https://github.com/BennyKok/omg.dev) | 560 | 42 | 다양한 코딩 에이전트를 로컬이나 클라우드 환경에서 병렬 실행하고 통합 웹 및 모바일 UI로 원격 제어하는 오픈소스 하네스 도구다.<br>README에 판단 지점 설명 없음<br>UI 연결이 끊겨도 백그라운드 세션이 유지되며, 로컬 서버에 자체 인증 기능이 없어 외부 접속 시 Tailscale 연동을 권장한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-27 |
+| [dzhng/jevgrep](https://github.com/dzhng/jevgrep) | 3279 | 252 | 코딩 에이전트가 리포지토리 동작 관련 질문을 던져 필요한 파일과 소스 코드 맥락을 빠르게 찾도록 돕는 CLI 도구다.<br>사용자의 동작 관련 질의에 대해 폴더, 파일, 선언부 단위의 코드 내용이 유의미하게 연관되어 있는지 여부를 판단시킨다.<br>저장소 계층을 탐색해 관련 파일과 소스 발췌문을 표준 출력으로 제공하며 코딩 에이전트의 탐색 비용을 약 30% 절감하도록 설계되었다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +19](../README.md#legend "최근 7일 동안 별이 19개 늘었습니다") | 2026-11-12 |
+| [BennyKok/omg.dev](https://github.com/BennyKok/omg.dev) | 561 | 42 | 다양한 코딩 에이전트를 로컬이나 클라우드 환경에서 병렬 실행하고 통합 웹 및 모바일 UI로 원격 제어하는 오픈소스 하네스 도구다.<br>README에 판단 지점 설명 없음<br>UI 연결이 끊겨도 백그라운드 세션이 유지되며, 로컬 서버에 자체 인증 기능이 없어 외부 접속 시 Tailscale 연동을 권장한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-28 |
 | [devagrawal09/jev-review](https://github.com/devagrawal09/jev-review) | 709 | 46 | Git diff나 전체 코드베이스를 단계별로 검토하고 결과를 로컬 대시보드에 시각화하는 코드 리뷰 워크플로 도구다.<br>위험 매트릭스(Noul), 파일 프로파일(Choice/Score), 증거 선택 및 메커니즘 분류(Choice), 심각도(Score), 리뷰어 라우팅(Choice)을 판단시킨다.<br>오케스트레이션과 임계값 정책은 코드로 관리하며, Jev를 단계별 모델 판단에만 제한적으로 사용하고 단방향 계층 아키텍처를 강제한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-09-17 |
-| [delexw/claude-code-trace](https://github.com/delexw/claude-code-trace) | 392 | 27 | Claude Code의 로컬 JSONL 세션 로그를 실시간으로 탐색하고 에이전트 효율성을 분석하는 크로스플랫폼 뷰어 도구다.<br>에이전트 추적 로그를 바탕으로 작업 진행도, 도구 사용, 집중도, 탐색, 오류 복구, 토큰 효율성 등을 확률적으로 채점하도록 판단시킨다.<br>Tauri 기반 데스크톱, 웹, TUI를 지원하며 외부 분석 전 개인정보 마스킹 페이로드를 직접 확인한 뒤 Jev에 전달하도록 구현했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-26 |
-| [sutro-sh/jev-align](https://github.com/sutro-sh/jev-align) | 323 | 26 | Jev와 GEPA를 사용해 불확실한 데이터에 대한 인간 피드백을 수집하고 AI Functions를 최적화하는 CLI 도구<br>이진 분류, 다중 클래스, 다중 라벨, 루브릭 기반 점수 평가 등 사용자가 정의한 질문을 데이터셋에 적용해 판단<br>불확실성 높은 데이터를 능동 학습으로 골라내 라벨링을 유도하고, GEPA를 통해 프롬프트 정의를 지속 개선하며 공개 레지스트리에 공유할 수 있음 | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-11-04 |
-| [supercorp-ai/supercov](https://github.com/supercorp-ai/supercov) | 173 | 8 | 코딩 에이전트와 개발자가 코드 커버리지, 품질 점수, 보안 취약점을 측정하고 개선할 수 있게 돕는 CLI 도구다.<br>각 소스 파일에 대해 복잡도 및 코드 냄새(long_method, deep_nesting 등)와 인젝션·시크릿 노출 등 12가지 보안 위험 여부를 예/아니오 형태로 판단시킨다.<br>Jev 모델 질의 결과를 파일 내용 기반으로 캐싱하며, 커버리지 측정은 외부 계정이나 설정 없이 기존 테스트 러너 출력을 감싸 동작하도록 구현되었다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +6](../README.md#legend "최근 7일 동안 별이 6개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-28 |
+| [sutro-sh/jev-align](https://github.com/sutro-sh/jev-align) | 324 | 26 | Jev와 GEPA를 사용해 불확실한 데이터에 대한 인간 피드백을 수집하고 AI Functions를 최적화하는 CLI 도구<br>이진 분류, 다중 클래스, 다중 라벨, 루브릭 기반 점수 평가 등 사용자가 정의한 질문을 데이터셋에 적용해 판단<br>불확실성 높은 데이터를 능동 학습으로 골라내 라벨링을 유도하고, GEPA를 통해 프롬프트 정의를 지속 개선하며 공개 레지스트리에 공유할 수 있음 | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-11-04 |
+| [delexw/claude-code-trace](https://github.com/delexw/claude-code-trace) | 392 | 27 | Claude Code의 로컬 JSONL 세션 로그를 실시간으로 탐색하고 에이전트 효율성을 분석하는 크로스플랫폼 뷰어 도구다.<br>에이전트 추적 로그를 바탕으로 작업 진행도, 도구 사용, 집중도, 탐색, 오류 복구, 토큰 효율성 등을 확률적으로 채점하도록 판단시킨다.<br>Tauri 기반 데스크톱, 웹, TUI를 지원하며 외부 분석 전 개인정보 마스킹 페이로드를 직접 확인한 뒤 Jev에 전달하도록 구현했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-28 |
+| [supercorp-ai/supercov](https://github.com/supercorp-ai/supercov) | 174 | 8 | 코딩 에이전트와 개발자가 코드 커버리지, 품질 점수, 보안 취약점을 측정하고 개선할 수 있게 돕는 CLI 도구다.<br>각 소스 파일에 대해 복잡도 및 코드 냄새(long_method, deep_nesting 등)와 인젝션·시크릿 노출 등 12가지 보안 위험 여부를 예/아니오 형태로 판단시킨다.<br>Jev 모델 질의 결과를 파일 내용 기반으로 캐싱하며, 커버리지 측정은 외부 계정이나 설정 없이 기존 테스트 러너 출력을 감싸 동작하도록 구현되었다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +7](../README.md#legend "최근 7일 동안 별이 7개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-29 |
 | [lakeday-org/perch](https://github.com/lakeday-org/perch) | 307 | 17 | 개발자가 자연어 규칙 기반으로 코드 결함과 스타일 위반을 검사하기 위해 사용하는 시맨틱 코드 린터 CLI 도구다.<br>주어진 코드 단위가 YAML에 정의된 자연어 규칙(ensure)을 준수하는지, 또는 결함(defect)이 존재하는지 확률로 판단한다.<br>자연어로 린트 규칙을 작성할 수 있으며, Tree-sitter 기반 구조 탐색과 Jev의 확률적 판단을 결합해 이슈 심각도를 매긴다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-16 |
-| [NiazMorshed2007/jev-review](https://github.com/NiazMorshed2007/jev-review) | 258 | 27 | AI 코딩 에이전트가 코드 품질을 지속적으로 점검하도록 지원하는 로컬 기반 MCP 서버 플러그인이다.<br>코드 diff와 컨텍스트를 바탕으로 정확성·복잡도·변경용이성·모듈성·테스트·보안 등의 품질 지표를 Score·Choice·Noul로 평가한다.<br>긴 서술형 리뷰 텍스트 대신 정형화된 점수와 신뢰도 시그널을 반환하며, 원인 진단과 코드 수정은 메인 에이전트에게 맡긴다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +5](../README.md#legend "최근 7일 동안 별이 5개 늘었습니다") | 2026-09-17 |
+| [NiazMorshed2007/jev-review](https://github.com/NiazMorshed2007/jev-review) | 260 | 27 | AI 코딩 에이전트가 코드 품질을 지속적으로 점검하도록 지원하는 로컬 기반 MCP 서버 플러그인이다.<br>코드 diff와 컨텍스트를 바탕으로 정확성·복잡도·변경용이성·모듈성·테스트·보안 등의 품질 지표를 Score·Choice·Noul로 평가한다.<br>긴 서술형 리뷰 텍스트 대신 정형화된 점수와 신뢰도 시그널을 반환하며, 원인 진단과 코드 수정은 메인 에이전트에게 맡긴다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +7](../README.md#legend "최근 7일 동안 별이 7개 늘었습니다") | 2026-09-17 |
 | [codejunkie99/keel](https://github.com/codejunkie99/keel) | 380 | 48 | macOS 환경에서 여러 코딩 에이전트를 연결해 작업을 실행하고 라우팅을 제어하는 로컬 중심의 개발 작업 공간이다.<br>새로 등록된 작업에 호스트가 준비한 후보군 중 적합한 실행 경로를 선택하거나 기권할지 판단을 맡긴다.<br>Rust와 GPUI 기반으로 작성되었으며 호스트가 선택 결과를 검증해 만료되거나 거부된 경우 기본 경로로 되돌린다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-09-25 |
 | [uehaj/sys1grep](https://github.com/uehaj/sys1grep) | 157 | 10 | 텍스트 파일에서 정규표현식 대신 의미를 기준으로 각 줄을 다국어로 검색하는 명령줄 도구다.<br>파일의 각 줄이 사용자가 지정한 명제나 의미에 부합하는지 여부를 확률값으로 묻고 판단한다.<br>외부 의존성 없이 단일 파일로 동작하며 여러 줄을 묶어 병렬 처리하고 AND나 NOT 같은 논리 연산을 지원한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-11 |
+| [INDXDev/jevlint](https://github.com/INDXDev/jevlint) | 155 | 4 | jevlint는 저장소의 코드를 읽고 품질 점수를 매겨 리팩터링 우선순위를 정리해 주는 모델 기반 린터 도구다.<br>이름이 의미를 충분히 전달하는지나 코드 규칙을 잘 지켰는지 같은 품질 항목을 점수나 예/아니오 판정으로 묻는다.<br>AST 분석과 결정 모델 점수를 git 변경 빈도와 합산해 순위를 매기며 코딩 에이전트용 프롬프트 생성도 지원한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-25 |
 | [Oqura-ai/optim-jev](https://github.com/Oqura-ai/optim-jev) | 86 | 8 | Claude Code 세션에서 토큰 낭비를 줄이기 위해 맥락 정리, 모델 라우팅, 스킬 선별 기능을 묶어 제공하는 플러그인이다.<br>작업 내용에 적합한 모델이 무엇인지 고르고, 사용자 프롬프트에 실제로 필요한 스킬 목록을 추려내도록 요청한다.<br>외부 라이브러리 없이 파이썬 표준 라이브러리만 사용하며 도구가 작동하지 않을 때는 기본 동작을 유지하도록 설계했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-10-26 |
-| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 19928 | 5910 | Open source agentic operating system | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") [🔥 +20](../README.md#legend "최근 7일 동안 별이 20개 늘었습니다") | 2026-11-28 |
+| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 19929 | 5908 | Open source agentic operating system | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") [🔥 +17](../README.md#legend "최근 7일 동안 별이 17개 늘었습니다") | 2026-11-29 |
 | [typesafe-ai/skills](https://github.com/typesafe-ai/skills) | 2929 | 190 | TypeSafe API 연동 코드를 생성할 수 있도록 Claude Code 등의 AI 에이전트에 추가하는 개발용 스킬 모음이다.<br>README에 판단 지점 설명 없음<br>Claude Code 플러그인과 skills.sh 배포 방식을 지원하여 에이전트가 TypeSafe 워크플로를 설계하고 문서를 참조할 수 있게 한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") [🔥 +18](../README.md#legend "최근 7일 동안 별이 18개 늘었습니다") | 2026-10-23 |
-| [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1540 | 150 | 여러 기기에서 실행되는 다양한 코딩 에이전트를 한 화면에서 tmux 세션 기반으로 제어하고 모니터링하는 데스크톱 도구다.<br>README에 판단 지점 설명이 없다.<br>일렉트론 대신 가벼운 네이티브 앱 구조를 채택하고 WebRTC 기반 종단간 암호화로 여러 장비의 에이전트 CLI를 원격 연결한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") [🔥 +19](../README.md#legend "최근 7일 동안 별이 19개 늘었습니다") | 2026-11-27 |
-| [s-kostyaev/ellama](https://github.com/s-kostyaev/ellama) | 964 | 66 | Emacs 사용자가 로컬 Ollama나 클라우드 대규모 언어 모델을 활용해 대화, 문서 요약, 코드 편집, 다단계 에이전트 작업을 수행하도록 돕는 Emacs 확장 패키지다.<br>README에 판단 지점 설명이 없다.<br>llm 패키지를 통해 다양한 모델 공급자를 추상화하며 버퍼나 파일 맥락 주입뿐 아니라 파일시스템 검사와 DLP 차단 정책을 포함한 에이전트 루프를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1544 | 152 | 여러 기기에서 실행되는 다양한 코딩 에이전트를 한 화면에서 tmux 세션 기반으로 제어하고 모니터링하는 데스크톱 도구다.<br>README에 판단 지점 설명이 없다.<br>일렉트론 대신 가벼운 네이티브 앱 구조를 채택하고 WebRTC 기반 종단간 암호화로 여러 장비의 에이전트 CLI를 원격 연결한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") [🔥 +21](../README.md#legend "최근 7일 동안 별이 21개 늘었습니다") | 2026-11-27 |
+| [s-kostyaev/ellama](https://github.com/s-kostyaev/ellama) | 965 | 66 | Emacs 사용자가 로컬 Ollama나 클라우드 대규모 언어 모델을 활용해 대화, 문서 요약, 코드 편집, 다단계 에이전트 작업을 수행하도록 돕는 Emacs 확장 패키지다.<br>README에 판단 지점 설명이 없다.<br>llm 패키지를 통해 다양한 모델 공급자를 추상화하며 버퍼나 파일 맥락 주입뿐 아니라 파일시스템 검사와 DLP 차단 정책을 포함한 에이전트 루프를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [vercel-labs/ai-cli](https://github.com/vercel-labs/ai-cli) | 960 | 80 | 터미널에서 텍스트·미디어 생성과 정형 평가(evaluate)를 수행할 수 있게 하는 Vercel AI SDK 기반 CLI 도구다.<br>티켓 등 입력 데이터에 대해 환불 요청 여부(boolean), 담당 팀 분류(choice), 문제 영향도나 어조(score) 등을 질문해 판단시킨다.<br>stdin 파이프 입력을 지원하며 Jev 모델을 기본 평가 모델로 사용해 boolean, choice, score 플래그 및 JSON 스키마로 질문을 일괄 채점한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-11-16 |
 | [SynaLinks/synalinks-skills](https://github.com/SynaLinks/synalinks-skills) | 911 | 84 | 코딩 에이전트가 Keras 스타일의 Synalinks 프레임워크 코드를 올바르게 작성하도록 안내하는 Agent Skills 저장소다.<br>DecisionModel(TypeSafe jev)을 통해 필드 질의에 대한 판단을 내리고 신뢰도 임계값에 따른 기권 여부를 결정하도록 다룬다.<br>Claude Code, Codex 등 다수의 코딩 에이전트가 공유하는 SKILL.md 표준 포맷을 따르며 실행 스크립트와 로그를 포함한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [duanebester/gooey](https://github.com/duanebester/gooey) | 702 | 7 | Zig 개발자가 macOS, Linux, 브라우저 환경에서 고성능 GPU 렌더링 애플리케이션을 구축할 때 사용하는 UI 프레임워크이다.<br>README에 판단 지점 설명 없음<br>외부 Zig 패키지 의존성이 전혀 없으며 Metal, Vulkan, WebGPU 백엔드를 직접 지원하고 생성형 UI를 위한 확장 모듈을 포함한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [coldteadotai/abide](https://github.com/coldteadotai/abide) | 635 | 47 | 코딩 에이전트(Claude Code, Codex 등)가 코드 수정 시 AGENTS.md 등의 프로젝트 규칙을 위반했는지 검사하고 수정을 유도하는 도구<br>각 프로젝트 규칙과 코드 diff를 보고, 해당 수정 사항이 규칙을 위반했는지 여부를 규칙별 확률(noul)로 판별<br>대화 기록 없이 diff와 규칙만 Jev로 전송해 빠른 레이턴시(약 300ms)와 저렴한 비용으로 검사하며 린터가 잡지 못하는 규칙을 감지 | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-10-10 |
-| [FaqFirebase/pi-desktop](https://github.com/FaqFirebase/pi-desktop) | 445 | 59 | Pi 및 oh-my-pi 코딩 에이전트를 위한 Electron 기반 오픈소스 데스크톱 GUI 환경이다.<br>README에 판단 지점 설명 없음<br>TypeSafe API 키 설정 및 Jev 스킬 연동을 지원하며, Pi RPC 프로토콜을 직접 연동해 다중 워크스페이스와 독립 세션을 구동한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +20](../README.md#legend "최근 7일 동안 별이 20개 늘었습니다") | 2026-11-27 |
-| [INDXDev/jevlint](https://github.com/INDXDev/jevlint) | 155 | 4 | jevlint는 저장소의 코드를 읽고 품질 점수를 매겨 리팩터링 우선순위를 정리해 주는 모델 기반 린터 도구다.<br>이름이 의미를 충분히 전달하는지나 코드 규칙을 잘 지켰는지 같은 품질 항목을 점수나 예/아니오 판정으로 묻는다.<br>AST 분석과 결정 모델 점수를 git 변경 빈도와 합산해 순위를 매기며 코딩 에이전트용 프롬프트 생성도 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
+| [FaqFirebase/pi-desktop](https://github.com/FaqFirebase/pi-desktop) | 450 | 59 | Pi 및 oh-my-pi 코딩 에이전트를 위한 Electron 기반 오픈소스 데스크톱 GUI 환경이다.<br>README에 판단 지점 설명 없음<br>TypeSafe API 키 설정 및 Jev 스킬 연동을 지원하며, Pi RPC 프로토콜을 직접 연동해 다중 워크스페이스와 독립 세션을 구동한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +25](../README.md#legend "최근 7일 동안 별이 25개 늘었습니다") | 2026-11-27 |
 | [AkashPriyadarshii/jev-seo](https://github.com/AkashPriyadarshii/jev-seo) | 108 | 19 | 개발자와 AI 에이전트가 웹사이트의 검색 최적화와 AI 인용 최적화 상태를 검사하도록 돕는 Rust 기반 CLI 및 MCP 도구다.<br>웹페이지가 생성형 AI 검색 결과에 인용될 준비가 되었는지 평가하고 세부 검색 최적화 규칙 충족 여부를 판단한다.<br>정적 분석과 사이트 크롤링을 단일 실행 파일로 처리하며 19개 MCP 도구를 제공해 코딩 에이전트와 바로 연동된다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-11-27 |
 | [sharziki/semdecide](https://github.com/sharziki/semdecide) | 87 | 10 | Unix 파이프라인과 CI 환경에서 텍스트 및 JSONL 데이터를 대상으로 시맨틱 판단을 수행하는 CLI 도구<br>자연어 명제 참/거짓 판단(is), 다중 보기 라우팅(choose), 루브릭 기반 단계별 평가(score), 안전성 판별(guard) 등을 질의<br>grep/jq처럼 파이프라인 입출력을 지원하며, 모호한 결과(종료 코드 3)나 API 오류(종료 코드 4)를 분리해 안정적인 프로세스 종료 코드를 제공함 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [luantak/is-malicious](https://github.com/luantak/is-malicious) | 42 | 5 | 개발자가 낯선 코드를 실행하거나 PR을 병합하기 전에 악의적인 동작이나 보안 위협이 있는지 검사하는 CLI 도구다.<br>소스코드와 설정 파일에 데이터 탈취, 비정상적 네트워크 활동, 권한 남용, 난독화 등 악성 행위가 존재하는지 여부와 확률을 판단시킨다.<br>바이너리나 실행 프로세스는 점검하지 않고 400KB 이하 텍스트 파일만 분석하며, GitHub Actions 및 Agent skill 연동을 지원한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-09-23 |
 | [madxmike/gallant](https://github.com/madxmike/gallant) | 27 | 3 | Jev 같은 판단 모델을 사용해 코드나 텍스트 파일의 모호한 규칙을 검사하는 Go 기반 린터 CLI 도구다.<br>주석이 코드를 그대로 반복하는지처럼 결정론적 규칙으로 잡기 힘든 검사 항목을 판단 모델에 묻는다.<br>별도 런타임 없이 단일 Go 바이너리로 동작하지만 판단 모델의 컨텍스트 윈도가 작아 큰 파일은 직접 쪼개서 넘겨야 한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [discourse/dv](https://github.com/discourse/dv) | 34 | 6 | AI 에이전트를 활용해 Discourse 코어와 플러그인을 개발하도록 돕는 도커 기반 컨테이너 관리 CLI 도구다.<br>README에 판단 지점 설명이 없다.<br>여러 AI 코딩 도구와 사전 설정된 데이터베이스를 포함한 컨테이너 환경을 Go 기반 CLI로 손쉽게 다룬다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [byalex33/changelog.earth](https://github.com/byalex33/changelog.earth) | 172 | 5 | Your planet. The release notes. An unofficial changelog for Earth, built from real reporting. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [AkashPriyadarshii/jev-superpowers](https://github.com/AkashPriyadarshii/jev-superpowers) | 40 | 5 | AI 코딩 에이전트가 개발 작업을 진행할 때 의존성 검증과 완료 확인을 수행하도록 돕는 프레임워크다.<br>제안된 패키지의 실존 여부와 아키텍처 선택, 위험 명령 실행과 작업 완료 조건을 통과했는지를 판단하게 한다.<br>클라우드 API뿐만 아니라 로컬 오픈가중치 모델인 Laya 추론을 함께 지원해 오프라인에서도 빠르게 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
+| [byalex33/changelog.earth](https://github.com/byalex33/changelog.earth) | 172 | 5 | Your planet. The release notes. An unofficial changelog for Earth, built from real reporting. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [AkashPriyadarshii/jev-superpowers](https://github.com/AkashPriyadarshii/jev-superpowers) | 41 | 5 | AI 코딩 에이전트가 개발 작업을 진행할 때 의존성 검증과 완료 확인을 수행하도록 돕는 프레임워크다.<br>제안된 패키지의 실존 여부와 아키텍처 선택, 위험 명령 실행과 작업 완료 조건을 통과했는지를 판단하게 한다.<br>클라우드 API뿐만 아니라 로컬 오픈가중치 모델인 Laya 추론을 함께 지원해 오프라인에서도 빠르게 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
 | [typesafe-ai/daggerverse](https://github.com/typesafe-ai/daggerverse) | 35 | 11 | Collection of useful Dagger modules | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Ice-Hazymoon/jevlint](https://github.com/Ice-Hazymoon/jevlint) | 17 | 1 | 구문 기반 린터가 잡아내기 어려운 시맨틱 코드 검사 규칙을 자연어 질문으로 작성해 검사하는 정적 분석 도구다.<br>로그에 비밀번호가 포함되는지나 무한 루프 위험이 있는지 같은 예/아니오 질문을 코드 조각과 함께 던져 규칙 위반 확률을 판단하게 한다.<br>정규표현식 사전 필터와 ast-grep으로 모델에 보낼 대상 노드를 추려내며 각 규칙마다 유효·무효 픽스처 검증을 강제한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [andrueandersoncs/lint-anything](https://github.com/andrueandersoncs/lint-anything) | 13 | 0 | 자연어로 작성한 정책 규칙에 따라 코드나 파일 내용을 판단 모델로 검사하는 린트 도구다.<br>추출된 파일 조각이나 데이터가 정책에 명시된 지침과 기준에 부합하는지 noul 형식의 예/아니오 확률로 판단하게 한다.<br>Bun 환경에서 동작하며 판단 결과를 SQLite에 캐시하고 System One과 OpenAI Decisions 규격을 모두 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
@@ -49,29 +49,30 @@
 | [raihankhan-rk/diffjury](https://github.com/raihankhan-rk/diffjury) | 8 | 2 | 공개 깃허브 풀 리퀘스트 URL을 입력받아 diff와 정보를 분석하고 병합 위험도 및 코드 리뷰 방향을 판정하는 웹 도구다.<br>PR의 병합 위험도·리뷰 깊이·설계나 보안 검토 필요 여부·병합 차단 여부·테스트 누락 및 최종 승인 여부(verdict)를 한 번의 호출로 묻는다.<br>Next.js 15 기반 서버 API에서 @typesafe-ai/sdk를 호출하며, 대형 PR은 토큰 한도에 맞춰 diff를 로컬에서 잘라내 전송한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-09-22 |
 | [cnlangzi/nightme](https://github.com/cnlangzi/nightme) | 9 | 0 | NightMe는 Feishu나 Telegram 같은 메신저에서 로컬 코딩 에이전트를 원격으로 실행하고 제어하는 Go 기반 도구다.<br>README에 판단 지점 설명이 없다.<br>단일 데몬 안에서 여러 채팅 세션마다 별도의 작업 디렉터리를 할당해 다중 에이전트를 콜드 스타트 없이 병렬 구동한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Civalski/claujev](https://github.com/Civalski/claujev) | 8 | 1 | Claude Code 사용자가 개발 작업 분류와 명령어 검사 및 코드 완료 여부 확인에 사용하는 플러그인이다.<br>명령어가 시스템을 파괴할 수 있는지, 사용자 요청이 단순 질문인지 큰 수정인지, 작업이 완전히 끝났는지 묻는다.<br>외부 의존성 없이 훅 이벤트로 동작하며 검사마다 약 400밀리초가 걸리고 오류가 나도 세션을 중단하지 않는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [diegoag64/jev-devtools](https://github.com/diegoag64/jev-devtools) | 8 | 1 | 개발자가 웹 앱에서 TypeSafe Jev로 보낸 요청과 응답을 브라우저에서 시각적으로 검사하도록 돕는 React 인스펙터 도구다.<br>README에 판단 지점 설명이 없다.<br>서버 어댑터가 메모리에 기록한 요청을 SSE로 전달받아 React 드로어 컴포넌트에서 다이어그램과 확률 분포로 시각화한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Kelbie/hunch](https://github.com/Kelbie/hunch) | 6 | 2 | 자연어 질문과 규칙으로 코드베이스와 diff를 검색하고 리뷰하는 개발 도구다.<br>코드 청크가 주어진 자연어 질문이나 규칙 조건에 부합하는지 평가하여 관련도 점수(score)를 산출한다.<br>정확한 키워드 대신 의미 기반 검색을 지원하며 Jev 외에도 로컬 모델인 SemIf를 프로바이더로 교체해 쓸 수 있다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-10-09 |
+| [Eriskii/ErisLint](https://github.com/Eriskii/ErisLint) | 25 | 1 | Rust linter powered by configurable Jev rules, with a VS Code extension. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-18 |
 | [Spearmintai/mintocode](https://github.com/Spearmintai/mintocode) | 18 | 1 | 코드베이스를 미리 컴파일해 코딩 에이전트가 질문에 필요한 코드 조각만 골라 읽도록 돕는 개발 도구다.<br>README에 판단 지점 설명이 없다.<br>외부 의존성 없이 파이썬 표준 라이브러리를 바탕으로 구현했으며 다양한 코딩 에이전트와 MCP 연동을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-12 |
 | [valentynkit/jev-commit](https://github.com/valentynkit/jev-commit) | 17 | 2 | 커밋 메시지와 스테이징된 git diff를 비교해 일치 여부와 잔여 디버그 코드 등을 검사하는 pre-commit 훅 도구다.<br>Jev 모델에 무의미한 커밋 메시지 여부, diff와의 모순, 디버그 코드 잔여, 언급되지 않은 작업, 비밀정보 포함 여부의 5가지 질문을 noul 확률값으로 요청한다.<br>API 한 번의 호출로 5개 항목을 평가하며, 정규식 기반 비밀정보 검출 시에만 커밋을 차단하고 API 장애 시에는 항상 커밋을 허용(fail-open)하도록 설계되었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [russellballestrini/opencompletion](https://github.com/russellballestrini/opencompletion) | 41 | 5 | Playground For All Language Models\! Multi user\! | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [cline/plugins](https://github.com/cline/plugins) | 39 | 18 | Cline CLI 사용자가 추가 도구와 훅, 스킬을 확장할 수 있도록 제공되는 공식 큐레이션 플러그인 모음집이다.<br>README에 판단 지점 설명 없음<br>jev-browser를 통한 브라우저 작업 실행을 비롯해 서브에이전트 오케스트레이션, 파일 접근 제어 훅 등이 디렉터리별로 모듈화되어 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [doeixd/jev-pref](https://github.com/doeixd/jev-pref) | 15 | 1 | AGENTS.md나 CLAUDE.md의 프로젝트 규칙을 Jev 기반의 시맨틱 린터 규칙으로 변환해 코딩 에이전트의 코드 변경점을 검증하는 도구다.<br>코드 diff가 가변 모듈 상태를 추가하는지, API 영향도 레이블(none·additive·behavioral·breaking)이 무엇인지 등 관찰 가능한 의미적 기준을 분류하도록 묻는다.<br>정적 분석 도구가 잡기 어려운 의미론적 규칙을 이항 확률(p(true))이나 고정 레이블 분류로 처리하고, 이를 코딩 에이전트의 워크플로에 피드백하도록 설계했다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-09-18 |
 | [mblode/taste-lint](https://github.com/mblode/taste-lint) | 12 | 3 | Catch AI slop before you ship. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [virolea/lintus](https://github.com/virolea/lintus) | 12 | 0 | A linter whose rules are written in plain language. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [jpcamara/judgelint](https://github.com/jpcamara/judgelint) | 11 | 1 | Check code against conventions written in plain English, using decision models | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Jev-Engineering/TypeWright](https://github.com/Jev-Engineering/TypeWright) | 6 | 2 | 선언한 결정 규격과 데이터셋을 컴파일하여 외부 라이브러리 없이 실행 가능한 JSON 프로그램으로 내보내는 도구다.<br>README에 판단 지점 설명이 없다.<br>DSPy와 GEPA는 컴파일 단계에서만 최적화에 사용되며 런타임에는 무거운 의존성 없이 경량 프로그램으로 실행된다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [Eriskii/ErisLint](https://github.com/Eriskii/ErisLint) | 24 | 1 | Rust linter powered by configurable Jev rules, with a VS Code extension. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-18 |
+| [cline/plugins](https://github.com/cline/plugins) | 39 | 18 | Cline CLI 사용자가 추가 도구와 훅, 스킬을 확장할 수 있도록 제공되는 공식 큐레이션 플러그인 모음집이다.<br>README에 판단 지점 설명 없음<br>jev-browser를 통한 브라우저 작업 실행을 비롯해 서브에이전트 오케스트레이션, 파일 접근 제어 훅 등이 디렉터리별로 모듈화되어 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [ariel-frischer/jevkit](https://github.com/ariel-frischer/jevkit) | 5 | 1 | TypeSafe Jev API를 커맨드라인과 AI 에이전트에서 호출하고 질문 세트를 사전 검증하는 Rust 기반 CLI 도구다.<br>주어진 문장의 위험 여부 같은 확률(noul), 심각도 같은 레이블(choice), 긴급도 같은 등급(score)을 판정하도록 질문한다.<br>API 호출 전 잘못되거나 무의미한 질문 구성을 오프라인에서 0.5ms 만에 검사하는 13개 린트 규칙을 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [skydiving94/klint](https://github.com/skydiving94/klint) | 5 | 0 | 개발자가 자연어 규칙을 바탕으로 소스 코드, 패키지 구조, AI 변경 요약본의 의미와 아키텍처를 점검하도록 돕는 린터 도구다.<br>코드 조각이나 프로젝트 구조가 JSON 룰팩에 적힌 아키텍처 규칙을 위반했는지 통과, 실패, 무관, 근거 부족 중 하나로 판단하게 한다.<br>토큰을 생성하지 않고 단일 순방향 패스로 검사해 빠르며, 로컬 오픈가중치 모델과 원격 API를 모두 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [cephalization/jev-triage](https://github.com/cephalization/jev-triage) | 4 | 0 | 오픈소스 GitHub 리포지토리의 이슈와 PR을 동기화하여 분류하고 처리 방향을 협업 검토하는 멀티플레이어 트라이아지 대시보드다.<br>이슈 유형, 심각도, 시급성, 중복 여부, 그리고 메인테이너가 취해야 할 다음 조치(질문, 답변, 조사, 결정 필요, 등록, 종료 등)를 고정된 질의로 판단시킨다.<br>GitHub에 직접 쓰지 않는 읽기 전용 대시보드이며, 사람의 수정 내역을 보존해 추후 모델 실행에 반영하고 Rocicorp Zero로 상태를 실시간 복제한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-10-06 |
 | [managedcode/LlmTestServer](https://github.com/managedcode/LlmTestServer) | 13 | 2 | .NET 환경에서 외부 호출 없이 다양한 LLM과 판단 모델의 동작을 재현하고 검증할 수 있는 통합 테스트용 로컬 모의 서버다.<br>README에 판단 지점 설명이 없다.<br>13개 제공자 규격의 엔드포인트를 제공하며 프롬프트 캐시 적중률과 토큰 구성을 상세하게 기록하고 대시보드로 보여준다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
 | [frostney/clean-code-review](https://github.com/frostney/clean-code-review) | 12 | 1 | 깃허브 풀 리퀘스트나 코드 diff의 변경 파일을 Clean Code 원칙 기준으로 채점하고 리뷰를 생성하는 도구<br>각 코드 파일에 대해 로버트 C. 마틴의 Clean Code 관련 질문 세트를 확률 및 점수(확률/점수 형태)로 판단<br>Jev를 eve 에이전트 모델 어댑터로 연결해 병렬 평가하고, 해당 수치 결과를 바탕으로 Luna가 요약 리뷰를 작성 | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-10-13 |
 | [andletenkov/decisium](https://github.com/andletenkov/decisium) | 4 | 0 | decisium은 개발자가 별도의 셀렉터 작성 없이 Gherkin 문장으로 웹 UI 테스트를 자동화할 수 있게 돕는 도구다.<br>웹페이지에서 추출한 요소와 가능한 동작 목록 가운데 Gherkin 단계 문장에 들어맞는 대상을 확률 기반으로 선택하게 한다.<br>테스트 통과 여부는 코드가 직접 검증하며, 최초 실행 결과를 카세트로 저장해 CI 환경에서는 모델 호출 없이 그대로 재생한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [diegoag64/jev-inspector](https://github.com/diegoag64/jev-inspector) | 4 | 0 | TypeSafe API와 백엔드 간 트래픽을 로컬에서 가로채 요청과 응답을 시각적으로 분석하는 데스크톱 인스펙터 도구다.<br>README에 판단 지점 설명이 없다.<br>Rune 프레임워크 기반 Rust로 개발되었으며 중계 프록시인 jev-bridge를 사용해 기존 앱 코드 변경 없이 트래픽을 관찰한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-14 |
 | [narphorium/nl-logic-interpreter](https://github.com/narphorium/nl-logic-interpreter) | 10 | 0 | 자연어로 적은 사실과 규칙을 프롤로그 방식으로 해석해 목표를 단계별로 증명하는 논리 인터프리터다.<br>표현이 다른 두 문장이 같은 의미인지 검증하고 변수가 어떤 구문에 대응하는지 후보 목록에서 고르게 한다.<br>고전적인 논리식 단일화 과정을 언어 모델 판단으로 대체해 자연어 문맥 기반 변수 바인딩을 구현한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
 | [tyler-dot-earth/patdown](https://github.com/tyler-dot-earth/patdown) | 16 | 3 | Block, steer, and "fuzzy lint" with Jev to make agents follow your rules and conventions. CLI, github action, pi package, claude extension, and more. Built with Effect + TypeScript. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
 | [iamtoomas/JevLint](https://github.com/iamtoomas/JevLint) | 15 | 0 | Configurable semantic linting powered by Jev, with file-level NOUL judgments and a magic-strings plugin. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
+| [diegoag64/jev-devtools](https://github.com/diegoag64/jev-devtools) | 8 | 1 | 개발자가 웹 앱에서 TypeSafe Jev로 보낸 요청과 응답을 브라우저에서 시각적으로 검사하도록 돕는 React 인스펙터 도구다.<br>README에 판단 지점 설명이 없다.<br>서버 어댑터가 메모리에 기록한 요청을 SSE로 전달받아 React 드로어 컴포넌트에서 다이어그램과 확률 분포로 시각화한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [HyunjunJeon/jev-context](https://github.com/HyunjunJeon/jev-context) | 8 | 1 | Claude Code와 Codex 환경에서 컨텍스트 창 크기를 관리해 자동 압축을 늦추고 필요한 원문을 보존하는 개발 도구 플러그인이다.<br>100줄 이상의 파일을 읽을 때 이번 단계에 전체 내용이 필요한지와 압축 시 다음 단계에서 편집할 출력인지 등을 판단하게 한다.<br>프롬프트 캐시가 깨지지 않도록 출력 축소 전 원문을 별도 경로에 먼저 저장하고 캐시가 식었을 때만 압축을 유도한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
-| [blurman-ai/clean-contour](https://github.com/blurman-ai/clean-contour) | 3 | 2 | 코딩 에이전트가 상태 수명 주기를 다루는 코드에서 안티패턴을 찾아내도록 검사 카드와 규칙을 제공하는 정적 점검 도구다.<br>코드 조각이 검사 카드의 닫힌 질문 조건에 부합해 위반(dirty), 정상(clean), 판단 보류(unclear) 중 어디에 해당하는지 묻는다.<br>체크카드별 질문을 폐쇄형 예/아니오로 구조화하여 저렴한 소형 모델도 시험을 거쳐 규칙 검사에 활용할 수 있게 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
+| [blurman-ai/clean-contour](https://github.com/blurman-ai/clean-contour) | 3 | 2 | 코딩 에이전트가 상태 수명 주기를 다루는 코드에서 안티패턴을 찾아내도록 검사 카드와 규칙을 제공하는 정적 점검 도구다.<br>코드 조각이 검사 카드의 닫힌 질문 조건에 부합해 위반(dirty), 정상(clean), 판단 보류(unclear) 중 어디에 해당하는지 묻는다.<br>체크카드별 질문을 폐쇄형 예/아니오로 구조화하여 저렴한 소형 모델도 시험을 거쳐 규칙 검사에 활용할 수 있게 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [jv-k/deslopper](https://github.com/jv-k/deslopper) | 3 | 0 | 마크다운 문서에서 인공지능 특유의 상투적 문체 패턴을 규칙 기반으로 탐지하는 린터 도구다.<br>탐지된 문체 지적 사항마다 표현을 그대로 유지할지 아니면 다시 작성할지를 확률과 함께 판정하게 한다.<br>기본 검사는 네트워크나 모델 없이 규칙으로 빠르게 동작하며, Jev 판정은 검사 통과 여부를 바꾸지 않고 참고 의견만 덧붙인다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [sonald/cairn](https://github.com/sonald/cairn) | 3 | 0 | 작업 트리를 변경하지 않고 심볼 탐색과 깃 커밋 비교를 지원하는 맥용 읽기 전용 코드 리더 프로그램이다.<br>파일 개요를 만들 때 남겨둘 핵심 함수와 구문이 무엇인지 점수를 매겨 선택하도록 묻는다.<br>네트워크가 차단된 안전 모드를 기본으로 두며 Jev 키가 있을 때만 코드 뼈대 추출용 점수 계산을 온라인으로 요청한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [takeshiD/markdown-peek](https://github.com/takeshiD/markdown-peek) | 3 | 1 | 브라우저나 터미널에서 마크다운을 실시간으로 확인하고 문맥에 맞는 시각화 도구를 본문에 삽입해 주는 미리보기 도구다.<br>각 마크다운 본문 영역에 적합한 보조 읽기 도구 종류를 판별하도록 요청한다.<br>문서 전체를 새로고침하지 않고 변경된 블록만 부분 갱신하며, 판단 결과를 디스크에 캐시한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
@@ -81,7 +82,7 @@
 | [nozomi-koborinai/jev-spec](https://github.com/nozomi-koborinai/jev-spec) | 13 | 3 | ⚡ Catch spec drift on every commit: check your code against your Markdown specs with TypeSafe AI's Jev model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [getsentry/decision-model-linter](https://github.com/getsentry/decision-model-linter) | 4 | 0 | Lint files with rules a decision model answers | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [dskliarov/beamdash](https://github.com/dskliarov/beamdash) | 2 | 3 | 실행 중인 Erlang과 Elixir 노드에 연결해 프로세스 상태, 메모리 사용량, 시스템 부하를 웹 화면으로 확인하고 추적하는 개발 도구다.<br>README에 판단 지점 설명이 없다.<br>대상 노드에 runtime_tools를 별도로 설치하지 않고도 observer_backend 호출과 숨김 노드 연결 방식으로 실시간 정보를 수집한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [kibatche/paragone](https://github.com/kibatche/paragone) | 2 | 0 | 자바스크립트와 타입스크립트 코드를 정적 분석해 잠재적 취약점 후보를 추적하고 분류하는 보안 도구다.<br>추출한 코드 조각과 오염 경로를 바탕으로 실제 보안 취약점인지 판별하도록 choice 방식으로 질문한다.<br>대규모 압축 코드에서 싱크와 소스를 빠르게 추적한 뒤 선별된 후보만 판사 모드로 AI에게 보내 분류한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
+| [kibatche/paragone](https://github.com/kibatche/paragone) | 2 | 0 | 자바스크립트와 타입스크립트 코드를 정적 분석해 잠재적 취약점 후보를 추적하고 분류하는 보안 도구다.<br>추출한 코드 조각과 오염 경로를 바탕으로 실제 보안 취약점인지 판별하도록 choice 방식으로 질문한다.<br>대규모 압축 코드에서 싱크와 소스를 빠르게 추적한 뒤 선별된 후보만 판사 모드로 AI에게 보내 분류한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [KJLavender/ops-judge](https://github.com/KJLavender/ops-judge) | 2 | 0 | CI 실패 로그와 알림을 규칙, 의사결정 모델, 대규모 언어 모델, 사람 순으로 단계별 전달해 원인을 분류하는 도구다.<br>정규식 규칙으로 결론을 내리지 못한 CI 실패 로그와 환경 정보를 바탕으로 실패 원인 분류나 재실행 여부를 판별한다.<br>판단 계층마다 확률값을 보정하고 임계값을 넘지 못한 불확실한 경우만 상위 모델이나 사람 큐로 넘겨 감사 로그에 남긴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [matkatmusic/typesafe-playground](https://github.com/matkatmusic/typesafe-playground) | 2 | 0 | 개발자가 브라우저에서 TypeSafe와 SubQ API에 보낼 상태와 질문을 편집하고 응답을 테스트하는 로컬 웹 플레이그라운드다.<br>README에 판단 지점 설명이 없다.<br>Bun 기반 로컬 서버로 동작하며 질문 편집 시 자동 완성, 버전 관리, 공급자별 실행 결과 그래프 비교 기능을 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [PhilippElhaus/Codex-Decision](https://github.com/PhilippElhaus/Codex-Decision) | 2 | 1 | Codex 사용자가 로컬 도구 출력 결과에서 불필요한 반복 라인을 걸러내도록 돕는 플러그인이다.<br>README에 판단 지점 설명이 없다<br>VS Code 패널에서 생략 제안과 보존 라인을 관련도 막대로 시각화하고 원본 전체를 확인할 수 있는 링크를 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
@@ -95,14 +96,14 @@
 | [Amine-LG/IntentSQL](https://github.com/Amine-LG/IntentSQL) | 4 | 1 | 자연어로 SQLite 데이터베이스를 조회하고 수정하면서 쿼리 생성 과정을 단계별로 검사하는 도구다.<br>자연어 질의에 알맞은 테이블과 컬럼, 연산자를 선택하고 요청 내용이 빠짐없이 반영되었는지를 판단하게 한다.<br>자유로운 텍스트 생성 대신 작은 단위의 의미 판단과 결정론적 코드를 엮어 안전하게 SQL을 구성한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-10 |
 | [T7NCKE/Jevest](https://github.com/T7NCKE/Jevest) | 4 | 0 | LLM 풀 리퀘스트 리뷰 파이프라인에서 빠른 분류와 라우팅을 맡기는 자동 코드 리뷰 도구다.<br>PR 메타데이터와 코드 헝크의 유형, LLM이 찾아낸 지적 사항을 발행할지 질문으로 보낼지 여부 등을 판단하게 한다.<br>Jev는 코드 버그 자체를 직접 판별하지 않고 헝크 특성 분류나 지적 내용 라우팅 같은 메타 판단만 처리하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-12 |
 | [yehui-tang/jev-nlgrep](https://github.com/yehui-tang/jev-nlgrep) | 4 | 0 | 개발자가 정확한 단어나 규칙 없이 자연어로 코드, 문서, 로그 등의 의미를 검색할 때 쓰는 CLI 도구다.<br>주어진 텍스트 구간이 자연어로 표현된 조건이나 의미적 설명에 부합하는지 여부를 판단하게 한다.<br>정규식이나 AST 파서 없이 최대 40줄의 윈도를 바탕으로 확률적 판단을 수행하며 캐싱과 요청 수 제한 기능을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-09-20 |
-| [alex-dbs/coderuler](https://github.com/alex-dbs/coderuler) | 1 | 0 | 개발자가 프로젝트 코딩 규약과 보안 정책을 코드로 정의해 검사하는 CLI 린터 도구다.<br>선택된 코드 조각이 자연어로 명시된 보안 규약이나 복잡한 정책 지침을 준수하는지 판단하게 한다.<br>정규식이나 AST 기반 정적 분석과 더불어 문맥 파악이 필요한 검사에만 AI API를 호출하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [anilkay/MinimalNextOllamaChat](https://github.com/anilkay/MinimalNextOllamaChat) | 1 | 0 | OpenAI 호환 엔드포인트와 TypeSafe 모델을 연결해 채팅, 임베딩 비교, Jev 판단을 한 화면에서 테스트하는 웹 인터페이스다.<br>텍스트나 JSON 상태를 넣고 선택지 분류(Choice), 조건 부합 여부(Noul), 단계별 척도(Score) 질문을 정의해 확률 기반 답변을 얻는다.<br>API 요청을 Next.js 라우트 핸들러로 중계해 브라우저 CORS를 우회하고 429와 529 응답 발생 시 자동으로 재시도한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
+| [alex-dbs/coderuler](https://github.com/alex-dbs/coderuler) | 1 | 0 | 개발자가 프로젝트 코딩 규약과 보안 정책을 코드로 정의해 검사하는 CLI 린터 도구다.<br>선택된 코드 조각이 자연어로 명시된 보안 규약이나 복잡한 정책 지침을 준수하는지 판단하게 한다.<br>정규식이나 AST 기반 정적 분석과 더불어 문맥 파악이 필요한 검사에만 AI API를 호출하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [anilkay/MinimalNextOllamaChat](https://github.com/anilkay/MinimalNextOllamaChat) | 1 | 0 | OpenAI 호환 엔드포인트와 TypeSafe 모델을 연결해 채팅, 임베딩 비교, Jev 판단을 한 화면에서 테스트하는 웹 인터페이스다.<br>텍스트나 JSON 상태를 넣고 선택지 분류(Choice), 조건 부합 여부(Noul), 단계별 척도(Score) 질문을 정의해 확률 기반 답변을 얻는다.<br>API 요청을 Next.js 라우트 핸들러로 중계해 브라우저 CORS를 우회하고 429와 529 응답 발생 시 자동으로 재시도한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [bobbydeveaux/jev-lgtm](https://github.com/bobbydeveaux/jev-lgtm) | 1 | 0 | 풀 리퀘스트의 diff를 분석해 자동 승인할지 사람의 검토가 필요한지 판정하는 GitHub Action이다.<br>변경 사항의 병합 위험도 점수와 보안·검증 로직 약화 여부, 자격 증명 포함 여부, 프롬프트 인젝션 시도 여부 확률을 Jev에 묻는다.<br>긴 텍스트를 생성하는 대신 점수와 확률 값만 빠르게 받아온 뒤 정해진 임계치 규칙에 따라 최종 승인 여부를 결정한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [elcann7/jev-issue-triage](https://github.com/elcann7/jev-issue-triage) | 1 | 0 | 깃허브 저장소 관리자가 새로 등록된 이슈를 자동으로 분류하고 라벨과 우선순위를 지정할 때 사용하는 GitHub Action이다.<br>이슈가 버그인지, 재현 절차가 있는지, 보안 취약점이 있는지 등 8가지 질문의 확률과 4단계 심각도 등급을 묻는다.<br>모델이 텍스트나 라벨명을 직접 생성하지 않고 확률과 점수만 계산하며, 순수 자바스크립트 결정 테이블이 임계값에 따라 라벨을 붙인다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [emoubarak/account-state-check](https://github.com/emoubarak/account-state-check) | 1 | 0 | 개발자가 스테이징 환경에서 계정 권한과 결제 장벽을 테스트할 때 브라우저 에이전트로 조작하고 데이터베이스 상태로 검증하는 도구다.<br>README에 판단 지점 설명이 없다.<br>에이전트의 완료 응답만 믿지 않고 데이터베이스 실제 상태로 성공 여부를 가려내며 모바일 뷰포트 레이아웃 깨짐까지 함께 감지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [emoubarak/account-state-check](https://github.com/emoubarak/account-state-check) | 1 | 0 | 개발자가 스테이징 환경에서 계정 권한과 결제 장벽을 테스트할 때 브라우저 에이전트로 조작하고 데이터베이스 상태로 검증하는 도구다.<br>README에 판단 지점 설명이 없다.<br>에이전트의 완료 응답만 믿지 않고 데이터베이스 실제 상태로 성공 여부를 가려내며 모바일 뷰포트 레이아웃 깨짐까지 함께 감지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [fatelei/mysqlbot](https://github.com/fatelei/mysqlbot) | 1 | 0 | MySQL 데이터베이스 상태를 안전하게 읽기 전용으로 수집해 진단하고 AI 설명과 MCP 기능을 제공하는 Go 언어 기반 CLI 도구다.<br>README에 판단 지점 설명이 없다.<br>비즈니스 데이터를 조회하지 않고 성능 및 카탈로그 메타데이터만 단일 읽기 전용 세션으로 수집하며 MCP 표준 입출력 서버를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [Kelvin-Jesus/cadence](https://github.com/Kelvin-Jesus/cadence) | 1 | 0 | Claude Code에서 프롬프트별 작업 강도를 조절하고 컨텍스트 압축 시점을 안내해 토큰 비용을 절감하는 플러그인이다.<br>입력된 프롬프트나 서브에이전트 작업의 복잡도를 바탕으로 작업 강도를 low부터 max 중 어떤 단계로 지정할지 선택하게 한다.<br>판별 모델을 호출해 작업 강도를 정하고 벤치마크 명령어로 jev나 haiku 등 판별기 성능을 직접 비교할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [lecharles/typesafe-classifier-dashboard](https://github.com/lecharles/typesafe-classifier-dashboard) | 1 | 0 | Vercel AI Gateway나 Jev API를 연동해 텍스트를 구조적으로 분류하고 결과를 시각화해 주는 대시보드 웹 앱이다.<br>고객지원 이메일의 분류와 우선순위나 유튜브 영상의 낚시성 여부와 감정 같은 항목을 판별하도록 묻는다.<br>실제 Jev API 직접 호출과 일반 LLM 기반의 에뮬레이션을 모두 지원하며 zod로 응답 형식을 검증한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [lecharles/typesafe-classifier-dashboard](https://github.com/lecharles/typesafe-classifier-dashboard) | 1 | 0 | Vercel AI Gateway나 Jev API를 연동해 텍스트를 구조적으로 분류하고 결과를 시각화해 주는 대시보드 웹 앱이다.<br>고객지원 이메일의 분류와 우선순위나 유튜브 영상의 낚시성 여부와 감정 같은 항목을 판별하도록 묻는다.<br>실제 Jev API 직접 호출과 일반 LLM 기반의 에뮬레이션을 모두 지원하며 zod로 응답 형식을 검증한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [m-esm/fast-jev-compaction](https://github.com/m-esm/fast-jev-compaction) | 1 | 0 | Claude Code에서 대화 요약 대신 불필요한 도구 호출과 결과를 선별해 대화 컨텍스트를 압축하는 플러그인이자 라이브러리다.<br>과거의 각 도구 호출 내역과 실행 결과를 컨텍스트에 그대로 유지할 가치가 있는지 noul 질문으로 묻고 확률을 받는다.<br>대화 내용을 요약으로 왜곡하지 않고 원본을 보존하며, Jev 전송 전 개인정보와 시크릿을 자동으로 마스킹한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
 | [MarcelArt/kimeru](https://github.com/MarcelArt/kimeru) | 1 | 0 | Kimeru는 구조화 의사결정 모델을 웹 UI에서 직접 테스트하고 실행 결과를 관리할 수 있게 돕는 자체 호스팅 플레이그라운드 도구다.<br>텍스트나 JSON 상태 및 이미지 입력을 기반으로 Choice, Score, Noul, Box 형태의 질문을 모델에 던져 확률 분포와 판단 결과를 얻는다.<br>TanStack Start와 SQLite로 구축되었으며 실행 스냅샷 저장, JSON 내보내기, Box 응답 시 이미지 오버레이 시각화를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [nandotorres/terraform-plan-verdict](https://github.com/nandotorres/terraform-plan-verdict) | 1 | 0 | 개발자가 풀 리퀘스트에서 Terraform 계획의 파괴성과 보안 위험을 네 단계 등급으로 자동 판정하도록 돕는 GitHub 액션이다.<br>Terraform 계획 요약을 바탕으로 변경 영향 범위와 데이터 손실 위험을 고려해 전체 위험 등급을 판정하게 한다.<br>외부 호출 없는 규칙 기반 검사가 기본이며 외부 모델 사용 시에도 리소스 속성값을 제거한 요약본만 전달한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
@@ -119,7 +120,6 @@
 | [HMuSeaB/NewsPocket](https://github.com/HMuSeaB/NewsPocket) | 2 | 1 | 一个轻量级、自动化、零成本的新闻聚合助手。每天早上自动抓取全球优质新闻源（RSS/JSON API/自定义脚本），整理成精美的 HTML 简报发送到你的邮箱。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [linnoinen/claude-harness-mods](https://github.com/linnoinen/claude-harness-mods) | 2 | 0 | Some AI harness mods | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [youkiti/tiab-review-plugin](https://github.com/youkiti/tiab-review-plugin) | 2 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [zljr/file-guide](https://github.com/zljr/file-guide) | 2 | 1 | AI-assisted file organizer built on Electron + Vue 3 + TypeSafe (Jev) - AI 归档建议与逐层查找 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [arturobermejo/semcheck](https://github.com/arturobermejo/semcheck) | 2 | 0 | Go 소스 코드에서 AST로 대상 노드를 찾고 자연어 질문에 대한 언어 모델의 확률 판단으로 위반 사항을 잡는 시맨틱 린터 도구다.<br>로그에 개인정보가 찍히는지, 함수 이름과 달리 상태를 변경하는지 같은 닫힌 질문에 대해 모델이 예 혹은 아니오 확률을 판단하게 한다.<br>정적 분석기로 대상 노드와 타입 정보를 추출한 뒤 모델 답변을 캐싱하여 변경된 코드만 다시 검사하도록 최적화했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
 | [danielscoffee/AssertLens](https://github.com/danielscoffee/AssertLens) | 2 | 0 | AssertLens는 풀 리퀘스트나 로컬 작업 환경에서 격리된 테스트를 돌리고 소스 코드가 지정된 명제를 만족하는지 인공지능으로 검토하는 도구다.<br>선택된 소스 코드의 변경 전후 내용을 바탕으로 설정 파일에 적은 구체적이고 반증 가능한 명제가 참인지 거짓인지 판단하게 한다.<br>Bubblewrap으로 네트워크와 파일 시스템을 격리한 샌드박스에서 테스트 명령을 실행하며 런타임 의존성이나 별도 서버 없이 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
 | [GorOhanyan/decisions-mcp](https://github.com/GorOhanyan/decisions-mcp) | 2 | 1 | AI 코딩 에이전트가 대규모 코드베이스 전체를 직접 읽지 않고도 버그 위치를 찾거나 파일을 분류할 수 있게 돕는 MCP 서버다.<br>주어진 증상이나 질문에 부합하는 코드가 파일의 특정 청크에 존재하는지 점수를 매기고, 파일의 유형이나 예·아니오 사실 여부를 판단하게 한다.<br>대형 파일을 겹치는 청크로 쪼개어 1차로 유력한 청크를 찾은 뒤 40줄 단위 윈도로 다시 점수를 매겨 정확한 코드 범위를 짚어낸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
@@ -127,10 +127,10 @@
 | [Thingscorp/jev-crawlers](https://github.com/Thingscorp/jev-crawlers) | 2 | 1 | 개발자가 코드베이스의 잠재적 버그와 위험 패턴을 탐색하고 검증하기 위해 파이프라인으로 엮어 쓰는 유닉스 스타일 버그 분석 도구 모음이다.<br>각 코드 노드에 대해 취할 조치(choice), 버그 발생 확률(noul), 0에서 3까지의 위험도(score), 반증 가능한 증거 제시 여부를 판정하도록 묻는다.<br>jev-judge로 판정한 뒤 jev-verify 단계에서 인용된 파일과 줄 번호가 실제 디스크에 일치하는지 확인해 허위 보고를 걸러낸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [davisjiahao/notOnlyTranslator](https://github.com/davisjiahao/notOnlyTranslator) | 1 | 0 | Chrome/Edge browser extension that intelligently translates English content based on user's proficiency level | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [Hoppitbilbo/DebateAI](https://github.com/Hoppitbilbo/DebateAI) | 1 | 1 | Multilanguage App for  Support Debate practices in Schools. I  think that AI can support this practice. As a History Teacher i think to create something for me that everyone can use. I would  love that other teachers nerds like me can suggest other Critical_Thinking use of AI in schools | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
-| [pablozr/JevGuard](https://github.com/pablozr/JevGuard) | 1 | 0 | Semantic policy engine for AI coding agents. Reviews every agent change against your repo's plain-Markdown rules and reports PASS/WARN/FAIL per rule. Runs in the background for OpenCode and Claude Code, never blocks the agent, never edits your code. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [PAIR-code/canon-clerk](https://github.com/PAIR-code/canon-clerk) | 1 | 2 | Semantic linter, standard rulepack catalog, and open specification for project canons. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [pablozr/JevGuard](https://github.com/pablozr/JevGuard) | 1 | 0 | Semantic policy engine for AI coding agents. Reviews every agent change against your repo's plain-Markdown rules and reports PASS/WARN/FAIL per rule. Runs in the background for OpenCode and Claude Code, never blocks the agent, never edits your code. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [PAIR-code/canon-clerk](https://github.com/PAIR-code/canon-clerk) | 1 | 2 | Semantic linter, standard rulepack catalog, and open specification for project canons. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [sahildave/coduo-skills](https://github.com/sahildave/coduo-skills) | 1 | 0 | Coduo's skills for Claude Code: idea to epic to tickets to an unattended coduo-afk run to a landed PR. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [sugurutakahashi-1234/skills-sheet](https://github.com/sugurutakahashi-1234/skills-sheet) | 1 | 0 | Suguru Takahashi's skills sheet (resume). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [sugurutakahashi-1234/skills-sheet](https://github.com/sugurutakahashi-1234/skills-sheet) | 1 | 0 | Suguru Takahashi's skills sheet (resume). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [thejoeejoee/git-judge-commits](https://github.com/thejoeejoee/git-judge-commits) | 1 | 0 | ⚖️  Judge git commits with Jev: is it breaking, does it deserve attention, and does its message tell the truth? | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [vishnumagizh/Hackathon_browserstack](https://github.com/vishnumagizh/Hackathon_browserstack) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [awun8191/Interview-Preparation-AI-Website](https://github.com/awun8191/Interview-Preparation-AI-Website) | 3 | 0 | Voice-first interview coaching: answers are spoken or typed, transcribed, and scored against eleven communication frameworks. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
@@ -151,11 +151,10 @@
 | [bullbearbull/compaction-suggy](https://github.com/bullbearbull/compaction-suggy) | 0 | 0 | 웹 브라우저와 개발 환경에서 프롬프트의 주제 전환을 감지해 대화 분리나 컨텍스트 압축을 권하는 도구다.<br>새로운 프롬프트가 기존 대화 맥락에서 벗어난 무관한 주제인지 여부를 noul 확률로 판단하게 한다.<br>브라우저 확장 프로그램뿐 아니라 Claude Code와 OpenAI Codex의 프롬프트 훅과 플러그인으로도 작동한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [camegone/vscode-jev-linter](https://github.com/camegone/vscode-jev-linter) | 0 | 0 | 파일을 저장할 때 코드의 보안 취약점과 결함을 감지해 물결선으로 표시해 주는 VS Code 확장 프로그램이다.<br>분할한 코드 영역에 보안 취약점이나 오탈자 같은 결함이 존재하는지 여부를 판단하게 한다.<br>N진 분기 검색으로 여러 코드 범위를 한 번의 API 호출에 묶어 질의하며 블록 단위로 결과를 캐싱한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [cesarroger/jev-where](https://github.com/cesarroger/jev-where) | 0 | 0 | 애플리케이션 코드를 탐색해 정규식이나 휴리스틱 분기 중 Jev를 적용하기 좋은 결정 지점을 찾아 순위를 매겨 주는 Claude Code 플러그인이다.<br>README에 판단 지점 설명이 없다.<br>파이썬 기반 스캐너와 깃 커밋 이력을 활용해 자주 수정된 규칙을 찾고 검증된 오픈소스 도입 사례를 함께 대조해 준다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [charles161/skot](https://github.com/charles161/skot) | 0 | 0 | Skot은 브라우저에서 손그림 스타일 다이어그램을 빠르게 그리고 협업할 수 있는 인공지능 화이트보드 도구다.<br>사용자가 요소를 옮기거나 생성했을 때 다음에 이어질 작업 후보 3가지를 예측하고 우선순위를 정하게 묻는다.<br>API 키 없이 동작하는 로컬 휴리스틱과 WebRTC 기반 P2P 실시간 협업 및 반달 방지 기능을 갖추었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
+| [charles161/skot](https://github.com/charles161/skot) | 0 | 0 | Skot은 브라우저에서 손그림 스타일 다이어그램을 빠르게 그리고 협업할 수 있는 인공지능 화이트보드 도구다.<br>사용자가 요소를 옮기거나 생성했을 때 다음에 이어질 작업 후보 3가지를 예측하고 우선순위를 정하게 묻는다.<br>API 키 없이 동작하는 로컬 휴리스틱과 WebRTC 기반 P2P 실시간 협업 및 반달 방지 기능을 갖추었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [cou723/comment-philosophy-lint](https://github.com/cou723/comment-philosophy-lint) | 0 | 0 | 코드와 JSDoc 주석에 불필요하거나 부적절한 내용이 포함되어 있는지 점검하는 jev-lint 규칙 모음집이다.<br>주석이 코드를 단순히 반복하는지, 커밋에 남겨야 할 변경 이력이나 동기를 담았는지, 채택하지 않은 대안을 설명하는지 등을 확률로 판단하게 한다.<br>합성 데이터셋으로 임계값과 재현율을 검증하며, 로컬 환경의 과부하를 방지하기 위해 배치 크기와 동시성을 제어하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [damcb1/upskilling-mwc-taller](https://github.com/damcb1/upskilling-mwc-taller) | 0 | 0 | 바르셀로나 워크숍 참가자가 MCP UI와 WebMCP 및 Jev를 온라인 쇼핑몰 예제로 실습하도록 돕는 교육용 모노레포다.<br>README에 판단 지점 설명이 없다.<br>Cloudflare Workers 기반 프록시로 Jev와 OpenAI 호출을 중계해 워크숍 참가자가 단일 토큰으로 접속하게 구성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [davidesilver/agent-stack-optimizer](https://github.com/davidesilver/agent-stack-optimizer) | 0 | 0 | Claude Code와 Codex 환경에서 컨텍스트 임계치 경고와 문서 텍스트 변환으로 토큰 소모를 줄여주는 최적화 도구다.<br>README에 판단 지점 설명이 없다.<br>외부 의존성 없이 훅과 상태 표시줄 설정을 구성하며 모든 변경 사항을 이전 상태로 되돌리는 롤백 기능을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
-| [devcxl/agentic-action](https://github.com/devcxl/agentic-action) | 0 | 0 | GitHub 워크플로에서 코드 리뷰와 이슈 자동 분류 및 안전한 AI 에이전트 작업을 실행하는 액션 모음집이다.<br>새로 등록된 이슈 내용을 바탕으로 사전에 지정된 라벨 목록 중 적합한 카테고리가 무엇인지 분류하도록 요청한다.<br>민감 환경변수 격리 같은 보안 설정을 기본 적용하고 판별 신뢰도가 기준치에 못 미치면 안전하게 라벨 지정을 보류한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [ec812/typesafe-playground](https://github.com/ec812/typesafe-playground) | 0 | 0 | TypeSafe AI API의 구조화된 질의응답 기능을 브라우저에서 직접 시험해 볼 수 있는 Next.js 기반 플레이그라운드 웹 앱이다.<br>임의의 텍스트나 금융 뉴스를 입력하고 긴급도 여부(noul), 감성·투자 판단 분류(choice), 중요도 점수(score)를 묻는다.<br>자유 질문 모드뿐 아니라 주식 뉴스 분석 프리셋을 지원하며 실행한 평가 이력을 better-sqlite3 로컬 DB에 자동 저장한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [emacs-straight/ellama](https://github.com/emacs-straight/ellama) | 0 | 1 | 이 리포는 Emacs 환경에서 다양한 LLM 백엔드를 연결해 채팅, 텍스트 편집, 자율 코딩 에이전트 루프를 실행하도록 돕는 패키지다.<br>README에 판단 지점 설명이 없다.<br>llm 패키지를 사용해 로컬 Ollama부터 여러 상용 API까지 유연하게 교체할 수 있고 AGENTS.md 기반 도구 호출과 DLP 보안 검사 정책을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [Fred-Lee/dsh-work-mate](https://github.com/Fred-Lee/dsh-work-mate) | 0 | 0 | DeepSeek Harness 환경에서 변경 제안을 중심으로 8단계 소프트웨어 개발 생명주기와 작업 환경 격리를 관리하는 워크플로 플러그인이다.<br>제안 본문의 악의적 지시 주입 여부, 리뷰 지적의 심각도 등급, 구현 차분(diff)의 태스크 충족 여부를 판단하게 한다.<br>상태 머신을 건너뛸 수 없도록 강제하며, 작업 트리 자동 격리와 모델 판단층을 연계한 엄격한 품질 게이트를 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
@@ -166,13 +165,14 @@
 | [hffmnnj/opencode-jevpact](https://github.com/hffmnnj/opencode-jevpact) | 0 | 0 | OpenCode V2 환경에서 작업 흐름을 분석해 적절한 시점에 네이티브 컨텍스트 압축을 요청하는 플러그인이다.<br>최근 작업 흐름과 리포트를 보고 지금이 컨텍스트를 압축하기에 유용한 전환점인지 묻는다.<br>세션을 직접 요약하거나 수정하지 않고 판정만 비동기로 수행해 기본 모델 동작을 지연시키지 않는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [impactaky/herdr-quick-launch](https://github.com/impactaky/herdr-quick-launch) | 0 | 0 | 터미널 오버레이 창에서 프롬프트를 입력해 코딩 에이전트를 바로 실행하는 Herdr 도구다.<br>입력한 프롬프트에 적합한 작업 대상으로 기존 워크스페이스 목록이나 신규 생성을 선택지 중에서 고른다.<br>Rust로 작성되어 플러그인과 단독 바이너리를 모두 지원하며 워크스페이스 추천 시 공개용 메타데이터만 전송한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [infinitybricks/shrug-ai](https://github.com/infinitybricks/shrug-ai) | 0 | 0 | TypeSafe System One과 OpenAI Decisions 규격을 그대로 흉내 내어 무작위 값으로 즉시 응답하는 목(mock) HTTP 서버다.<br>상담 팀 배정(choice), 환불 요청 여부(noul), 긴급도 단계(score) 같은 판단 요청에 난수를 뽑아 답한다.<br>실제 인공지능 모델 추론 없이 난수 생성기만 돌아가므로 응답이 1밀리초도 걸리지 않으며 가중치 조절도 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
-| [intyga-dev/intelligence](https://github.com/intyga-dev/intelligence) | 0 | 0 | 엔지니어링 팀이 원격 측정 지표와 배포, 인증 이벤트를 연계해 실제 주의가 필요한 발견 사항만 추려보는 셀프 호스팅 관측 플랫폼이다.<br>README에 판단 지점 설명이 없다.<br>결정론적 증거를 타입 수준에서 강제하며 인공지능 검토는 기본적으로 꺼져 있고 자문 용도로만 작동하도록 제한했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
-| [jander99/ai-review-action](https://github.com/jander99/ai-review-action) | 0 | 0 | 풀 리퀘스트나 커밋 변경점을 LLM으로 검토한 뒤 판단 API로 검증해 PR 리뷰나 체크 런을 남기는 GitHub 액션이다.<br>LLM이 제안한 각 코드 리뷰 지적 사항을 keep, uncertain, drop 정책에 맞춰 평가해 채택 여부를 판정한다.<br>리뷰 내용을 작성하는 제안 LLM과 이를 검증하는 판정 API를 서로 독립적으로 분리해 조합하도록 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
+| [intyga-dev/intelligence](https://github.com/intyga-dev/intelligence) | 0 | 0 | 엔지니어링 팀이 원격 측정 지표와 배포, 인증 이벤트를 연계해 실제 주의가 필요한 발견 사항만 추려보는 셀프 호스팅 관측 플랫폼이다.<br>README에 판단 지점 설명이 없다.<br>결정론적 증거를 타입 수준에서 강제하며 인공지능 검토는 기본적으로 꺼져 있고 자문 용도로만 작동하도록 제한했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [jander99/ai-review-action](https://github.com/jander99/ai-review-action) | 0 | 0 | 풀 리퀘스트나 커밋 변경점을 LLM으로 검토한 뒤 판단 API로 검증해 PR 리뷰나 체크 런을 남기는 GitHub 액션이다.<br>LLM이 제안한 각 코드 리뷰 지적 사항을 keep, uncertain, drop 정책에 맞춰 평가해 채택 여부를 판정한다.<br>리뷰 내용을 작성하는 제안 LLM과 이를 검증하는 판정 API를 서로 독립적으로 분리해 조합하도록 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [jennymaeleidig/dotfiles](https://github.com/jennymaeleidig/dotfiles) | 0 | 0 | macOS와 UTM 기반 Ubuntu 가상머신 환경을 chezmoi 도구로 동기화하고 구성하는 개인 설정 저장소다.<br>README에 판단 지점 설명이 없다.<br>가상머신 그래픽 문제를 피하려 특정 앱에만 소프트웨어 렌더링 래퍼를 씌우고 chezmoi 실행 단계를 엄격히 관리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [JordanScarrott/atlassian-chrome-extension](https://github.com/JordanScarrott/atlassian-chrome-extension) | 0 | 0 | Bitbucket과 GitHub의 풀 리퀘스트 및 Jira 티켓을 브라우저 툴바에서 관리하도록 돕는 크롬 확장 프로그램이다.<br>풀 리퀘스트 메타데이터와 diffstat을 바탕으로 리뷰에 드는 공수 등급과 배포 위험도 점수를 판정한다.<br>원시 코드 diff 대신 커밋 메타데이터만 전송하며 신뢰도 75퍼센트 이상일 때만 배지를 붙인다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
+| [kangmomin/minmo-cli](https://github.com/kangmomin/minmo-cli) | 0 | 0 | GitHub 조직과 이슈를 탐색하고 git worktree 기반 개발 환경과 터미널, PR 작성을 통합 관리하는 데스크톱 및 CLI 도구다.<br>README에 판단 지점 설명이 없다.<br>Go 백엔드와 SQLite, Tauri 기반 데스크톱 앱과 원격 CLI를 모노레포로 구성해 SSH 역터널 및 기기 코드 로그인으로 연동한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [Kentucky-Open-Science/llm-basics](https://github.com/Kentucky-Open-Science/llm-basics) | 0 | 0 | OpenAI 호환 API 서버를 대상으로 대화, 멀티모달, 임베딩 등 다양한 AI 기능을 호출해보는 예제 스크립트 모음이다.<br>README에 판단 지점 설명이 없다<br>일반적인 언어 모델 기능 외에 TypeSafe System One 의사결정 엔드포인트 호환성과 할당량 제한 동작을 점검하는 스크립트를 함께 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [krishnakanthb13/JEV-testing](https://github.com/krishnakanthb13/JEV-testing) | 0 | 0 | 개발자가 웹 브라우저에서 TypeSafe Jev 모델의 구조화된 판단 API를 직접 구성하고 시험해 보는 테스트 콘솔이다.<br>상태 데이터와 이미지에 대해 noul(확률), choice(선택지), score(등급), box(좌표) 질문을 던져 구조화된 판단을 받는다.<br>공식 API의 CORS 차단을 해결하기 위해 127.0.0.1 전용 경량 프록시 서버를 함께 구동하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [Lasimeri/xks-toolintercept-folder_mngmt](https://github.com/Lasimeri/xks-toolintercept-folder_mngmt) | 0 | 0 | 코딩 에이전트가 생성하는 파일과 폴더의 위치와 이름을 정해진 규격에 맞춰 검사하고 배치하는 개발 도구다.<br>새로 만드는 파일이 정의된 역할 폴더 중 어디에 속하는지와 파일명이 내용을 적절히 드러내는지 선택지로 묻는다.<br>기본 규칙으로 걸러지지 않은 경우만 모델을 호출하며 모델의 선택 확률이 0.5 이상일 때만 새 경로를 제안하거나 차단한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [Lasimeri/xks-toolintercept-folder_mngmt](https://github.com/Lasimeri/xks-toolintercept-folder_mngmt) | 0 | 0 | 코딩 에이전트가 생성하는 파일과 폴더의 위치와 이름을 정해진 규격에 맞춰 검사하고 배치하는 개발 도구다.<br>새로 만드는 파일이 정의된 역할 폴더 중 어디에 속하는지와 파일명이 내용을 적절히 드러내는지 선택지로 묻는다.<br>기본 규칙으로 걸러지지 않은 경우만 모델을 호출하며 모델의 선택 확률이 0.5 이상일 때만 새 경로를 제안하거나 차단한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [laurentHYZ/jev-classifier](https://github.com/laurentHYZ/jev-classifier) | 0 | 0 | 브라우저에서 OpenRouter의 Decisions API를 직접 호출해 텍스트를 분류하고 결과를 확인하는 정적 웹 도구다.<br>텍스트를 입력받아 선택지 분류(choice), 점수 매기기(score), 진위 확률 판별(noul) 형태로 정의한 질문에 대해 Jev의 답변을 구한다.<br>빌드 과정이나 백엔드 서버 없이 브라우저에서 사용자의 API 키로 OpenRouter 엔드포인트를 직접 호출해 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [leowilkin/sauron](https://github.com/leowilkin/sauron) | 0 | 0 | Claude Code 작업 내역과 소요 시간을 로컬에 기록해 개발자와 AI의 기여 시간을 측정하는 시간 추적 도구다.<br>프롬프트 텍스트를 바탕으로 사용자가 개발 과정에서 생산적으로 고민하고 분투한 시간을 추정하게 한다.<br>본문 내용 없이 타임스탬프와 개수만 해시 체인 JSONL로 안전하게 기록하며 오프라인 로컬 대시보드를 함께 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [lidessen/crabbro](https://github.com/lidessen/crabbro) | 0 | 0 | 에이전트가 제어하고 사람이 검사할 수 있도록 트래픽 기록과 규칙 적용을 지원하는 로컬 HTTP 프록시다.<br>자연어 설명과 일치하는 요청 흐름을 고르거나 적절한 모의 응답 규칙을 선택·작성하도록 묻는다.<br>Go 언어로 작성된 데몬 기반 프록시이며 typesafe-jev를 포함한 자체 LLM 및 판단 게이트웨이를 내장한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
@@ -186,23 +186,24 @@
 | [mytecor/parser](https://github.com/mytecor/parser) | 0 | 0 | Tree-sitter와 ast-grep을 바탕으로 문서에서 구조화된 데이터를 추출하고 깨진 규칙을 스스로 고치는 Rust 라이브러리다.<br>매칭에 실패한 필수 규칙을 대체할 수 있도록 생성한 후보 규칙 목록 가운데 적합한 규칙을 choice 형태로 선택하게 한다.<br>후보 규칙을 한 번의 배치 요청으로 보내고 통과된 규칙은 긍정·부정 픽스처 검증을 거쳐 원자적으로 반영한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [nanangkurnim-svg/fast-clef-compaction](https://github.com/nanangkurnim-svg/fast-clef-compaction) | 0 | 0 | Claude Code의 대화 압축 요약 대신 불필요한 도구 호출과 결과를 제거해 원문을 보존하는 플러그인이자 npm 라이브러리다.<br>각 도구 호출 정보와 그 실행 결과 내용을 원문 그대로 남겨둘 필요가 있는지 noul 판단을 묻는다.<br>요약 모델 대신 판단 모델을 써서 대화 내용을 왜곡 없이 유지하며, Cloudflare Workers AI의 Clef 모델을 호출하도록 fast-jev-compaction을 포크했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [neostryder/augur](https://github.com/neostryder/augur) | 0 | 0 | Claude, Codex, Jev 등 여러 AI 서비스의 요금제 사용량과 크레딧 잔액을 시스템 트레이나 모바일 화면에서 확인하는 모니터링 도구다.<br>README에 판단 지점 설명이 없다.<br>각 서비스의 로컬 로그인 세션이나 JSON 엔드포인트를 직접 조회해 사용량을 갱신하고 한도 소진 속도가 빠르면 경고를 보낸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [olk/design-pattern-mcp](https://github.com/olk/design-pattern-mcp) | 0 | 0 | AI 코딩 에이전트가 요구사항에 맞는 소프트웨어 디자인 패턴을 탐색하고 구현 설계를 생성하도록 돕는 MCP 서버다.<br>주어진 요구사항 설명에 부합하는 최적의 주 디자인 패턴과 보조 패턴 조합을 선택하고 설계 품질을 평가하게 한다.<br>486개 패턴 카탈로그와 13개 언어 구현체를 지원하며 8가지 설계 품질 축을 기준으로 제안된 설계를 검증한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [olk/design-pattern-mcp](https://github.com/olk/design-pattern-mcp) | 0 | 0 | AI 코딩 에이전트가 요구사항에 맞는 소프트웨어 디자인 패턴을 탐색하고 구현 설계를 생성하도록 돕는 MCP 서버다.<br>주어진 요구사항 설명에 부합하는 최적의 주 디자인 패턴과 보조 패턴 조합을 선택하고 설계 품질을 평가하게 한다.<br>486개 패턴 카탈로그와 13개 언어 구현체를 지원하며 8가지 설계 품질 축을 기준으로 제안된 설계를 검증한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [omarch7/dotfiles](https://github.com/omarch7/dotfiles) | 0 | 0 | 개발자가 Neovim과 tmux 및 Starship 환경을 구성하기 위해 사용하는 개인 설정 모음이다.<br>README에 판단 지점 설명이 없다<br>lazy.nvim 기반으로 설정을 모듈화하고 GNU Stow 패키지 구조에 맞춰 디렉터리를 배치했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [openabdev/nearpush](https://github.com/openabdev/nearpush) | 0 | 1 | 코딩 에이전트의 상태를 받아 같은 테일스케일 네트워크 내 스마트폰 화면에 실시간 카드로 띄워 주는 데몬 도구다.<br>에이전트가 작업을 멈춘 시점에 사용자의 차례인지 혹은 작업 완료인지 상태를 noul 점수로 분류해 판단한다.<br>Rust로 작성한 경량 데몬과 CLI에 macOS 메뉴바 앱을 결합했고 웹소켓으로 모바일 웹 화면에 상태를 갱신한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [paulinevos/label-classifier](https://github.com/paulinevos/label-classifier) | 0 | 0 | 풀 리퀘스트의 제목과 커밋 및 변경 내역을 바탕으로 적절한 라벨을 제안하는 PHP 기반 깃허브 액션 도구다.<br>PR 문맥이 각 라벨에 정의된 정책 질문에 부합하는지 예/아니오 확률로 판단하게 한다.<br>PR 전체 문맥을 공유하면서 라벨마다 독립적인 질문을 던지고, PHP에서 라벨별 임계값과 모드를 대조해 추천 대상을 가려낸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [pmn4/decide](https://github.com/pmn4/decide) | 0 | 0 | TypeSafe Jev나 OpenAI 같은 엔진을 프로필로 지정해 터미널에서 예/아니오, 선택, 채점 판단을 실행하는 명령줄 도구다.<br>긴급성 여부나 담당 팀 분류처럼 사용자가 명령줄 옵션이나 JSON 파일로 전달한 질문과 맥락을 바탕으로 판단 결과를 받는다.<br>엔진 어댑터 구조로 다양한 모델을 교체할 수 있고 디렉터리별 프로필 고정 기능과 질문·맥락의 일괄 배치 처리를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [rajnandan1/sensibility](https://github.com/rajnandan1/sensibility) | 0 | 0 | Claude Code 사용자가 코드 변경 검증, 위험 명령어 차단, 작업 완료 여부 판정에 쓰는 Claude Code 플러그인이다.<br>실행할 셸 명령어가 위험하거나 파괴적인지, 코드 변경 내용이 티켓과 맞는지, 작업을 온전히 끝냈는지 묻는다.<br>재사용할 검사 규칙을 배터리라는 JSON 파일로 정의하고, 훅을 걸어 명령어 실행 전이나 작업 종료 시 자동으로 판정한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [schlich/jj-graph](https://github.com/schlich/jj-graph) | 0 | 0 | Jujutsu(jj) 버전 관리 시스템의 리비전 그래프를 터치로 조작하고 리라이트 작업을 미리 실행해 볼 수 있게 지원하는 웹 UI 도구다.<br>README에 판단 지점 설명이 없다.<br>그래프에서 카드를 드래그해 동작을 시험할 때 Apply를 누르기 전까지는 변경 사항을 실제 작업 트리에 통합하지 않고 가상 연산으로만 누적한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
+| [serkanmulayim/llm-chat](https://github.com/serkanmulayim/llm-chat) | 0 | 0 | 로컬 LLM 서버에서 일반 대화와 JEV 형식의 판단 API를 직접 호출하고 시험할 수 있는 웹 UI 도구다.<br>입력된 텍스트나 이미지를 바탕으로 사용자가 정의한 참·거짓(noul), 다지선다(choice), 척도 점수(score)를 모델에게 묻고 확률로 판단하게 한다.<br>일반 채팅 모델을 그대로 쓰면서 다음 토큰 확률로 점수를 계산하고 바로 쓸 수 있는 curl 명령어를 만들어준다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-29 |
 | [skipsleep30-dev/pr-risk-guard](https://github.com/skipsleep30-dev/pr-risk-guard) | 0 | 0 | 깃허브 웹훅이나 REST API로 전달된 풀 리퀘스트 메타데이터를 분석해 변경 위험도를 평가하는 자바 애플리케이션이다.<br>PR 위험 등급(Choice), 보안 민감 변경 여부(Noul), 테스트 적절성(Score), 사람의 직접 검토 필요 여부(Noul)를 판단한다.<br>규칙 기반 엔진과 Jev를 설정으로 교체할 수 있으며, 모델 확신도가 낮거나 위험도가 높으면 사람 검토 대상으로 넘긴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [talbet/traits](https://github.com/talbet/traits) | 0 | 0 | 개발자가 마크다운 파일로 정의한 코딩 규칙에 변경 사항이 어긋나는지 판단 모델로 점검하는 CLI 도구다.<br>코드 변경 덩어리가 마크다운으로 정의된 코딩 규칙 요구사항을 위반했는지 확률로 묻는다.<br>Go 단일 바이너리로 구현되어 Claude Code나 Codex 훅 및 CI 환경에 바로 연동되며 검사 결과를 로컬 캐시에 저장한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [threeaio/sideview](https://github.com/threeaio/sideview) | 0 | 0 | 개발자가 코딩 에이전트와 함께 스크린샷 위에 시각적 메모를 남기며 UI를 수정하도록 돕는 macOS 캔버스 앱이다.<br>사용자의 자연어 음성 명령 문장이 현재 화면에서 실행 가능한 후보 동작 중 어느 명령에 해당하는지 고르게 한다.<br>whisper.cpp로 음성을 받아 적은 뒤 정해진 명령어와 일치하지 않을 때만 Jev를 호출해 화면 맥락에 맞는 명령을 찾는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [toasterman234/jeview](https://github.com/toasterman234/jeview) | 0 | 0 | TypeSafe Jev API 호출을 로컬 SQLite에 기록하고 실시간 맵으로 시각화해 주는 게이트웨이 도구다.<br>데모에서는 고객지원 문의의 분류와 긴급도 및 담당 팀을 정하거나 미니 게임의 캐릭터 이동 동작을 판단한다.<br>외부 의존성 없이 순수 Node 24로 실행되며 커스텀 헤더를 이용해 요청 간의 인과관계를 그래프 맵으로 구성한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [tohtana/jev-gpu-tests](https://github.com/tohtana/jev-gpu-tests) | 0 | 0 | 풀 리퀘스트의 변경 내역을 바탕으로 GPU 테스트 실행이 필요한지 판별하는 파이썬 라이브러리다.<br>PR의 제목, 본문, 변경 파일 목록, diff를 바탕으로 GPU 실행 검증이 필요한지 또는 GPU 테스트를 건너뛸 수 있는지 묻는다.<br>외부 런타임 의존성이 없으며, 불완전하거나 바이너리 패치가 포함된 diff는 사전에 검증하여 원격 API 호출을 차단한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
-| [UnitVectorY-Labs/prompt2json](https://github.com/UnitVectorY-Labs/prompt2json) | 0 | 0 | 쉘 환경에서 LLM과 System One API를 호출해 스키마 검증을 거친 JSON과 판단 결과를 받는 명령줄 도구다.<br>README에 판단 지점 설명이 없다.<br>네이티브 System One API 호출뿐 아니라 일반 LLM의 정형 출력 기능을 써서 Jev 결정을 시뮬레이션할 수도 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [UnitVectorY-Labs/prompt2json](https://github.com/UnitVectorY-Labs/prompt2json) | 0 | 0 | 쉘 환경에서 LLM과 System One API를 호출해 스키마 검증을 거친 JSON과 판단 결과를 받는 명령줄 도구다.<br>README에 판단 지점 설명이 없다.<br>네이티브 System One API 호출뿐 아니라 일반 LLM의 정형 출력 기능을 써서 Jev 결정을 시뮬레이션할 수도 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [vadidshaikh/metrics.ai](https://github.com/vadidshaikh/metrics.ai) | 0 | 0 | 코드 변경에 따른 성능 변화와 AST diff를 측정해 이력서용 문구와 면접 답변으로 바꿔주는 개발자 도구다.<br>벤치마크 결과가 이력서에 넣을 만한지(noul), 영향도 등급(score), 가장 적합한 직군(choice)을 판별한다.<br>측정되지 않은 숫자의 환각을 파이썬 단에서 차단하고 Jev 판정이 낮으면 생성을 멈춘다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [VladimirMonin/decide-mcp](https://github.com/VladimirMonin/decide-mcp) | 0 | 0 | 대량의 코드와 실행 로그를 에이전트 문맥에 직접 넣지 않고 decision 모델로 나누어 분석해 주는 MCP 도구다.<br>사용자가 넘긴 JSON 루브릭 기준에 따라 대상 코드와 로그 데이터에 오류나 특정 결함이 있는지 묻는다.<br>외부 에이전트 문맥을 아끼기 위해 로컬 파일을 직접 배치로 읽어 모델에 질의하고 확률 결과를 SQLite에 기록한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
 | [ygorazambuja/commit-ia-task](https://github.com/ygorazambuja/commit-ia-task) | 0 | 0 | 깃 저장소의 변경 사항을 분석해 파일 단위 작업을 만들고 Azure DevOps 작업 항목이나 CSV로 등록하는 CLI 도구다.<br>각 작업이 서비스 카탈로그의 어떤 SPF ID 항목에 해당하는지 분류하도록 Jev에게 요청한다.<br>OpenAI뿐 아니라 터미널 세션의 Claude Code나 Codex CLI 도구를 백엔드로 활용하며 Jev 분류는 옵션으로 대체할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
-| [zsiegel92/jevlint](https://github.com/zsiegel92/jevlint) | 0 | 0 | jevlint는 마크다운으로 정의한 규칙에 따라 소스 코드를 검사하는 Jev 기반 시맨틱 린터다.<br>각 파일이 마크다운 규칙을 위반했는지 여부와 신뢰도를 Jev로 판별하고 위반 줄 위치를 찾는다.<br>규칙별 판정을 독립적으로 캐시하며 CLI 감시 모드와 VS Code 연동 진단을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
+| [zsiegel92/jevlint](https://github.com/zsiegel92/jevlint) | 0 | 0 | jevlint는 마크다운으로 정의한 규칙에 따라 소스 코드를 검사하는 Jev 기반 시맨틱 린터다.<br>각 파일이 마크다운 규칙을 위반했는지 여부와 신뢰도를 Jev로 판별하고 위반 줄 위치를 찾는다.<br>규칙별 판정을 독립적으로 캐시하며 CLI 감시 모드와 VS Code 연동 진단을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [groktopus/codereview](https://github.com/groktopus/codereview) | 4 | 0 | Deterministic, bounded AI code review harness with CLI and GitHub Actions integration | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [AlexFives/nlgrep](https://github.com/AlexFives/nlgrep) | 1 | 0 | 자연어 질의를 기준으로 입력된 텍스트 각 줄의 부합 여부를 판별해 걸러내는 커맨드라인 도구다.<br>각 입력 줄이 자연어로 작성된 조건에 해당하는지 여부를 noul 확률값으로 묻는다.<br>줄 단위 분류 요청을 비동기 병렬로 처리하며 임계값 기준에 따라 일치하는 줄만 출력하거나 JSON Lines 형태로 내보낸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-21 |
 | [ashafizullah/jev-triage](https://github.com/ashafizullah/jev-triage) | 1 | 0 | 오픈소스 관리자가 깃허브 이슈와 풀 리퀘스트를 자동으로 검토하고 분류하도록 돕는 Probot 기반 트리아지 도구다.<br>등록된 항목의 카테고리와 영향도 점수, 정보 완성도, 스팸 여부, 기존 이슈와의 중복 확률을 질문해 판단을 구한다.<br>텍스트 생성 없이 타입화된 확률 기반 결정을 한 번에 병렬로 받아오며 신뢰도가 낮으면 사람에게 검토를 넘긴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
@@ -219,6 +220,7 @@
 | [krisitown/jev-quality-gate](https://github.com/krisitown/jev-quality-gate) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [lpliu-art/kestrel](https://github.com/lpliu-art/kestrel) | 2 | 0 | 🦅 AI code review with calibrated, line-anchored findings, not LLM guesswork. TS/JS, Python, Java, Go, Rust, C#. CLI + GitHub Action + agent skill, SARIF &amp; PR gate. 多语言 AI 代码评审 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [rf-camillo/jev-aplausometro](https://github.com/rf-camillo/jev-aplausometro) | 2 | 0 | Cole seu post e veja uma plateia de leitores reagir em tempo real, com as probabilidades calibradas do Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
+| [zljr/file-guide](https://github.com/zljr/file-guide) | 2 | 1 | AI-assisted file organizer built on Electron + Vue 3 + TypeSafe (Jev) - AI 归档建议与逐层查找 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [11lein/ai-mail-cleaner](https://github.com/11lein/ai-mail-cleaner) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [a-mcf/kev-container](https://github.com/a-mcf/kev-container) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [actions-marketplace-validations/nandotorres_terraform-plan-verdict](https://github.com/actions-marketplace-validations/nandotorres_terraform-plan-verdict) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
@@ -249,11 +251,10 @@
 | [OctaviusLeo/Finetune-And-Serve](https://github.com/OctaviusLeo/Finetune-And-Serve) | 0 | 0 | LoRA fine-tune of Qwen2.5-1.5B-Instruct for intent-and-slot JSON on MASSIVE (F1 0.85 vs 0.36 few-shot base), quantized to GGUF Q4_K_M with llama.cpp, served via an OpenAI-compatible llama-server and load-tested on one RTX 3080. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [oyvindsbk/mathjul](https://github.com/oyvindsbk/mathjul) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [PatchworkMD/open-app-catalog](https://github.com/PatchworkMD/open-app-catalog) | 0 | 0 | Open-source App Store chart catalog, auto-updated daily from Apple's public APIs only | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [pedropaulovc/hindsight](https://github.com/pedropaulovc/hindsight) | 0 | 0 | Azure deployment for a self-hosted Hindsight memory service | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [petrkrapek/SULWE](https://github.com/petrkrapek/SULWE) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [rfxlamia/ce](https://github.com/rfxlamia/ce) | 0 | 0 | Continuous Evidence is a ... | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [ryamgoh/checkers-vs-jev](https://github.com/ryamgoh/checkers-vs-jev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [smykla-skalski/bosun](https://github.com/smykla-skalski/bosun) | 0 | 0 | A Discord bot for community automation and server operations. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [smykla-skalski/bosun](https://github.com/smykla-skalski/bosun) | 0 | 0 | A Discord bot for community automation and server operations. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [soloiaros/p99-feature-builder](https://github.com/soloiaros/p99-feature-builder) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [sumildesai/recipe-roulette](https://github.com/sumildesai/recipe-roulette) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [tadiwachirambamhanda-cyber/tadiwachirambamhanda-cyber](https://github.com/tadiwachirambamhanda-cyber/tadiwachirambamhanda-cyber) | 0 | 0 | Tadiwa Chirambamhanda: AI automation and full-stack developer, Dubai. Portfolio and case studies. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
@@ -261,7 +262,9 @@
 | [uraruguy/third-wheel](https://github.com/uraruguy/third-wheel) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [vankhangfet/safesitecheck](https://github.com/vankhangfet/safesitecheck) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [ventsislavnikolov/squadsix](https://github.com/ventsislavnikolov/squadsix) | 0 | 0 | Fair 6-a-side teams for the office game: sign-up, Jev-picked options, voting | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [vsl/ai-text-enhancer](https://github.com/vsl/ai-text-enhancer) | 0 | 0 | AI Text Enhancer UI and Supabase backend monorepo | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [ynchak/ccc-app](https://github.com/ynchak/ccc-app) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [yosit/dot-pi](https://github.com/yosit/dot-pi) | 0 | 0 | Pi coding-agent extensions: Claude-Code-style statusline, plus TypeSafe Jev guardrails — auto thinking level, verify-before-done gate, AskUserQuestion enforcer, retry-loop detector | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [aarock1234/slopscan](https://github.com/aarock1234/slopscan) | 1 | 0 | scores a git diff for slop: hacky, non-idiomatic, non-future-proof TypeScript and Go | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-12 |
 | [Bnymn1306/jev-github-quality-gate](https://github.com/Bnymn1306/jev-github-quality-gate) | 1 | 0 | A Jev-powered quality gate for GitHub issues, pull requests, and commits. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [criguex/jev-test-impact](https://github.com/criguex/jev-test-impact) | 1 | 0 | Run only the tests your change touched: import graph + ownership rules first, Jev decides the ambiguous rest, fail-safe to the full suite. Replay benchmark with real ground truth. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
@@ -285,6 +288,7 @@
 | [brickfrog/moongate](https://github.com/brickfrog/moongate) | 0 | 0 | 개발자가 풀 리퀘스트 diff를 지정한 시맨틱 규칙에 따라 자동 검사할 때 쓰는 깃허브 액션 도구다.<br>diff 변경 사항이 자격 증명 로깅이나 인증 누락 같은 규칙을 위반했는지 violation, compliant, insufficient_evidence 중 하나로 판단한다.<br>규칙과 기준을 베이스 커밋에서 읽어와 PR에서 자체 규칙을 조작하지 못하도록 막고 임계값에 따라 종료 코드를 정한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
 | [comeonzhj/askJev](https://github.com/comeonzhj/askJev) | 0 | 0 | 사용자가 배경 상황과 질문을 입력하고 choice, score, noul 형식으로 즉각 결정을 확인하도록 돕는 정적 웹 인터페이스다.<br>사용자가 입력한 상황을 바탕으로 여러 선택지 중 하나를 고르거나 점수 등급을 매기거나 예/아니오 확률을 판정하도록 묻는다.<br>빌드 과정 없이 세 개의 정적 파일로만 동작하며 브라우저 CORS 제약을 풀기 위한 중계 프록시 설정을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
 | [damiensmith1/llm-cassette](https://github.com/damiensmith1/llm-cassette) | 0 | 0 | 프롬프트가 수정되어도 기존 모의 응답을 재사용할 수 있도록 판정 모델을 결합한 자바스크립트 테스트용 LLM 호출 기록·재생 도구다.<br>프롬프트 내용이 바뀌었을 때 이전에 저장해 둔 응답이 새로운 프롬프트에도 여전히 적절한 답변인지 판정하게 한다.<br>기본 판정자로 Jev를 사용하며 판정 결과까지 카세트 파일에 저장해 CI 환경에서 추가 API 호출 없이 결정론적으로 테스트를 재생한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
+| [devcxl/agentic-action](https://github.com/devcxl/agentic-action) | 0 | 0 | GitHub 워크플로에서 코드 리뷰와 이슈 자동 분류 및 안전한 AI 에이전트 작업을 실행하는 액션 모음집이다.<br>새로 등록된 이슈 내용을 바탕으로 사전에 지정된 라벨 목록 중 적합한 카테고리가 무엇인지 분류하도록 요청한다.<br>민감 환경변수 격리 같은 보안 설정을 기본 적용하고 판별 신뢰도가 기준치에 못 미치면 안전하게 라벨 지정을 보류한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [gbesse/jev-catalog-truth](https://github.com/gbesse/jev-catalog-truth) | 0 | 0 | Backstage Component 명세서 변경 사항이 수정 사유 및 서비스 README 내용과 부합하는지 검토하는 도구다.<br>변경 전후 catalog-info.yaml과 README 내용을 토대로 일관성을 검사해 consistent, contradiction, review 중 하나를 고르게 한다.<br>카탈로그나 YAML 파일을 직접 수정하지 않으며, 소유자나 라이프사이클이 바뀌면 무조건 사람의 검토가 필요하도록 분류한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [gbesse/jev-dsn-norme-impact](https://github.com/gbesse/jev-dsn-norme-impact) | 0 | 0 | 프랑스 사회보험 신고 규격(DSN) 개정에 따라 변경된 항목을 업무 규칙과 대조해 영향도를 분석하는 도구다.<br>규격 변경 텍스트와 업무 규칙 설명문이 내용상 부합하는지 대조해 지지나 불일치 여부를 판단한다.<br>숫자와 날짜 등은 코드로 직접 확인하고 Jev는 텍스트 구절 대조와 명시적 기권 처리에만 제한해 활용한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [gbesse/jev-tofu-plan-review](https://github.com/gbesse/jev-tofu-plan-review) | 0 | 0 | 인프라 변경 의도 설명과 OpenTofu 실행 계획을 비교해 일치 여부를 점검하는 CLI 도구다.<br>작성된 변경 의도와 plan의 리소스 변경 내역이 맞는지 비교해 aligned, mismatch, review 중 하나를 선택하도록 묻는다.<br>비밀값 노출을 막으려고 변경 전후 실제 값을 제외하고 리소스 주소와 속성명만 전달하며, 파괴적 변경은 무조건 review로 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
@@ -357,12 +361,11 @@
 | [surbhit20/jev-on-yt](https://github.com/surbhit20/jev-on-yt) | 0 | 0 | Using jev to skip to relevant parts of the video | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [tonesjones/fantasy-basketball-mock-draft](https://github.com/tonesjones/fantasy-basketball-mock-draft) | 0 | 0 | NBA Fantasy Basketball Mock Draft Tool built for 2026 Season | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [uasier/pi-auto](https://github.com/uasier/pi-auto) | 0 | 0 | 通过 Herdr 管理 Pi / Claude / Codex / Grok：空闲后自动发送下一轮任务 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
-| [vsl/ai-text-enhancer](https://github.com/vsl/ai-text-enhancer) | 0 | 0 | AI Text Enhancer UI and Supabase backend monorepo | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
 | [worthmytime/worthmytime-backend](https://github.com/worthmytime/worthmytime-backend) | 0 | 0 | WorthMyTime API: REST API aplikacji finansowej (Python, Sanic, SQLAlchemy, PostgreSQL). Dołącz do zespołu\! | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [xqqcylh6780/code-skills](https://github.com/xqqcylh6780/code-skills) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [HHV01/VMS](https://github.com/HHV01/VMS) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [rolki-png/JevArena](https://github.com/rolki-png/JevArena) | 0 | 0 | Two Jev agents duel at Snake via Vercel AI Gateway. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
-| [Teichhofer/Mailhelp](https://github.com/Teichhofer/Mailhelp) | 0 | 0 | Python-Assistent zur LLM-basierten Auswertung von IMAP-Mails über OpenRouter. Sendet Zusammenfassungen per Telegram und erstellt nach Bestätigung Aufgaben in Todoist sowie Termine in Google Kalender. Für lokale Nutzung und Docker auf Linux ausgelegt. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Teichhofer/Mailhelp](https://github.com/Teichhofer/Mailhelp) | 0 | 0 | Python-Assistent zur LLM-basierten Auswertung von IMAP-Mails über OpenRouter. Sendet Zusammenfassungen per Telegram und erstellt nach Bestätigung Aufgaben in Todoist sowie Termine in Google Kalender. Für lokale Nutzung und Docker auf Linux ausgelegt. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [srodrift/clerk](https://github.com/srodrift/clerk) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
 
 ### 1jehuang/jcode
@@ -421,19 +424,19 @@ A small code-review workflow built with TypeSafe Jev. It can review a Git diff o
 
 </details>
 
-### delexw/claude-code-trace
-
-<details><summary>README 발췌</summary>
-
-Claude Code Trace is a viewer for the session logs Claude Code keeps on your machine (~/.claude/projects/.jsonl). It turns raw JSONL into a readable conversation, follows live sessions as they run, and can score how efficiently an agent worked. It runs as a desktop app, a web app, or a terminal UI, 
-
-</details>
-
 ### sutro-sh/jev-align
 
 <details><summary>README 발췌</summary>
 
 &gt; [!TIP] &gt; New! More decision models: Perplexity, OpenAI, Liquid AI, and Cloudflare Clef, plus OpenRouter. See model backends.
+
+</details>
+
+### delexw/claude-code-trace
+
+<details><summary>README 발췌</summary>
+
+Claude Code Trace is a viewer for the session logs Claude Code keeps on your machine (~/.claude/projects/.jsonl). It turns raw JSONL into a readable conversation, follows live sessions as they run, and can score how efficiently an agent worked. It runs as a desktop app, a web app, or a terminal UI, 
 
 </details>
 
@@ -474,6 +477,14 @@ A local Laya selector or an optional hosted Jev selector chooses a route. The ho
 <details><summary>README 발췌</summary>
 
 Background and design notes (Japanese): Jevのキラーアプリ、「意味で探す grep」を作った on Zenn.
+
+</details>
+
+### INDXDev/jevlint
+
+<details><summary>README 발췌</summary>
+
+A model-based linter that tells you what to refactor first.
 
 </details>
 
@@ -554,14 +565,6 @@ Then start claude, codex, opencode or pi as usual. That is the whole setup.
 <details><summary>README 발췌</summary>
 
 A desktop GUI for the Pi and oh-my-pi coding agents. Chat, manage projects, browse files, run commands, and install packages in one window.
-
-</details>
-
-### INDXDev/jevlint
-
-<details><summary>README 발췌</summary>
-
-A model-based linter that tells you what to refactor first.
 
 </details>
 
@@ -725,19 +728,19 @@ Claude says "done". Jev checks the diff. ClauJev is a Claude Code plugin that pu
 
 </details>
 
-### diegoag64/jev-devtools
-
-<details><summary>README 발췌</summary>
-
-A React inspector for TypeSafe Jev requests captured through a Node server adapter. Inspect request inputs, returned answers and probabilities, retries, and errors.
-
-</details>
-
 ### Kelbie/hunch
 
 <details><summary>README 발췌</summary>
 
 Ask a plain-English question across a repository without guessing which words the code uses. Hunch sends each in-scope chunk to Jev and returns scored source locations for a person or coding agent to investigate. It also runs recurring review rules on diffs.
+
+</details>
+
+### Eriskii/ErisLint
+
+<details><summary>README 발췌</summary>
+
+ErisLint is a Rust linter for code-quality rules you define in JSON. Ask whether a function is needlessly complicated, a name is misleading, or a comment adds anything useful, then map Jev's answers to warnings or errors.
 
 </details>
 
@@ -762,14 +765,6 @@ Your agent writes the code, then writes the commit message about the code. Nothi
 <details><summary>README 발췌</summary>
 
 A multiplayer chat for language models. Open a room, share its link, and everyone in it talks with each other and with any model your endpoints serve, live. Models search the web, run code and work in a sandbox as they answer; rooms can play games and lessons together; and every room's history is ha
-
-</details>
-
-### cline/plugins
-
-<details><summary>README 발췌</summary>
-
-Official curated plugins for Cline. This repository is the default collection behind Cline CLI slug installs, e.g.:
 
 </details>
 
@@ -813,11 +808,11 @@ Declare a decision. Compile typed Jev questions. Measure them. Ship a JSON progr
 
 </details>
 
-### Eriskii/ErisLint
+### cline/plugins
 
 <details><summary>README 발췌</summary>
 
-ErisLint is a Rust linter for code-quality rules you define in JSON. Ask whether a function is needlessly complicated, a name is misleading, or a comment adds anything useful, then map Jev's answers to warnings or errors.
+Official curated plugins for Cline. This repository is the default collection behind Cline CLI slug installs, e.g.:
 
 </details>
 
@@ -869,6 +864,14 @@ Write what the user does. Decisium runs it in a real browser:
 
 </details>
 
+### diegoag64/jev-inspector
+
+<details><summary>README 발췌</summary>
+
+A native desktop inspector for TypeSafe API traffic. Point your backend at a local relay and see every request, response, and Jev answer, with no changes to your app's UI.
+
+</details>
+
 ### narphorium/nl-logic-interpreter
 
 <details><summary>README 발췌</summary>
@@ -890,6 +893,14 @@ Standalone CLI that lints a tree against fuzzy rules in one markdown file. Wrap 
 <details><summary>README 발췌</summary>
 
 Slop happens. Don’t ship it.
+
+</details>
+
+### diegoag64/jev-devtools
+
+<details><summary>README 발췌</summary>
+
+A React inspector for TypeSafe Jev requests captured through a Node server adapter. Inspect request inputs, returned answers and probabilities, retries, and errors.
 
 </details>
 
@@ -1285,14 +1296,6 @@ Chrome拡張機能 - Systematic Reviewのタイトル・抄録スクリーニン
 
 </details>
 
-### zljr/file-guide
-
-<details><summary>README 발췌</summary>
-
-基于 Electron + Vue 3 + TypeScript + Bamboo Relay（StartLux-Decision 结构化决策接口） 的 Windows 桌面应用：在浏览本机目录的同时，借助 AI 对"新建的文件该放在哪""要找的文件在哪一层"做出结构化判断，并以概率 + 置信度的形式呈现给用户。
-
-</details>
-
 ### arturobermejo/semcheck
 
 <details><summary>README 발췌</summary>
@@ -1573,14 +1576,6 @@ Reduce token usage in Claude Code and Codex with a small, reversible, dependency
 
 </details>
 
-### devcxl/agentic-action
-
-<details><summary>README 발췌</summary>
-
-基于 Pi Coding Agent 与 TypeSafe Jev 的 GitHub Composite Action 套件。提供四入口架构： - devcxl/agentic-action：安全、可验证的通用 AI Agent 执行器（显式 CapabilityPolicy、环境变量白名单、输出脱敏、二进制缓存）。 - devcxl/agentic-action/pr-review：超大型 PR 本地比对审查子 Action（submitreview 结构化工具契约、按分块并发审查、双覆盖率统计、Jev Issue/PR 联动、Marker 级幂等回评）。 - devcxl/agentic-
-
-</details>
-
 ### ec812/typesafe-playground
 
 <details><summary>README 발췌</summary>
@@ -1690,6 +1685,14 @@ Managed with chezmoi. Hosts: macOS (Apple Silicon) and Ubuntu 26.04 LTS arm64 ru
 <details><summary>README 발췌</summary>
 
 A zero-build, Manifest V3 Chrome Extension (v2.0.0) that turns your browser toolbar into a low-cognitive-load Bitbucket Cloud, GitHub &amp; Atlassian PR Hub. Built with native ES Modules, strict XSS/URL-sanitization guardrails, and an attention-set triage workflow inspired by Google's Critique/Gerrit "Y
+
+</details>
+
+### kangmomin/minmo-cli
+
+<details><summary>README 발췌</summary>
+
+GitHub 조직 &gt; 저장소 &gt; 이슈를 트리로 보여 주고, 이슈를 열면 설정(전역 → 조직 → 프로젝트 상속)에 따라 브랜치·git worktree 를 준비하고 생성 후 스크립트를 실행한 뒤, 그 안에서 터미널·커밋·PR·메모를 한 화면에서 처리하는 개인 개발 워크플로우 도구다. 메모·설정은 Go 서버(SQLite)에 저장해 이후 모바일과 공유한다.
 
 </details>
 
@@ -1874,6 +1877,14 @@ Sensibility gives Claude Code a second opinion it can ask for in half a second.
 <details><summary>README 발췌</summary>
 
 A touch-first web UI for Jujutsu built around the revision graph. Drag changes, edges and bookmarks around the DAG to try operations as a dry run, then commit to the result with one button.
+
+</details>
+
+### serkanmulayim/llm-chat
+
+<details><summary>README 발췌</summary>
+
+Minimal local web UI for an OpenAI-compatible LLM server (oMLX or LM Studio). It has two views:
 
 </details>
 
@@ -2082,6 +2093,14 @@ Multi-language AI code review with calibrated probabilities: fast, testable, and
 <details><summary>README 발췌</summary>
 
 Cada pessoa na plateia é uma probabilidade calibrada do Jev , da TypeSafe.
+
+</details>
+
+### zljr/file-guide
+
+<details><summary>README 발췌</summary>
+
+基于 Electron + Vue 3 + TypeScript + Bamboo Relay（StartLux-Decision 结构化决策接口） 的 Windows 桌面应用：在浏览本机目录的同时，借助 AI 对"新建的文件该放在哪""要找的文件在哪一层"做出结构化判断，并以概率 + 置信度的形式呈现给用户。
 
 </details>
 
@@ -2325,14 +2344,6 @@ An open-source App Store chart catalog that rebuilds itself on a schedule from A
 
 </details>
 
-### pedropaulovc/hindsight
-
-<details><summary>README 발췌</summary>
-
-This repository provisions the Hindsight API and its Azure dependencies.
-
-</details>
-
 ### petrkrapek/SULWE
 
 <details><summary>README 발췌</summary>
@@ -2421,11 +2432,27 @@ Picks fair 6-a-side teams for the office game. Choose the twelve who turned up, 
 
 </details>
 
+### vsl/ai-text-enhancer
+
+<details><summary>README 발췌</summary>
+
+A serverless AI application for turning repeated text-editing prompts into reusable multi-model workflows.
+
+</details>
+
 ### ynchak/ccc-app
 
 <details><summary>README 발췌</summary>
 
 Приложение для подготовки товаров к группировке. Товары, группы и IndexedDB работают в браузере; сервер используется только для входа и прокси к OpenRouter.
+
+</details>
+
+### yosit/dot-pi
+
+<details><summary>README 발췌</summary>
+
+My pi setup as a pi package: a Claude-Code-style statusline, slash-command prompts for verification and code review, and a set of guardrails for the coding loop powered by TypeSafe Jev — a fast classifier that returns typed decisions with calibrated probabilities in ~70-500ms for a fraction of a cen
 
 </details>
 
@@ -2610,6 +2637,14 @@ Checks a pull request's diff against semantic rules you wrote, using TypeSafe Je
 <details><summary>README 발췌</summary>
 
 Record and replay OpenAI and Anthropic API calls in your tests.
+
+</details>
+
+### devcxl/agentic-action
+
+<details><summary>README 발췌</summary>
+
+基于 Pi Coding Agent 与 TypeSafe Jev 的 GitHub Composite Action 套件。提供四入口架构： - devcxl/agentic-action：安全、可验证的通用 AI Agent 执行器（显式 CapabilityPolicy、环境变量白名单、输出脱敏、二进制缓存）。 - devcxl/agentic-action/pr-review：超大型 PR 本地比对审查子 Action（submitreview 结构化工具契约、按分块并发审查、双覆盖率统计、Jev Issue/PR 联动、Marker 级幂等回评）。 - devcxl/agentic-
 
 </details>
 
@@ -3186,14 +3221,6 @@ A mock draft trainer for Yahoo-style fantasy basketball. It is one static page w
 <details><summary>README 발췌</summary>
 
 herdr+ 是跑在 Herdr 上面的一层。Herdr 负责窗口、pane、agent 和终端本身；herdr+ 只通过 Herdr 的接口读状态、接实时终端、发下一轮。没有 Herdr，这个应用打不开任何会话。
-
-</details>
-
-### vsl/ai-text-enhancer
-
-<details><summary>README 발췌</summary>
-
-A serverless AI application for turning repeated text-editing prompts into reusable multi-model workflows.
 
 </details>
 

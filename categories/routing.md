@@ -1,115 +1,116 @@
-# 🔀 라우팅·의도 분류 (3009)
+# 🔀 라우팅·의도 분류 (3026)
 
 [← README](../README.md)
 
 | 리포 | ⭐ | 🍴 | 요약 | 태그 | 최근 푸시 |
 |---|---:|---:|---|---|---|
-| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36023 | 3221 | 100개 이상의 언어로 텍스트를 분석해 단일 순방향 패스에서 선택, 점수, 참/거짓 판단을 도출하는 비자기회귀 의사결정 엔진<br>담당 부서(choice), 긴급도 수준(score), 이탈 위험 여부(noul) 등 입력 텍스트에 대한 구조화된 질문을 판단시킴<br>비자기회귀 단일 패스로 처리하며 언어별 체크포인트 자동 라우팅 및 RLCD 학습을 거치고 최대 8,192 토큰 컨텍스트를 지원함 | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +273](../README.md#legend "최근 7일 동안 별이 273개 늘었습니다") | 2026-11-27 |
-| [ollaya-dev/ollaya](https://github.com/ollaya-dev/ollaya) | 1483 | 95 | Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 model families (Laya, pplx-decider, Clef, Winnow, coba...) locally or self-hosted behind /v1/systemone. The TypeSafe SDK works unchanged: set its base URL and pick an open model. CLI, desktop app, Docker, MCP server, public bench. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +10](../README.md#legend "최근 7일 동안 별이 10개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-27 |
-| [reticlehq/reticle](https://github.com/reticlehq/reticle) | 1334 | 273 | AI agents can generate code, but still struggle to understand what they build. Reticle brings Jev-style machine-native runtime perception to web &amp; desktop applications. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +16](../README.md#legend "최근 7일 동안 별이 16개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-28 |
-| [anishfn/shapeshift](https://github.com/anishfn/shapeshift) | 1083 | 110 | 사용자가 입력하는 텍스트 의도에 맞춰 이벤트 카드, 체크리스트, 타이머 등 알맞은 UI로 실시간 전환되는 입력 인터페이스다.<br>입력 텍스트가 어떤 카드 유형에 속하는지 분류하고 비디오 통화 여부나 긴급도 등 14개 신호 질문을 병렬로 판단시킨다.<br>의도 분류 외 파싱과 연산은 결정론적 코드로 처리하며, UI 깜빡임을 방지하는 상태 머신과 자체 오프라인 키워드 분류기 폴백을 구현했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +5](../README.md#legend "최근 7일 동안 별이 5개 늘었습니다") | 2026-09-23 |
-| [samuelfaj/distill](https://github.com/samuelfaj/distill) | 785 | 55 | Get FAR MORE done with FAR FEWER tokens 🔥 | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +5](../README.md#legend "최근 7일 동안 별이 5개 늘었습니다") | 2026-11-25 |
+| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36034 | 3219 | 100개 이상의 언어로 텍스트를 분석해 단일 순방향 패스에서 선택, 점수, 참/거짓 판단을 도출하는 비자기회귀 의사결정 엔진<br>담당 부서(choice), 긴급도 수준(score), 이탈 위험 여부(noul) 등 입력 텍스트에 대한 구조화된 질문을 판단시킴<br>비자기회귀 단일 패스로 처리하며 언어별 체크포인트 자동 라우팅 및 RLCD 학습을 거치고 최대 8,192 토큰 컨텍스트를 지원함 | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +246](../README.md#legend "최근 7일 동안 별이 246개 늘었습니다") | 2026-11-28 |
+| [ollaya-dev/ollaya](https://github.com/ollaya-dev/ollaya) | 1487 | 95 | Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 model families (Laya, pplx-decider, Clef, Winnow, coba...) locally or self-hosted behind /v1/systemone. The TypeSafe SDK works unchanged: set its base URL and pick an open model. CLI, desktop app, Docker, MCP server, public bench. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +14](../README.md#legend "최근 7일 동안 별이 14개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-27 |
+| [reticlehq/reticle](https://github.com/reticlehq/reticle) | 1336 | 274 | Proof for what your AI agent does. Reticle drives the real app, in the browser or on the desktop, and returns pass, fail or cannot tell, with the evidence. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +15](../README.md#legend "최근 7일 동안 별이 15개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-28 |
+| [anishfn/shapeshift](https://github.com/anishfn/shapeshift) | 1083 | 110 | 사용자가 입력하는 텍스트 의도에 맞춰 이벤트 카드, 체크리스트, 타이머 등 알맞은 UI로 실시간 전환되는 입력 인터페이스다.<br>입력 텍스트가 어떤 카드 유형에 속하는지 분류하고 비디오 통화 여부나 긴급도 등 14개 신호 질문을 병렬로 판단시킨다.<br>의도 분류 외 파싱과 연산은 결정론적 코드로 처리하며, UI 깜빡임을 방지하는 상태 머신과 자체 오프라인 키워드 분류기 폴백을 구현했다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-09-23 |
+| [samuelfaj/distill](https://github.com/samuelfaj/distill) | 783 | 55 | Get FAR MORE done with FAR FEWER tokens 🔥 | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-11-25 |
+| [yonatangross/orchestkit](https://github.com/yonatangross/orchestkit) | 312 | 41 | OrchestKit: free and open source skills and agents for Claude Code, Cursor, Codex and five more coding agents, plus hooks in Claude Code. 115 skills, 36 agents, 163 hooks. Install \`ork\` for stable (v10.x). | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +7](../README.md#legend "최근 7일 동안 별이 7개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") | 2026-11-28 |
 | [gargpratyush/jev-router](https://github.com/gargpratyush/jev-router) | 675 | 101 | Claude Code와 OpenAI Codex CLI에서 사용자 프롬프트 난이도에 따라 모델을 턴 단위로 자동 라우팅해 주는 CLI 도구다.<br>사용자 프롬프트의 복잡도, 추론 필요성, 도구 복잡도, 컨텍스트 크기 등을 평가해 빠른 티어(저비용)와 강력한 티어 중 적절한 모델 티어를 선택하도록 판단시킨다.<br>루프백 프록시 방식으로 원본 CLI의 로그인 세션과 권한을 그대로 유지하며, /jev-explain 커맨드로 판단 근거 지표와 신뢰도를 확인할 수 있다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-09-19 |
-| [yonatangross/orchestkit](https://github.com/yonatangross/orchestkit) | 311 | 41 | OrchestKit: free and open source skills and agents for Claude Code, Cursor, Codex and five more coding agents, plus hooks in Claude Code. 115 skills, 36 agents, 163 hooks. Install \`ork\` for stable (v10.x). | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +6](../README.md#legend "최근 7일 동안 별이 6개 늘었습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") | 2026-11-27 |
 | [BillionsBobby/JevRouter](https://github.com/BillionsBobby/JevRouter) | 474 | 31 | 모델, 서브에이전트, MCP 툴, CLI 등 다양한 후보군 중 다음에 실행할 역량을 Jev 기반으로 빠르게 선택해주는 경량 라우터 도구다.<br>주어진 요청 상태에서 후보군(모델, 서브에이전트, 툴 등) 중 어떤 역량이 다음 단계를 처리해야 하는지 choice 형태로 질문한다.<br>Jev 모델의 확률 판단 결과를 유지한 채 가용성, 권한, 위험도, 사용자 확인 단계를 덧붙여 실행하며 단일 호출(route) 및 다단계 계획(plan)을 지원한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-10-04 |
-| [jerryjliu/docjev](https://github.com/jerryjliu/docjev) | 565 | 39 | A very fast document classifier/splitter using Jev  | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-09-26 |
+| [jerryjliu/docjev](https://github.com/jerryjliu/docjev) | 566 | 39 | A very fast document classifier/splitter using Jev  | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-09-26 |
 | [lawrence3699/jev-style](https://github.com/lawrence3699/jev-style) | 141 | 4 | JevStyle: local decision models for AI agents. Classify, route and score with a probability per option. systemone-compatible local server, MCP tools, Claude Code guard. Open weights, Apache-2.0. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-11-04 |
 | [logan-markewich/jeff](https://github.com/logan-markewich/jeff) | 321 | 26 | A self-hosted drop-in replacement for TypeSafe's jev, powered by GliFormer. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") [`score`](../README.md#legend "등급을 매기게 합니다") | 2026-09-20 |
-| [PerryLink/jevcore](https://github.com/PerryLink/jevcore) | 111 | 1 | TypeSafe Jev for DeepSeek Harness, the Model Context Protocol, and plain Node: typed judgments instead of prose, offline by default. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-11-21 |
 | [nidhi-singh02/agent-router](https://github.com/nidhi-singh02/agent-router) | 124 | 15 | CLI that picks Cursor, Claude Code, Codex, or OpenCode + model/effort for a task, then launches it. Powered by Jev and Herdr | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-11-11 |
+| [PerryLink/jevcore](https://github.com/PerryLink/jevcore) | 111 | 1 | TypeSafe Jev for DeepSeek Harness, the Model Context Protocol, and plain Node: typed judgments instead of prose, offline by default. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-11-21 |
+| [apolinario/decision-index](https://github.com/apolinario/decision-index) | 109 | 203 | Decision Index: reproduce the Jev decision-model benchmark suite locally or as one HF Job | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +8](../README.md#legend "최근 7일 동안 별이 8개 늘었습니다") | 2026-10-20 |
 | [yusukebe/hono-jev-router](https://github.com/yusukebe/hono-jev-router) | 54 | 4 | Hono 프레임워크에서 메서드나 경로 대신 자연어 설명으로 들어오는 HTTP 요청을 분류해 처리하는 시맨틱 라우터다.<br>요청의 메서드·URL·헤더·본문이 등록된 각 라우트 설명과 일치하는지 여부를 Noul(예/아니오) 확률로 병렬 판별시킨다.<br>HTTP 요청마다 모델 호출 비용과 지연이 발생하며, 등록 순서대로 확률이 임계값을 넘는 첫 번째 라우트가 매칭된다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-11-12 |
-| [apolinario/decision-index](https://github.com/apolinario/decision-index) | 106 | 203 | Decision Index: reproduce the Jev decision-model benchmark suite locally or as one HF Job | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +5](../README.md#legend "최근 7일 동안 별이 5개 늘었습니다") | 2026-10-20 |
 | [cobusgreyling/Jev](https://github.com/cobusgreyling/Jev) | 141 | 30 | Unofficial TypeSafe Jev showcase — System One decisions, not chat. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-10-15 |
 | [mattt/AnyDecisionModel](https://github.com/mattt/AnyDecisionModel) | 63 | 4 | A Swift package for typed decisions from language models (probabilities, choices, and scores), with support for local MLX models and the TypeSafe Jev API. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-11-25 |
-| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 25788 | 9985 | A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +501](../README.md#legend "최근 7일 동안 별이 501개 늘었습니다") | 2026-11-27 |
-| [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) | 9177 | 2825 | Talk to one agent. Ship with a crew. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +132](../README.md#legend "최근 7일 동안 별이 132개 늘었습니다") | 2026-11-27 |
-| [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) | 3756 | 392 | LLM 애플리케이션이나 에이전트가 각 요청을 처리할 모델을 동적으로 고르도록 돕는 오픈소스 라우팅 라이브러리다.<br>요청 내용이나 에이전트의 최근 도구 실행 내역을 분석해 사용 가능한 모델 풀 중에서 어느 모델로 요청을 보낼지 판단한다.<br>핵심 로직이 Rust 라이브러리로 구현되어 게이트웨이나 에이전트 프레임워크에 직접 내장할 수 있고 개발자가 모델 호출 권한과 인프라를 직접 통제한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
-| [samugit83/redamon](https://github.com/samugit83/redamon) | 3526 | 765 | Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +70](../README.md#legend "최근 7일 동안 별이 70개 늘었습니다") | 2026-11-25 |
-| [deepopen-com/deepopen](https://github.com/deepopen-com/deepopen) | 2901 | 336 | 100개 이상의 언어를 지원하며 분류와 라우팅 등 구조화된 의사결정을 단일 전방 전달로 수행하는 비자귀적 System 1 결정 엔진이다.<br>이메일이나 텍스트 입력을 바탕으로 담당 부서(choice), 긴급도(score), 이탈 위험 여부(noul) 등의 구조화된 결정을 내린다.<br>텍스트 생성을 배제한 비자귀 구조로 33ms 수준의 저지연을 구현하고, 입력 언어를 감지해 최적 체크포인트로 분기하는 내장 라우터를 제공한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-11-03 |
-| [alisaitteke/photoshop-mcp](https://github.com/alisaitteke/photoshop-mcp) | 980 | 90 | 자연어 프롬프트로 Adobe Photoshop 작업을 제어할 수 있도록 120여 개 도구를 제공하는 Model Context Protocol 서버 및 독립형 UI 도구<br>사용자 프롬프트가 즉시 실행 가능한 16개 안전 단일 명령인지, 아니면 LLM 호출이나 Action Plan 생성이 필요한 복합 요청인지 라우팅 여부 판단<br>안전하고 명확한 명령에 대해 Jev 기반 사전 의도 라우팅을 거쳐 LLM 토큰 소모 없이 Photoshop에 직접 단일 명령을 전달하는 옵트인 방식을 지원함 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +52](../README.md#legend "최근 7일 동안 별이 52개 늘었습니다") | 2026-11-27 |
-| [Phocinae/Phocinae-Largha-150M-v1](https://github.com/Phocinae/Phocinae-Largha-150M-v1) | 917 | 1 | 단일 포워드 패스로 choice, score, noul 형식의 구조화된 결정을 내리는 144.3M 파라미터 크기의 경량 의사결정 모델이다.<br>상태 설명이 주어졌을 때 다음 수행 작업 선택(choice), 위험 행동 허용 여부(noul), 이력 적합도 점수(score)를 판단한다.<br>mmBERT-small 기반으로 온프레미스에서 구동되며 선택지 순서 변경에 강인하도록 보정된 신뢰도 점수를 출력한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") [🔥 +125](../README.md#legend "최근 7일 동안 별이 125개 늘었습니다") | 2026-10-20 |
-| [Nimbleway/webrouter](https://github.com/Nimbleway/webrouter) | 785 | 77 | AI 에이전트 개발자가 다양한 웹 검색과 데이터 추출 및 브라우징 서비스를 단일 인터페이스로 연동해 사용하도록 돕는 오픈소스 라이브러리다.<br>주어진 작업 조건과 보유한 API 키를 바탕으로 비용과 지연 시간 및 데이터 범위를 저울질해 어떤 도구와 프로바이더를 쓸지 선택한다.<br>프로바이더마다 다른 요청 규격과 응답 구조를 단일 형식으로 통일하며 지원하지 않는 옵션은 무시하지 않고 예외를 일으킨다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 25828 | 10061 | A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +485](../README.md#legend "최근 7일 동안 별이 485개 늘었습니다") | 2026-11-28 |
+| [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) | 9183 | 2829 | Talk to one agent. Ship with a crew. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +118](../README.md#legend "최근 7일 동안 별이 118개 늘었습니다") | 2026-11-28 |
+| [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) | 3768 | 395 | LLM 애플리케이션이나 에이전트가 각 요청을 처리할 모델을 동적으로 고르도록 돕는 오픈소스 라우팅 라이브러리다.<br>요청 내용이나 에이전트의 최근 도구 실행 내역을 분석해 사용 가능한 모델 풀 중에서 어느 모델로 요청을 보낼지 판단한다.<br>핵심 로직이 Rust 라이브러리로 구현되어 게이트웨이나 에이전트 프레임워크에 직접 내장할 수 있고 개발자가 모델 호출 권한과 인프라를 직접 통제한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
+| [samugit83/redamon](https://github.com/samugit83/redamon) | 3537 | 765 | Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +76](../README.md#legend "최근 7일 동안 별이 76개 늘었습니다") | 2026-11-28 |
+| [deepopen-com/deepopen](https://github.com/deepopen-com/deepopen) | 2888 | 325 | 100개 이상의 언어를 지원하며 분류와 라우팅 등 구조화된 의사결정을 단일 전방 전달로 수행하는 비자귀적 System 1 결정 엔진이다.<br>이메일이나 텍스트 입력을 바탕으로 담당 부서(choice), 긴급도(score), 이탈 위험 여부(noul) 등의 구조화된 결정을 내린다.<br>텍스트 생성을 배제한 비자귀 구조로 33ms 수준의 저지연을 구현하고, 입력 언어를 감지해 최적 체크포인트로 분기하는 내장 라우터를 제공한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-11-03 |
+| [alisaitteke/photoshop-mcp](https://github.com/alisaitteke/photoshop-mcp) | 984 | 90 | 자연어 프롬프트로 Adobe Photoshop 작업을 제어할 수 있도록 120여 개 도구를 제공하는 Model Context Protocol 서버 및 독립형 UI 도구<br>사용자 프롬프트가 즉시 실행 가능한 16개 안전 단일 명령인지, 아니면 LLM 호출이나 Action Plan 생성이 필요한 복합 요청인지 라우팅 여부 판단<br>안전하고 명확한 명령에 대해 Jev 기반 사전 의도 라우팅을 거쳐 LLM 토큰 소모 없이 Photoshop에 직접 단일 명령을 전달하는 옵트인 방식을 지원함 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +53](../README.md#legend "최근 7일 동안 별이 53개 늘었습니다") | 2026-11-27 |
+| [Phocinae/Phocinae-Largha-150M-v1](https://github.com/Phocinae/Phocinae-Largha-150M-v1) | 917 | 1 | 단일 포워드 패스로 choice, score, noul 형식의 구조화된 결정을 내리는 144.3M 파라미터 크기의 경량 의사결정 모델이다.<br>상태 설명이 주어졌을 때 다음 수행 작업 선택(choice), 위험 행동 허용 여부(noul), 이력 적합도 점수(score)를 판단한다.<br>mmBERT-small 기반으로 온프레미스에서 구동되며 선택지 순서 변경에 강인하도록 보정된 신뢰도 점수를 출력한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") [🔥 +116](../README.md#legend "최근 7일 동안 별이 116개 늘었습니다") | 2026-10-20 |
+| [Nimbleway/webrouter](https://github.com/Nimbleway/webrouter) | 781 | 80 | AI 에이전트 개발자가 다양한 웹 검색과 데이터 추출 및 브라우징 서비스를 단일 인터페이스로 연동해 사용하도록 돕는 오픈소스 라이브러리다.<br>주어진 작업 조건과 보유한 API 키를 바탕으로 비용과 지연 시간 및 데이터 범위를 저울질해 어떤 도구와 프로바이더를 쓸지 선택한다.<br>프로바이더마다 다른 요청 규격과 응답 구조를 단일 형식으로 통일하며 지원하지 않는 옵션은 무시하지 않고 예외를 일으킨다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [v-modal/awesome-jev-tools](https://github.com/v-modal/awesome-jev-tools) | 537 | 63 | A curated list of tools  built for Jev — TypeSafe AI's System One model for typed decisions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [higress-group/HiRoute](https://github.com/higress-group/HiRoute) | 491 | 54 | 장기 실행 에이전트 작업에서 단계별 모델 라우팅과 조율을 로컬 환경에서 수행하는 엔진<br>다음 라운드에 사용할 실행 브랜치 ID를 선택하고 직전 모델의 단계 수행 능력을 평가하도록 요구함<br>도구 호출마다 모델을 바꾸지 않고 단계를 유지해 공급자 KV 캐시를 보존하며 단일 요청으로 라우팅과 평가를 동시 처리함 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +10](../README.md#legend "최근 7일 동안 별이 10개 늘었습니다") | 2026-11-27 |
-| [joaopauloschuler/neural-api](https://github.com/joaopauloschuler/neural-api) | 468 | 212 | CAI NEURAL API - Pascal based deep learning neural network API optimized for AVX, AVX2 and AVX512 instruction sets plus OpenCL capable devices including AMD, Intel and NVIDIA. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
+| [higress-group/HiRoute](https://github.com/higress-group/HiRoute) | 493 | 54 | 장기 실행 에이전트 작업에서 단계별 모델 라우팅과 조율을 로컬 환경에서 수행하는 엔진<br>다음 라운드에 사용할 실행 브랜치 ID를 선택하고 직전 모델의 단계 수행 능력을 평가하도록 요구함<br>도구 호출마다 모델을 바꾸지 않고 단계를 유지해 공급자 KV 캐시를 보존하며 단일 요청으로 라우팅과 평가를 동시 처리함 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +12](../README.md#legend "최근 7일 동안 별이 12개 늘었습니다") | 2026-11-28 |
+| [joaopauloschuler/neural-api](https://github.com/joaopauloschuler/neural-api) | 468 | 212 | CAI NEURAL API - Pascal based deep learning neural network API optimized for AVX, AVX2 and AVX512 instruction sets plus OpenCL capable devices including AMD, Intel and NVIDIA. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [notque/vexjoy-agent](https://github.com/notque/vexjoy-agent) | 452 | 51 | VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent and gates the work with reviews, tests, and a learning loop. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [osolmaz/switch](https://github.com/osolmaz/switch) | 451 | 32 | A framework for building decision-model harnesses for any kind of task. Your program offers the model a short list of next steps, and the model picks one at a time until it can answer. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [wh000wh000/awesome-jev-live](https://github.com/wh000wh000/awesome-jev-live) | 379 | 18 | Awesome Jev — evidence-graded index of TypeSafe System One: SDKs, MCP tools, agents, apps and open models. 20 languages, rebuilt every 2 hours. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [wong2/cf-mailroom](https://github.com/wong2/cf-mailroom) | 357 | 52 | 인간과 AI 에이전트가 함께 사용하는 Cloudflare 기반의 웹 UI 및 MCP 지원 셀프 호스팅 이메일 시스템<br>신규 수신 메일이 사용자가 자연어로 정의한 라벨 조건(예: guest-post 등)에 부합하는지 여부<br>Cloudflare Workers, D1, R2, Queues 위에서 동작하며 수신 메일 자동 라벨링에 typesafe/jev 모델을 적용하고 인간 승인 기반 AI 답장 초안 작성을 지원함 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-20 |
-| [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) | 338 | 51 | Turn your documents into a Markdown wiki you can read, that answers with citations. Works with any LLM provider, Ollama included. CROW: 99.5% right note read vs 79%, 1.6× faster ingest, 63% fewer LLM tokens, no scaling limit. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +31](../README.md#legend "최근 7일 동안 별이 31개 늘었습니다") | 2026-11-26 |
-| [NandhaKishorM/vegaml](https://github.com/NandhaKishorM/vegaml) | 322 | 40 | Typed decisions from a frozen language model and a small physics engine: calibrated probabilities, conformal sets, 73k context, images. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +9](../README.md#legend "최근 7일 동안 별이 9개 늘었습니다") | 2026-11-27 |
+| [wh000wh000/awesome-jev-live](https://github.com/wh000wh000/awesome-jev-live) | 379 | 18 | Awesome Jev — evidence-graded index of TypeSafe System One: SDKs, MCP tools, agents, apps and open models. 20 languages, rebuilt every 2 hours. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [wong2/cf-mailroom](https://github.com/wong2/cf-mailroom) | 356 | 52 | 인간과 AI 에이전트가 함께 사용하는 Cloudflare 기반의 웹 UI 및 MCP 지원 셀프 호스팅 이메일 시스템<br>신규 수신 메일이 사용자가 자연어로 정의한 라벨 조건(예: guest-post 등)에 부합하는지 여부<br>Cloudflare Workers, D1, R2, Queues 위에서 동작하며 수신 메일 자동 라벨링에 typesafe/jev 모델을 적용하고 인간 승인 기반 AI 답장 초안 작성을 지원함 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-20 |
+| [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) | 342 | 51 | Turn your documents into a Markdown wiki you can read, that answers with citations. Works with any LLM provider, Ollama included. CROW: 99.5% right note read vs 79%, 1.6× faster ingest, 63% fewer LLM tokens, no scaling limit. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +33](../README.md#legend "최근 7일 동안 별이 33개 늘었습니다") | 2026-11-26 |
+| [NandhaKishorM/vegaml](https://github.com/NandhaKishorM/vegaml) | 322 | 40 | Typed decisions from a frozen language model and a small physics engine: calibrated probabilities, conformal sets, 73k context, images. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +7](../README.md#legend "최근 7일 동안 별이 7개 늘었습니다") | 2026-11-28 |
 | [Heman10x-NGU/openJev-verdict-2.0](https://github.com/Heman10x-NGU/openJev-verdict-2.0) | 304 | 49 | Calibrated 151M Non-Autoregressive Decision Engine beating TypeSafe Jev &amp; Laya on LocalLLaMA/typed-decisions (77.10% acc, 0.0636 Brier, 0.0144 ECE) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [truespar/sentio](https://github.com/truespar/sentio) | 293 | 29 | Email inbox API for AI agents. Give every agent its own real email address, receive mail as structured webhooks, and reply in-thread over REST. A complete multi-tenant mail server in Rust: inbound and outbound, DKIM/SPF/DMARC/ARC, MTA-STS, DANE, three-tier anti-spam. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
-| [hellogumbo/awesome-jev](https://github.com/hellogumbo/awesome-jev) | 227 | 80 | A community directory of projects built on Jev, TypeSafe AI's System One model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [hellogumbo/awesome-jev](https://github.com/hellogumbo/awesome-jev) | 228 | 80 | A community directory of projects built on Jev, TypeSafe AI's System One model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [MilkThink-Lab/Awesome-Routing-LLMs](https://github.com/MilkThink-Lab/Awesome-Routing-LLMs) | 195 | 18 | A curated list of awesome works in Routing LLMs paradigm (👉 Welcome to submit your contributions to this code repository) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [shaftoe/awesome-pi-coding-agent](https://github.com/shaftoe/awesome-pi-coding-agent) | 191 | 28 | An auto-discovered, LLM curated directory of resources for the Pi Coding Agent ecosystem. Updated daily. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +5](../README.md#legend "최근 7일 동안 별이 5개 늘었습니다") | 2026-11-27 |
-| [iii-hq/workers](https://github.com/iii-hq/workers) | 120 | 33 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +6](../README.md#legend "최근 7일 동안 별이 6개 늘었습니다") | 2026-11-28 |
-| [angel291592/Intent-Router](https://github.com/angel291592/Intent-Router) | 115 | 21 | AI 에이전트가 사용자의 모호한 요청을 사전에 분석하고 검증하여 정형화된 IntentSpec 규약으로 변환하는 인텐트 컴파일러 도구다.<br>README에 판단 지점 설명 없음<br>코드 저장소를 프로빙해 자체 해결 가능한 질문은 줄이고, 미확정 상태에선 라우팅을 멈추며 근거 포인터가 달린 규약 파일을 생성한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +9](../README.md#legend "최근 7일 동안 별이 9개 늘었습니다") | 2026-11-24 |
-| [tuxevil/tuxevil-rotator](https://github.com/tuxevil/tuxevil-rotator) | 84 | 16 | 여러 LLM 무료 티어 계정과 프로바이더를 묶어 쿼터 관리, 계정 헬스 체크, 로드 밸런싱을 제공하는 OpenAI 호환 게이트웨이 프록시다.<br>요청에 \`model: "auto"\`가 지정되었을 때 TypeSafe Jev를 사용해 최적의 대상 모델과 동적 effort 수준을 판단시킨다.<br>새 프로바이더를 확장하기 쉬운 구조이며 Jev 판단을 검증하기 위한 섀도 모드와 비텍스트 데이터 마스킹 로직을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [shaftoe/awesome-pi-coding-agent](https://github.com/shaftoe/awesome-pi-coding-agent) | 192 | 28 | An auto-discovered, LLM curated directory of resources for the Pi Coding Agent ecosystem. Updated daily. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +6](../README.md#legend "최근 7일 동안 별이 6개 늘었습니다") | 2026-11-28 |
+| [iii-hq/workers](https://github.com/iii-hq/workers) | 120 | 33 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +6](../README.md#legend "최근 7일 동안 별이 6개 늘었습니다") | 2026-11-29 |
+| [angel291592/Intent-Router](https://github.com/angel291592/Intent-Router) | 116 | 21 | AI 에이전트가 사용자의 모호한 요청을 사전에 분석하고 검증하여 정형화된 IntentSpec 규약으로 변환하는 인텐트 컴파일러 도구다.<br>README에 판단 지점 설명 없음<br>코드 저장소를 프로빙해 자체 해결 가능한 질문은 줄이고, 미확정 상태에선 라우팅을 멈추며 근거 포인터가 달린 규약 파일을 생성한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +8](../README.md#legend "최근 7일 동안 별이 8개 늘었습니다") | 2026-11-24 |
+| [tuxevil/tuxevil-rotator](https://github.com/tuxevil/tuxevil-rotator) | 85 | 16 | 여러 LLM 무료 티어 계정과 프로바이더를 묶어 쿼터 관리, 계정 헬스 체크, 로드 밸런싱을 제공하는 OpenAI 호환 게이트웨이 프록시다.<br>요청에 \`model: "auto"\`가 지정되었을 때 TypeSafe Jev를 사용해 최적의 대상 모델과 동적 effort 수준을 판단시킨다.<br>새 프로바이더를 확장하기 쉬운 구조이며 Jev 판단을 검증하기 위한 섀도 모드와 비텍스트 데이터 마스킹 로직을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [kouhxp/gutsy](https://github.com/kouhxp/gutsy) | 76 | 4 | gutsy는 일반 CPU 환경에서 텍스트 생성 없이 정제된 선택지별 확률을 계산하는 Jev 호환 로컬 의사결정 모델이다.<br>주어진 고객 상태 정보를 바탕으로 환불, 교환, 관리자 이관 중 지원팀이 취해야 할 다음 조치를 선택하게 한다.<br>Qwen3.5-0.8B를 기반으로 미세조정되어 CPU에서 GGUF 형식으로 구동되며, 선택지가 16개를 넘으면 런타임 쇼트리스팅으로 최대 255개까지 처리한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") | 2026-10-05 |
 | [Promethe-us/awesome-jev](https://github.com/Promethe-us/awesome-jev) | 150 | 13 | A source-backed Jev / System One knowledge map: projects, papers, evaluations, robotics, and social discovery. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
+| [tomerglick57/Jevstiller](https://github.com/tomerglick57/Jevstiller) | 87 | 13 | Distill a repeated Jev classification task into a local model, on the fly — same answers, your hardware. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [devagrawal09/stanley-code](https://github.com/devagrawal09/stanley-code) | 120 | 7 | Bounded TypeSafe Jev workflows for coding agents. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [marcreichel/laya-php](https://github.com/marcreichel/laya-php) | 116 | 2 | Classify text in PHP without an LLM bill: typed decisions in 100+ languages, self-hosted. Laravel-ready SDK for Laya, a Jev AI alternative. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [tomerglick57/Jevstiller](https://github.com/tomerglick57/Jevstiller) | 86 | 13 | Distill a repeated Jev classification task into a local model, on the fly — same answers, your hardware. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [baiibayu/srouter](https://github.com/baiibayu/srouter) | 64 | 11 | 여러 AI 코딩 도구의 요청을 받아 60개 이상의 모델 제공자로 분산하고 자동 대체해 주는 자체 호스팅 AI 게이트웨이다.<br>README에 판단 지점 설명이 없다.<br>호출 실패나 사용량 한도 초과 시 구독 계정에서 무료 계정으로 이어지는 3단계 대체 라우팅과 프롬프트 압축 기능을 로컬에서 직접 구동한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [Protocol-Lattice/go-agent](https://github.com/Protocol-Lattice/go-agent) | 263 | 34 | An agent framework for Go with graph-aware memory, UTCP-native tools, and multi-agent orchestration. Built for production. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
+| [yzfly/awesome-jev-zh](https://github.com/yzfly/awesome-jev-zh) | 97 | 24 | Jev / TypeSafe System One 中文精选列表：官方资料、SDK、爆款应用、Agent 工具、开源复现与独立评测，附中文上手指南，每日自动收录 GitHub 热门项目。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [nickvasilescu/os1-her](https://github.com/nickvasilescu/os1-her) | 94 | 32 | A Her-inspired, voice-first personal operating system built on Hermes, Fish Audio Drama 3, LiveKit, Jev, Composio, and Three.js | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
 | [yeliu84/pi-model-router](https://github.com/yeliu84/pi-model-router) | 84 | 12 | Extension for the pi coding agent that intelligently routes each turn to the right LLM tier (high/medium/low) based on task intent, session budget, context size, and custom rules. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [yzfly/awesome-jev-zh](https://github.com/yzfly/awesome-jev-zh) | 97 | 24 | Jev / TypeSafe System One 中文精选列表：官方资料、SDK、爆款应用、Agent 工具、开源复现与独立评测，附中文上手指南，每日自动收录 GitHub 热门项目。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [TimeMobius/QueQiao-Router](https://github.com/TimeMobius/QueQiao-Router) | 57 | 1 | 여러 LLM 백엔드를 하나의 표준 인터페이스로 묶어 규칙과 로드 밸런싱에 따라 요청을 분기해 주는 Rust 기반 리버스 프록시 게이트웨이다.<br>README에 판단 지점 설명이 없다.<br>프롬프트 내용 기반 해싱으로 동일한 프롬프트를 같은 백엔드에 보내 KV 캐시 적중률을 높이고, 사고 과정 태그 형식을 스트리밍 중에도 변환한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [sxueck/llm-gateway](https://github.com/sxueck/llm-gateway) | 53 | 11 | 여러 LLM 제공자의 API 키와 모델을 한곳에서 관리하고 트래픽을 분기하는 웹 UI 기반 게이트웨이다.<br>사용자 요청의 작업 난이도를 Jev의 choice를 사용해 low, medium, high 세 등급 중 하나로 판단하게 한다.<br>동일 세션 안에서는 등급 강등을 막는 옵션과 분류 장애 발생 시 다음 후보로 넘기는 페일오픈 방식을 갖췄다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [nickvasilescu/os1-her](https://github.com/nickvasilescu/os1-her) | 90 | 31 | A Her-inspired, voice-first personal operating system built on Hermes, Fish Audio Drama 3, LiveKit, Jev, Composio, and Three.js | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
+| [pCwOrM/fractal-neural-synthesis](https://github.com/pCwOrM/fractal-neural-synthesis) | 18 | 4 | Fractal Neural Synthesis: Zero-Storage Procedural Weight Derivation, Universal Boundary Dynamics &amp; Sub-Millisecond Decisions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +14](../README.md#legend "최근 7일 동안 별이 14개 늘었습니다") | 2026-11-29 |
 | [iamaamir/system-one](https://github.com/iamaamir/system-one) | 75 | 6 | Provider-neutral System One runtime for TypeScript and Pi | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [TheoOliveira/pi-jev](https://github.com/TheoOliveira/pi-jev) | 74 | 14 | Semantic tool routing and typed System One decisions for the Pi coding agent using TypeSafe Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
-| [philipbrembeck/pi-advisor](https://github.com/philipbrembeck/pi-advisor) | 70 | 27 | Fully customizable Advisor and Executor flow plugin for the Pi Coding Agent | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [philipbrembeck/pi-advisor](https://github.com/philipbrembeck/pi-advisor) | 71 | 27 | Fully customizable Advisor and Executor flow plugin for the Pi Coding Agent | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [kshetrajna12/reflex](https://github.com/kshetrajna12/reflex) | 176 | 19 | A small open decision model: state + typed questions -&gt; calibrated probabilities. A Jev / System One re-creation on Qwen3.5. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
+| [fazlerocks/jevmail](https://github.com/fazlerocks/jevmail) | 111 | 9 | Open-source AI email triage for Gmail. Sorts your inbox into Needs reply, Updates, Promos, Sales and Spam with Jev, TypeSafe AI's decision model, via Vercel AI Gateway. Read-only, runs locally, 1,000 emails in about a minute for 3 cents. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +5](../README.md#legend "최근 7일 동안 별이 5개 늘었습니다") | 2026-09-19 |
 | [adrianliechti/wingman](https://github.com/adrianliechti/wingman) | 81 | 17 | Inference Hub for AI at Scale | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [alexei-led/claude-router](https://github.com/alexei-led/claude-router) | 52 | 9 | Claude Code plugin that picks the model and effort for each turn (micro, low, medium, or high tier), advised by Jev, Clef, OpenAI, or a local Ollama classifier. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [zwliJay/jev-forge](https://github.com/zwliJay/jev-forge) | 165 | 15 | An open training and inference stack for Jev-style decision models.  Train models to score dynamic candidate branches from a shared prefix, with support for high-cardinality choice, calibration, and fast batched inference. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-10-16 |
 | [timpratim/macbrow](https://github.com/timpratim/macbrow) | 162 | 17 | Hands free Mac and Browser control powered by Gradium | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [h100envy/crawl-hive](https://github.com/h100envy/crawl-hive) | 156 | 38 | CrawlHive: open-source memecoin safety swarm. Bundles, snipers, linked operators, bubble map, LP locks and dev history on Solana, BNB, Base and Robinhood Chain, plus a Larpcheck second opinion. Free scans, Telegram bot, Chrome extension. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
-| [fazlerocks/jevmail](https://github.com/fazlerocks/jevmail) | 110 | 9 | Open-source AI email triage for Gmail. Sorts your inbox into Needs reply, Updates, Promos, Sales and Spam with Jev, TypeSafe AI's decision model, via Vercel AI Gateway. Read-only, runs locally, 1,000 emails in about a minute for 3 cents. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-19 |
-| [Mr-remon219/search-boost](https://github.com/Mr-remon219/search-boost) | 62 | 5 | Multi-engine web search and evidence synthesis for AI coding agents. Unified MCP server, Pi extension, and DeepSeek Harness bundle — free search, X/Twitter, parallel research, and TUI setup. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [iamaamir/pi-bifrost](https://github.com/iamaamir/pi-bifrost) | 84 | 9 | 사용자 프롬프트의 복잡도와 정책에 따라 Pi 에이전트의 모델 티어를 동적으로 결정하고 라우팅하는 확장 도구다.<br>입력된 프롬프트가 설정된 모델 티어 중 어느 분류(tier)에 가장 적합한지 판단시킨다.<br>프록시나 게이트웨이 없이 Pi 설정을 직접 전환하며, 시맨틱 분류기로 TypeSafe/Jev 등을 연동해 티어를 결정할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [alexei-led/claude-router](https://github.com/alexei-led/claude-router) | 52 | 9 | Claude Code plugin that picks the model and effort for each turn (micro, low, medium, or high tier), advised by Jev, Clef, OpenAI, or a local Ollama classifier. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [liangruibupt/aws-is-how](https://github.com/liangruibupt/aws-is-how) | 64 | 32 | Know How Guide and Hands on Guide for AWS | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [SamGu-NRX/Caret](https://github.com/SamGu-NRX/Caret) | 64 | 0 | Cursor tab-style autocomplete in every app. Caret is always-on, context-aware, and capable of using your computer to "autocomplete" workflows proactively. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [alvarobartt/sys1](https://github.com/alvarobartt/sys1) | 62 | 5 | Blazing fast, self-hosted structured decisions for open models with a TypeSafe AI compatible API, written in Rust. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [awesome-deepseekharness/awesome-deepseek-harness](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) | 47 | 63 | Community-curated DeepSeek Harness (dsh) plugins, tools, skills and learning resources. Searchable bilingual directory \| DeepSeek 插件、工具与技能精选 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [charlesdove977/claude-x-jev](https://github.com/charlesdove977/claude-x-jev) | 104 | 14 | Fast, cheap, typed decisions for Claude Code. Jev (TypeSafe's decision model on OpenRouter) sorts, checks, scores, gates and verifies at 0.3s and a fraction of a cent per item. Claude keeps the reading, writing and judgment. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-10-23 |
-| [advent259141/astrbot_plugin_debounce](https://github.com/advent259141/astrbot_plugin_debounce) | 70 | 14 | 사용자가 끊어서 보낸 여러 메시지를 모아 문장이 끝났는지 판별한 뒤 한 번에 LLM으로 넘기는 AstrBot용 디바운스 플러그인이다.<br>누적된 텍스트와 이미지를 바탕으로 사용자가 말을 온전히 마쳤는지 여부를 noul 확률로 묻는다.<br>로컬 ONNX 추론 외에 TypeSafe Jev 원격 API를 백엔드로 지원하며 이미지 전송과 회신 취소 기능까지 갖추고 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
-| [walkinglabs/awesome-deepseek-harness-plugins](https://github.com/walkinglabs/awesome-deepseek-harness-plugins) | 57 | 70 | A curated directory of source-verified DeepSeek Harness (DSH) plugins, tools, design workflows, and official resources. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [pvjbuilds/delegate-router](https://github.com/pvjbuilds/delegate-router) | 45 | 9 | Claude Code and Codex CLI skill: an LLM router that delegates bulk, already-decided coding tasks to another model you already pay for (GPT via Codex, Gemini via agy, a Claude Opus subagent), on another subscription first. Benchmark-checked routes, cost per task measured on a bench, cross-model review. The host verifies every diff. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [hussi9/skill-router](https://github.com/hussi9/skill-router) | 40 | 1 | Skill + Agent + Model + Thinking depth — auto-routed before any tool fires. One SKILL.md for Claude Code. 90% routing accuracy, per-step model enforcement, 30%+ savings on multi-step chains. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
-| [bigai-nlco/GS1](https://github.com/bigai-nlco/GS1) | 25 | 6 | BIGAI에서 개발한 오픈소스 의사결정 모델 패밀리로, 에이전트 라우팅과 제어에 필요한 확률 분포를 빠르게 계산한다.<br>상태 설명에 따라 담당 팀(choice), 환불 요청 여부(noul), 처리 긴급도 등급(score) 등을 한 번에 묻고 판단을 구한다.<br>텍스트 토큰을 생성하지 않고 전용 헤드를 통해 직접 확률 분포를 출력하여 수십 밀리초 단위의 빠른 추론 속도를 낸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [pCwOrM/fractal-neural-synthesis](https://github.com/pCwOrM/fractal-neural-synthesis) | 15 | 3 | Fractal Neural Synthesis: Zero-Storage Procedural Weight Derivation, Universal Boundary Dynamics &amp; Sub-Millisecond Decisions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +11](../README.md#legend "최근 7일 동안 별이 11개 늘었습니다") | 2026-11-28 |
-| [togethercomputer/tev1](https://github.com/togethercomputer/tev1) | 276 | 36 | Open-weight, Jev-inspired decision model finetuned on top of Qwen3.5 4B | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
-| [dmae97/omk](https://github.com/dmae97/omk) | 153 | 43 | Open-source AI coding agent for the terminal (TypeScript, MIT). Switch models mid-session, add subagents when needed, and finish a goal only when your own check passes. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Mr-remon219/search-boost](https://github.com/Mr-remon219/search-boost) | 62 | 5 | Multi-engine web search and evidence synthesis for AI coding agents. Unified MCP server, Pi extension, and DeepSeek Harness bundle — free search, X/Twitter, parallel research, and TUI setup. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [awesome-deepseekharness/awesome-deepseek-harness](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) | 47 | 64 | Community-curated DeepSeek Harness (dsh) plugins, tools, skills and learning resources. Searchable bilingual directory \| DeepSeek 插件、工具与技能精选 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [pvjbuilds/delegate-router](https://github.com/pvjbuilds/delegate-router) | 46 | 9 | Claude Code and Codex CLI skill: an LLM router that delegates bulk, already-decided coding tasks to another model you already pay for (GPT via Codex, Gemini via agy, a Claude Opus subagent), on another subscription first. Benchmark-checked routes, cost per task measured on a bench, cross-model review. The host verifies every diff. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [advent259141/astrbot_plugin_debounce](https://github.com/advent259141/astrbot_plugin_debounce) | 70 | 15 | 사용자가 끊어서 보낸 여러 메시지를 모아 문장이 끝났는지 판별한 뒤 한 번에 LLM으로 넘기는 AstrBot용 디바운스 플러그인이다.<br>누적된 텍스트와 이미지를 바탕으로 사용자가 말을 온전히 마쳤는지 여부를 noul 확률로 묻는다.<br>로컬 ONNX 추론 외에 TypeSafe Jev 원격 API를 백엔드로 지원하며 이미지 전송과 회신 취소 기능까지 갖추고 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
+| [walkinglabs/awesome-deepseek-harness-plugins](https://github.com/walkinglabs/awesome-deepseek-harness-plugins) | 57 | 71 | A curated directory of source-verified DeepSeek Harness (DSH) plugins, tools, design workflows, and official resources. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [bigai-nlco/GS1](https://github.com/bigai-nlco/GS1) | 25 | 6 | BIGAI에서 개발한 오픈소스 의사결정 모델 패밀리로, 에이전트 라우팅과 제어에 필요한 확률 분포를 빠르게 계산한다.<br>상태 설명에 따라 담당 팀(choice), 환불 요청 여부(noul), 처리 긴급도 등급(score) 등을 한 번에 묻고 판단을 구한다.<br>텍스트 토큰을 생성하지 않고 전용 헤드를 통해 직접 확률 분포를 출력하여 수십 밀리초 단위의 빠른 추론 속도를 낸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [patrol-jev/patrol-jev](https://github.com/patrol-jev/patrol-jev) | 23 | 7 | 순찰 사진을 올리면 범용 AI와 Jev로 내용을 정리해 순찰일지 글과 한글 파일로 변환해 주는 도구다.<br>범용 AI가 사진에서 추출한 글 내용을 바탕으로 Jev가 네 갈래 중 어디에 해당하는지 분류하도록 묻는다.<br>API 키 없이 브라우저 내에서 수동으로 일지를 생성할 수 있으며 별도 데이터베이스나 계정 없이 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
+| [dmae97/omk](https://github.com/dmae97/omk) | 153 | 44 | Open-source AI coding agent for the terminal (TypeScript, MIT). Switch models mid-session, add subagents when needed, and finish a goal only when your own check passes. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [Heman10x-NGU/Verdict-open-jev](https://github.com/Heman10x-NGU/Verdict-open-jev) | 119 | 15 | Non-autoregressive decision engine on ModernBERT (151M) with calibrated uncertainty (RLCD), TypeSafe AI Jev benchmark audit, and in-browser WebGPU playground | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-21 |
+| [charlesdove977/claude-x-jev](https://github.com/charlesdove977/claude-x-jev) | 104 | 14 | Fast, cheap, typed decisions for Claude Code. Jev (TypeSafe's decision model on OpenRouter) sorts, checks, scores, gates and verifies at 0.3s and a fraction of a cent per item. Claude keeps the reading, writing and judgment. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-10-23 |
 | [zzhdbw/laya-Ascend](https://github.com/zzhdbw/laya-Ascend) | 102 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
-| [DevMortimer/pi-typesafe](https://github.com/DevMortimer/pi-typesafe) | 50 | 16 | TypeSafe decisions for Pi: batched evaluation tool, terminal playground, and typed API for extension authors | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [iamaamir/pi-bifrost](https://github.com/iamaamir/pi-bifrost) | 83 | 9 | 사용자 프롬프트의 복잡도와 정책에 따라 Pi 에이전트의 모델 티어를 동적으로 결정하고 라우팅하는 확장 도구다.<br>입력된 프롬프트가 설정된 모델 티어 중 어느 분류(tier)에 가장 적합한지 판단시킨다.<br>프록시나 게이트웨이 없이 Pi 설정을 직접 전환하며, 시맨틱 분류기로 TypeSafe/Jev 등을 연동해 티어를 결정할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [DevMortimer/pi-typesafe](https://github.com/DevMortimer/pi-typesafe) | 50 | 17 | TypeSafe decisions for Pi: batched evaluation tool, terminal playground, and typed API for extension authors | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [manjunathshiva/opendecider](https://github.com/manjunathshiva/opendecider) | 42 | 1 | Open, calibrated System 1 decision models: typed choice / score / yes-no answers with a probability for every option. 400M to 80B; CPU, NVIDIA, Apple Silicon, LM Studio, Ollama and vLLM. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [hussi9/skill-router](https://github.com/hussi9/skill-router) | 40 | 1 | Claude Code plugin that picks the right installed skill for each prompt before any tool fires — usage-aware ranking, quiet outside-skill suggestions, and an eval that runs on every PR. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [togethercomputer/tev1](https://github.com/togethercomputer/tev1) | 276 | 36 | Open-weight, Jev-inspired decision model finetuned on top of Qwen3.5 4B | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
 | [SkillsCat/skillscat](https://github.com/SkillsCat/skillscat) | 44 | 0 | An open platform for discovering, sharing, and installing AI agent skills. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [matrixorigin/Astra](https://github.com/matrixorigin/Astra) | 37 | 19 | Astra — The context-to-execution runtime for enterprise agents. https://matrixorigin.io/astra | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [matrixorigin/Astra](https://github.com/matrixorigin/Astra) | 37 | 19 | Astra — The context-to-execution runtime for enterprise agents. https://matrixorigin.io/astra | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [shiquda/SpotAsk](https://github.com/shiquda/SpotAsk) | 25 | 1 | SpotAsk는 단축키로 질문을 입력받아 앱 내에서 처리하거나 웹 AI 및 로컬 CLI 에이전트로 전달하는 macOS 메뉴바 앱이다.<br>사용자가 입력한 질문을 앱 내부 답변, 웹 AI 서비스, 로컬 CLI 에이전트 중 어디로 보낼지 choice와 확신도 점수로 판단하게 한다.<br>Electron 없이 순수 Swift와 AppKit으로 제작되었으며 모델의 판단 결과를 사용자가 키보드로 확인하거나 임계치에 따라 자동 전송한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [patrol-jev/patrol-jev](https://github.com/patrol-jev/patrol-jev) | 22 | 7 | 순찰 사진을 올리면 범용 AI와 Jev로 내용을 정리해 순찰일지 글과 한글 파일로 변환해 주는 도구다.<br>범용 AI가 사진에서 추출한 글 내용을 바탕으로 Jev가 네 갈래 중 어디에 해당하는지 분류하도록 묻는다.<br>API 키 없이 브라우저 내에서 수동으로 일지를 생성할 수 있으며 별도 데이터베이스나 계정 없이 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [Protocol-Lattice/GoEventBus](https://github.com/Protocol-Lattice/GoEventBus) | 77 | 9 | GoEventBus — high-performance event bus with a decision layer. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
 | [FradSer/pi-packages](https://github.com/FradSer/pi-packages) | 40 | 5 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [zhihz/openjev](https://github.com/zhihz/openjev) | 37 | 4 | Local bilingual probability decisions from context, questions, and candidate answers. Independent research preview inspired by TypeSafe Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [tc3oliver/laya-apple](https://github.com/tc3oliver/laya-apple) | 30 | 9 | Correctness-validated heterogeneous Laya runtime for Apple Silicon (MLX GPU + Apple Neural Engine) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [prismhq/jev-router](https://github.com/prismhq/jev-router) | 15 | 1 | LiteLLM 프록시 위에서 TypeSafe Jev를 활용해 들어온 요청을 최적의 LLM으로 라우팅해 주는 오픈소스 도구다.<br>축약된 요청 요약본과 모델 후보군 설명을 바탕으로 요청을 처리할 최적의 후보 모델 하나를 choice 방식으로 선택시킨다.<br>요구 역량으로 후보를 1차 필터링하며, API 키가 없으면 규칙 기반 최저가 모델로, 에러 발생 시 지정된 fallback으로 대체된다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`choice`](../README.md#legend "선택지 중 하나를 고르게 합니다") | 2026-09-17 |
 | [ikermoel/open-alternative-jev](https://github.com/ikermoel/open-alternative-jev) | 82 | 14 | Open-source alternative to TypeSafe's Jev: a System One style model layer that gives typed, calibrated decisions from any open-weights LLM in one forward pass (HF + vLLM), with honest benchmarks | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
 | [bladedevoff/stuntd](https://github.com/bladedevoff/stuntd) | 77 | 5 | Local proxy that learns your app's typed LLM decisions and answers them with a Laya head. Jev and OpenAI compatible. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
-| [arturict/tagvico-ai](https://github.com/arturict/tagvico-ai) | 35 | 0 | Self-hosted document automation, automatic tagging and approval-gated companion for Paperless-ngx. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [arturict/tagvico-ai](https://github.com/arturict/tagvico-ai) | 35 | 0 | Self-hosted document automation, automatic tagging and approval-gated companion for Paperless-ngx. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [jlt-commons/lev](https://github.com/jlt-commons/lev) | 32 | 2 | Jolt implementation of Laya non-autoregressive System 1 decision engine | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Li-Evan/awesome-jev](https://github.com/Li-Evan/awesome-jev) | 30 | 15 | The most complete gallery of what people build with Jev, TypeSafe's System One model: 3,400+ projects, demos, and write-ups by scenario, each with its original link, image, and description. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
-| [tc3oliver/laya-apple](https://github.com/tc3oliver/laya-apple) | 30 | 9 | Correctness-validated heterogeneous Laya runtime for Apple Silicon (MLX GPU + Apple Neural Engine) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [bnsd55/jevmlx](https://github.com/bnsd55/jevmlx) | 78 | 8 | Jev-style parallel constrained decisions for any MLX model on Apple Silicon. Typed, schema-valid JSON in one forward pass. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-20 |
 | [AndrewPrifer/jimothy](https://github.com/AndrewPrifer/jimothy) | 76 | 3 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [BeatAPI/awesome-jev](https://github.com/BeatAPI/awesome-jev) | 73 | 9 | A source-reviewed gallery of JEV-related projects with 50+ GitHub stars — integrations, tools, open models, experiments, and ecosystem resources. Live gallery: beatapi.io/awesome-jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
 | [Nisaka520/JevIntent](https://github.com/Nisaka520/JevIntent) | 72 | 8 | 微信（FkWeChat 插件）：长按消息分析意图 / 情绪 / 回复姿态，只在本机弹提示，对方无感知 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
+| [burnigtm/jev-mcp](https://github.com/burnigtm/jev-mcp) | 69 | 11 | MCP server that puts TypeSafe Jev on the coding loop in Cursor, Codex, and any MCP client | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
 | [r-ms/mini-jev](https://github.com/r-ms/mini-jev) | 65 | 6 | mini-Jev: what a Jev-style typed-decision interface looks like on a frozen Qwen3-4B — read the option letter's logits instead of generating JSON. Preregistered experiment, results, teaching bench. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-18 |
 | [PanAchy/jevvy](https://github.com/PanAchy/jevvy) | 32 | 3 | Jev-powered plugins for coding agents | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [mastra-ai/workshops](https://github.com/mastra-ai/workshops) | 31 | 8 | Collection of Workshops done by the Mastra Team | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [iliatankelevich/maslul](https://github.com/iliatankelevich/maslul) | 29 | 0 | Smart LLM router — one call, the right model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [warc0s/opencode-permission-reviewer](https://github.com/warc0s/opencode-permission-reviewer) | 27 | 10 | Policy-aware AI permission reviewer for OpenCode V1 and V2. Evaluates tool and command requests, allowing, denying with feedback, or escalating to the user. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [burnigtm/jev-mcp](https://github.com/burnigtm/jev-mcp) | 68 | 11 | MCP server that puts TypeSafe Jev on the coding loop in Cursor, Codex, and any MCP client | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
 | [getsynkora/synkora-ai](https://github.com/getsynkora/synkora-ai) | 63 | 9 | Open-source AI agent platform for building, deploying, and managing AI teammates. Role-based agents (PM, Engineer, Support, Marketing) with custom tools, knowledge bases, and 50+ integrations. Self-hosted, multi-provider LLM support, no vendor lock-in. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [lykycy123/RoboJEV](https://github.com/lykycy123/RoboJEV) | 63 | 3 | Two-stage JEV control of a Franka Panda in MuJoCo | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
 | [aurorainfra/grev](https://github.com/aurorainfra/grev) | 62 | 1 | Thinking coreutils | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
@@ -119,8 +120,8 @@
 | [SamratDuttaOfficial/WaterSheep](https://github.com/SamratDuttaOfficial/WaterSheep) | 14 | 4 | 임의의 텍스트에 대한 예/아니오, 단일 선택, 점수 측정, 다중 레이블 분류 질문을 풀고 보정된 확률을 돌려주는 결정 모델이다.<br>고객 지원 텍스트를 바탕으로 담당 부서 지정, 상담원 인계 여부, 고객 불만 수준 점수, 발생한 문제 유형을 판단한다.<br>Jev의 대안 오픈소스 모델로 파이썬 라이브러리뿐 아니라 웹 브라우저와 양자화된 ONNX 환경에서도 가볍게 직접 돌릴 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [GiesN/typesafe-jev-workflow](https://github.com/GiesN/typesafe-jev-workflow) | 11 | 3 | LangGraph 기반으로 가상 수신 이메일을 분류하여 알맞은 핸들러로 라우팅하는 비동기 워크플로 예제다.<br>이메일 본문과 제목을 바탕으로 의도가 'invoice'인지 'general'인지 choice로 분류하도록 요청한다.<br>API 오류 시 임의 라벨을 할당하지 않고 중단하며, 테스트 코드에서는 SDK 응답을 모킹해 네트워크 없이 그래프 라우팅을 검증한다. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") | 2026-09-16 |
 | [uu889/laya-opencv](https://github.com/uu889/laya-opencv) | 60 | 8 | OpenCV 与判定模型（Laya / Jev）结合的本地工作台：OpenCV 看图测量，硬规则管数字，模型下结论。用于水果采摘、杂草与害虫监测、钢管和纺织物质检。 \| OpenCV + Laya/Jev decision models in a one-click local workbench: OpenCV measures, hard rules settle the numbers, the model gives the verdict. For agriculture and quality inspection. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
+| [openairlabs/fleo-by-flyweel](https://github.com/openairlabs/fleo-by-flyweel) | 25 | 4 | Open-source, multi-model AI SEO + AEO content engine &amp; TUI. Live SERP &amp; community research, verified citations, BYOK routing, and drop-in publishing for any web stack. Built with love by Flyweel,. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [tanxarx/awesome-jev](https://github.com/tanxarx/awesome-jev) | 25 | 14 | All things awesome related to Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
-| [openairlabs/fleo-by-flyweel](https://github.com/openairlabs/fleo-by-flyweel) | 24 | 3 | Open-source, multi-model AI SEO + AEO content engine &amp; TUI. Live SERP &amp; community research, verified citations, BYOK routing, and drop-in publishing for any web stack. Built with love by Flyweel,. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [mybigday/llama.node](https://github.com/mybigday/llama.node) | 23 | 4 | Node.js binding of llama.cpp | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [YueBit/robodiag-harness](https://github.com/YueBit/robodiag-harness) | 23 | 0 | A diagnostic harness for ROS 2 robots. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [artguru-tech-team/factory-oss](https://github.com/artguru-tech-team/factory-oss) | 19 | 2 | Dashboard and CLI that keep agent sessions, decisions and build plans in one place | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
@@ -130,36 +131,35 @@
 | [zhangcy122/OpenJev](https://github.com/zhangcy122/OpenJev) | 46 | 5 | Self-evolving cognitive decision engine &amp; TypeSafe Jev alternative. Deliberative decision flywheel ('explore first, crystallize later' System 2→1) with 100% option-order invariance. Typed probabilistic API (Choice, Noul, Score) for Open LLMs, Laya (ModernBERT), &amp; commercial Jev with calibrated logprobs and adaptive safety guards. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [reachjalil/jevlogs](https://github.com/reachjalil/jevlogs) | 24 | 4 | OpenTelemetry 로그를 고비용 LLM으로 분석하기 전에 신호를 점수화하고 선별하는 오픈소스 로그 트리아지 도구이다.<br>로그의 진단적 가치(diagnostic value), 처리 우선순위, 적절한 분석 경로로의 라우팅 대상을 판단한다.<br>모든 로그 레코드를 아카이브에 그대로 유지하면서 고비용 LLM 분석을 거치기 전 로그 시그널의 우선순위를 평가한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [DECRUX9812/typesafe-skill-router](https://github.com/DECRUX9812/typesafe-skill-router) | 22 | 7 | TypeSafe (Jev) skill routing for Hermes Agent: names the one skill worth loading, before the model call. Opt-in, stdlib only, ~$0.001 per routed turn. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +7](../README.md#legend "최근 7일 동안 별이 7개 늘었습니다") | 2026-09-21 |
-| [MrJev/awesome-jev](https://github.com/MrJev/awesome-jev) | 21 | 6 | A curated list of projects, integrations, and resources for Jev, TypeSafe AI's System One model.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [MrJev/awesome-jev](https://github.com/MrJev/awesome-jev) | 21 | 6 | A curated list of projects, integrations, and resources for Jev, TypeSafe AI's System One model.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Oscar-dzy/Awesome-jev-papers](https://github.com/Oscar-dzy/Awesome-jev-papers) | 21 | 2 | Awesome papers, benchmarks, and research resources for jev and related research. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [pairtask/pairtask](https://github.com/pairtask/pairtask) | 12 | 1 | 여러 개발자의 샌드박스 환경에서 작동하는 코딩 에이전트들을 피어투피어로 연결해 협업하게 돕는 도구다.<br>특정 에이전트를 지정하지 않은 전체 메시지가 실제로 어떤 에이전트를 향한 것인지 choice로 분류하게 한다.<br>새 분류기를 바로 적용하지 않고 그림자 모드로 기록해 검증할 수 있게 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [pairtask/pairtask](https://github.com/pairtask/pairtask) | 12 | 1 | 여러 개발자의 샌드박스 환경에서 작동하는 코딩 에이전트들을 피어투피어로 연결해 협업하게 돕는 도구다.<br>특정 에이전트를 지정하지 않은 전체 메시지가 실제로 어떤 에이전트를 향한 것인지 choice로 분류하게 한다.<br>새 분류기를 바로 적용하지 않고 그림자 모드로 기록해 검증할 수 있게 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [armbues/mlx-decision](https://github.com/armbues/mlx-decision) | 20 | 2 | Run decision models locally on Apple Silicon with MLX. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [yenanjing/awesome-harness-engineering](https://github.com/yenanjing/awesome-harness-engineering) | 19 | 7 | A curated list of awesome harness engineering frameworks, libraries, tools and resources. 🛠️ 80+ repos covering agent harnesses, evaluation frameworks, CI/CD platforms &amp; more | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [yenanjing/awesome-harness-engineering](https://github.com/yenanjing/awesome-harness-engineering) | 19 | 7 | A curated list of awesome harness engineering frameworks, libraries, tools and resources. 🛠️ 80+ repos covering agent harnesses, evaluation frameworks, CI/CD platforms &amp; more | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [ckaraca/awesome-jev](https://github.com/ckaraca/awesome-jev) | 18 | 7 | A curated list of tools, integrations, and experiments built on Jev, TypeSafe AI's System One model for fast, typed decisions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [nouli-ai/nouli](https://github.com/nouli-ai/nouli) | 18 | 1 | Decision Agent Engine | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [nvkudva/ollajev](https://github.com/nvkudva/ollajev) | 18 | 5 | Run System One decision models from Hugging Face locally behind the Jev / System One API, Ollama style | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [SeemplicityDev/arbetern](https://github.com/SeemplicityDev/arbetern) | 18 | 1 | Enterprise AI orchestration platform and Slack runtime deploying specialized, domain-expert agents. By decoupling agent definitions from the routing engine, Arbetern dynamically assigns LLMs and feature-gated tool palettes based on real-time user intent, empowering them to autonomously modify code, analyze data, and manage complex enterprise tasks. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [TannerMidd/LANCET-model](https://github.com/TannerMidd/LANCET-model) | 18 | 1 | LANCET Nano: A local Bash command-risk classifier. CPU INT8; model Apache-2.0, runtime MIT. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
-| [green-dalii/pi-shift-router](https://github.com/green-dalii/pi-shift-router) | 16 | 3 | Per-turn model routing for the Pi coding agent: a small judge picks the cheap or the strong tier for each message, with multi-model failover, task-level orchestration, and an optional decision-model judge (Jev) that answers with a calibrated probability instead of prose. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [JessenReinhart/dsh-tokenslash](https://github.com/JessenReinhart/dsh-tokenslash) | 10 | 1 | DeepSeek Harness 환경에서 토큰 소모를 줄이기 위해 서브에이전트 모델 분기와 컨텍스트 정리를 돕는 최적화 도구다.<br>작업 의도를 분석해 서브에이전트를 어떤 모델 등급으로 보낼지 정하고 불필요한 도구 스키마나 실행 결과를 쳐낼지 판단한다.<br>DSH 훅에 결합해 10KB가 넘는 도구 출력이나 긴 문맥을 자동으로 줄여 주며 절감 토큰 통계와 전용 설정 웹 화면을 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [mithril-lang/typed-decisions](https://github.com/mithril-lang/typed-decisions) | 10 | 0 | 하나의 상태 입력과 여러 정형 질문을 받아 한 번의 순전파로 보정된 확률 분포를 반환하는 Jev 형태의 의사결정 모델을 오픈 모델 백본으로 재현해 벤치마크하는 리포지토리다.<br>banking77의 고객 의도 및 문의 분류, sst5의 감성 등급과 극성, boolq의 사실 일치 여부를 Choice, Score, Noul 형태로 묻는다.<br>텍스트를 생성하지 않고 단일 헤드로 선택지 소프트맥스를 계산해 구조적 출력 오류를 없앴으며, 인코더와 확산 LLM 백본 간의 지연 시간과 비용을 실측 비교했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [sgoedecke/system-one](https://github.com/sgoedecke/system-one) | 41 | 6 | Batched single-token choice inference for open language models, compatible with TypeSafe | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-18 |
 | [devanshbatham/commit-miner](https://github.com/devanshbatham/commit-miner) | 39 | 6 | Classify Git commit diffs and messages with Jev. Bug fixes, security fixes/CWEs, and change types. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-17 |
 | [sugarforever/yummy-pi-extensions](https://github.com/sugarforever/yummy-pi-extensions) | 23 | 2 | 코딩 에이전트 Pi용 확장 기능 모음으로 세션 분기 라우터, 시맨틱 검색 도구, 처리량 측정기를 포함한다.<br>프롬프트 입력 전 세션을 continue할지, fork할지, new session으로 새로 시작할지 Jev에게 선택(choice)하도록 질의한다.<br>pi-jev-router는 컨텍스트 오염을 막기 위해 프롬프트 진입 전 세션 제어 결정을 질의하며 TypeSafe, OpenRouter, Vercel AI Gateway 엔진을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
 | [zephyraoss/haitatsu](https://github.com/zephyraoss/haitatsu) | 17 | 1 | A simple, fully-featured, single executable email server built for platforms. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
+| [green-dalii/pi-shift-router](https://github.com/green-dalii/pi-shift-router) | 16 | 3 | Per-turn model routing for the Pi coding agent: a small judge picks the cheap or the strong tier for each message, with multi-model failover, task-level orchestration, and an optional decision-model judge (Jev) that answers with a calibrated probability instead of prose. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [mrubens/jevcraft](https://github.com/mrubens/jevcraft) | 15 | 6 | Jev-powered Minecraft bot | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
-| [daftAI2026/awesome-jev](https://github.com/daftAI2026/awesome-jev) | 14 | 4 | Curated TypeSafe Jev / System One GitHub projects, open-source alternatives, and Jev news | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [daftAI2026/awesome-jev](https://github.com/daftAI2026/awesome-jev) | 14 | 4 | Curated TypeSafe Jev / System One GitHub projects, open-source alternatives, and Jev news | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [kvnloo/z0intelligence](https://github.com/kvnloo/z0intelligence) | 14 | 2 | personalized intelligence | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [mithril-lang/typed-decisions](https://github.com/mithril-lang/typed-decisions) | 9 | 0 | 하나의 상태 입력과 여러 정형 질문을 받아 한 번의 순전파로 보정된 확률 분포를 반환하는 Jev 형태의 의사결정 모델을 오픈 모델 백본으로 재현해 벤치마크하는 리포지토리다.<br>banking77의 고객 의도 및 문의 분류, sst5의 감성 등급과 극성, boolq의 사실 일치 여부를 Choice, Score, Noul 형태로 묻는다.<br>텍스트를 생성하지 않고 단일 헤드로 선택지 소프트맥스를 계산해 구조적 출력 오류를 없앴으며, 인코더와 확산 LLM 백본 간의 지연 시간과 비용을 실측 비교했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [bcharleson/jev-gtm-cookbook](https://github.com/bcharleson/jev-gtm-cookbook) | 37 | 5 | 15 open-source outbound recipes on TypeSafe Jev. Score your LinkedIn network or any lead list against your ICP, catch job changes, triage replies. Local, zero dependencies. 16,711 connections scored for $0.73. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
 | [mejiasd3v/pi-jev-router](https://github.com/mejiasd3v/pi-jev-router) | 18 | 2 | Vercel AI Gateway의 TypeSafe Jev를 활용해 Pi 코딩 에이전트 세션에 적합한 모델과 추론 강도를 자동으로 선택해 주는 라우터 확장 도구다.<br>작업 내용과 모델별 설명 루브릭을 바탕으로 세션에 배정할 최적의 모델과 최소 추론 강도(thinking level)를 choice로 판단시킨다.<br>모델과 추론 노력을 한 번 평가해 세션 동안 고정(pin)하며, Astra 모델의 경우 단계별 적응형 추론 강도(adaptive effort) 조절을 지원한다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-09-22 |
-| [da-vinci-noob/pi-jev-model-router](https://github.com/da-vinci-noob/pi-jev-model-router) | 15 | 9 | Route pi prompts to task-appropriate model tiers with TypeSafe Jev typed judgments. Budget-aware, with automatic fallback. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [da-vinci-noob/pi-jev-model-router](https://github.com/da-vinci-noob/pi-jev-model-router) | 15 | 9 | Route pi prompts to task-appropriate model tiers with TypeSafe Jev typed judgments. Budget-aware, with automatic fallback. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Temikus/denkeeper](https://github.com/Temikus/denkeeper) | 15 | 4 | A single-binary personal AI agent designed for people who want full control over their AI assistant.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [kuhung/ask-jev](https://github.com/kuhung/ask-jev) | 14 | 2 | Retro 90s Neo-Brutalist micro-decision butler powered by single-step Jev primitives (noul / choice / score) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [mrzturn/dsh-switchman](https://github.com/mrzturn/dsh-switchman) | 11 | 0 | dsh-switchman who is a plugin for deepseek harness | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [solvi-ai/solvi](https://github.com/solvi-ai/solvi) | 14 | 0 | A runtime where decision models propose and your code decides: typed questions, hard rules, quotes checked against the text, escalation with a guaranteed error budget, replayable traces. Works with any System One model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
+| [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) | 11 | 1 | Conversation agent based on Laya, a multilingual, non-autoregressive System 1 decision model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [mrzturn/dsh-switchman](https://github.com/mrzturn/dsh-switchman) | 11 | 0 | dsh-switchman who is a plugin for deepseek harness | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [AIAnytime/Jev-Router](https://github.com/AIAnytime/Jev-Router) | 8 | 3 | OpenAI 호환 엔드포인트를 통해 사용자 요청을 최적의 LLM, 에이전트, 도구로 분기해 주는 라우터 서버다.<br>요청에 적합한 모델과 작업 유형을 고르고, 기술적 난이도 점수와 고성능 모델 필요 여부나 유해성 여부를 묻는다.<br>하드 제약 조건 필터링 후 Jev 판단을 결합해 모델 순위를 매기며, 장애 발생 시 로컬 휴리스틱 라우터로 대체된다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [beettlle/pi-smart-router](https://github.com/beettlle/pi-smart-router) | 7 | 6 | pi 코딩 에이전트의 LLM 요청을 로컬과 클라우드 모델 티어 전반으로 자동 분기하는 라우팅 미들웨어다.<br>README에 판단 지점 설명이 없다.<br>프롬프트 캐시 유지를 위한 세션 고정과 12단계 순차 평가 기반의 조기 종료 구조를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [debuffjp/decidekit](https://github.com/debuffjp/decidekit) | 7 | 0 | decidekit은 브라우저와 Node 환경에서 서버 없이 텍스트 의도를 분류하고 신뢰도가 낮을 때 LLM에 물어보며 학습하는 경량 판단 라이브러리다.<br>주어진 텍스트가 정의된 라벨 목록 중 어디에 해당하는지 판단하고 신뢰도 점수와 함께 라벨을 선택한다.<br>브라우저 탭 내에서 직접 헤드를 학습시키며 TypeSafe의 Jev와 호환되는 choice 인터페이스를 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
-| [nico-c-hublo/pi-pignon](https://github.com/nico-c-hublo/pi-pignon) | 7 | 0 | 사용자 프롬프트의 난이도를 판별해 최적의 LLM으로 자동 전환해 주는 Pi 코딩 에이전트 확장 기능이다.<br>작업의 난이도 등급과 코드베이스 사전 탐색이 필요한지 여부를 묻는다.<br>판단 결과에 더해 프롬프트 캐시 유지 가치까지 따져 모델 변경 여부를 결정하며 로컬 Laya와 호스팅 Jev를 함께 쓸 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [deepdave98/jev-playground](https://github.com/deepdave98/jev-playground) | 33 | 3 | GTM workflows with Jev: datasets, prompts, and benchmark results. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
 | [misbahsy/doc-router](https://github.com/misbahsy/doc-router) | 32 | 6 | A Document OCR Router to help route pages based on content.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-18 |
 | [wustep/my-bot-scripts](https://github.com/wustep/my-bot-scripts) | 31 | 5 | Scripts and prompts behind my Grok Bot setup | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
@@ -167,43 +167,41 @@
 | [hyspacex/jev-router](https://github.com/hyspacex/jev-router) | 13 | 0 | Route OpenAI-style chat requests to a model and reasoning effort, using TypeSafe's Jev decision model as the classifier | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [JohnsonRan/luci-app-kixdns](https://github.com/JohnsonRan/luci-app-kixdns) | 13 | 0 | LuCI App for KixDNS | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [SampleBias/vybrid](https://github.com/SampleBias/vybrid) | 13 | 3 | Vybrid- A Rust-based AI coding harness with persistent shell sessions and tool execution, it has a sub-speciality in Rustacean development. For Rustaceans by a Rustacean. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
-| [solvi-ai/solvi](https://github.com/solvi-ai/solvi) | 13 | 0 | A runtime where decision models propose and your code decides: typed questions, hard rules, quotes checked against the text, escalation with a guaranteed error budget, replayable traces. Works with any System One model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [win4r/pi-jev-router](https://github.com/win4r/pi-jev-router) | 13 | 2 | Task-boundary model routing for Pi Coding Agent, powered by TypeSafe Jev. Conservative policies, exact caching, and observable failover. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [aminry/decisio](https://github.com/aminry/decisio) | 11 | 2 | A serving layer for decisions: typed questions in, a probability for every option out, one forward pass each. Three bases: Qwen3.6-35B-A3B, Gemma 4 12B, Gemma 4 31B. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [aminry/decisio](https://github.com/aminry/decisio) | 11 | 2 | A serving layer for decisions: typed questions in, a probability for every option out, one forward pass each. Three bases: Qwen3.6-35B-A3B, Gemma 4 12B, Gemma 4 31B. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [thaletto/kite](https://github.com/thaletto/kite) | 7 | 0 | 날씨나 암호화폐 시세 같은 실시간 데이터를 조회해 대화형 대시보드로 시각화해 주는 웹 애플리케이션이다.<br>사용자가 어떤 데이터 소스를 원하는지와 추출된 도시, 코인, 저장소 후보가 맞는지 예/아니오와 객관식으로 판별한다.<br>판단 결과가 명확하면 LLM 호출 없이 정적 템플릿으로 대시보드를 즉시 렌더링하고 모호할 때만 에이전트로 넘긴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [MichelKerkmeester/skilled-agent-harness_spec-driven-loops](https://github.com/MichelKerkmeester/skilled-agent-harness_spec-driven-loops) | 40 | 4 | AI-assisted coding setup that helps you spend less time re-explaining context, and more time shipping with better output. Includes a custom spec kit, memory, agent and skill framework. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [MichelKerkmeester/skilled-agent-harness_spec-driven-loops](https://github.com/MichelKerkmeester/skilled-agent-harness_spec-driven-loops) | 40 | 4 | AI-assisted coding setup that helps you spend less time re-explaining context, and more time shipping with better output. Includes a custom spec kit, memory, agent and skill framework. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [InterfazeAI/lev](https://github.com/InterfazeAI/lev) | 30 | 2 | An open System One decision model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [xinyao27/jevonian](https://github.com/xinyao27/jevonian) | 30 | 4 | One local endpoint. The right model for every turn — enforced in code, not prompts. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [ankit-aglawe/tinyjev](https://github.com/ankit-aglawe/tinyjev) | 29 | 3 | A tiny jev-like model that answers Choice, Score and Noul questions in one forward pass and returns calibrated probabilities. MLX or PyTorch, fully offline, System One compatible. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
 | [simonw/llm-typesafe](https://github.com/simonw/llm-typesafe) | 28 | 2 | LLM plugin for accessing Jev and other TypeSafe AI models | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
+| [zjunlp/JevLoop](https://github.com/zjunlp/JevLoop) | 26 | 6 | Acta: A Decision-Centric Runtime for Agents | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
 | [sjogreen/tiller_ai_autocat](https://github.com/sjogreen/tiller_ai_autocat) | 25 | 6 | Apps Script code to use Gemini/Open AI to automatically categorize financial transactions (designed to work with Tiller Finance Feeds and Google Sheets) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [hivellm/rulebook](https://github.com/hivellm/rulebook) | 16 | 2 | AI 코딩 에이전트의 규칙과 작업 표준을 AGENTS.md, 퀄리티 게이트, MCP 도구 등으로 통일해 주는 개발 프레임워크 CLI 도구<br>매 프롬프트 인입 시 엔트리 게이트에서 적절한 모델 및 서브에이전트로의 라우팅 여부와 대상을 판단시킴<br>프롬프트를 TypeSafe(Jev) 엔트리 게이트로 라우팅한 뒤 오케스트레이터가 하위 에이전트에게 작업을 위임하는 구조 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
 | [RueClaw/public-data](https://github.com/RueClaw/public-data) | 12 | 2 | Curated GenAI patterns, prompts, and agent architectures extracted from open-source projects | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [saibimajdi/typesafeai-dotnet-sdk](https://github.com/saibimajdi/typesafeai-dotnet-sdk) | 12 | 2 | Community .NET SDK for the TypeSafe AI System One API — typed noul, choice, and score questions with structured, confidence-scored answers. Not affiliated with TypeSafe AI. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) | 10 | 1 | Conversation agent based on Laya, a multilingual, non-autoregressive System 1 decision model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Yachiiiiyo/xLyra](https://github.com/Yachiiiiyo/xLyra) | 10 | 4 | Multi-site AI gateway and control plane — unified routing across OpenAI, Anthropic, Codex, Grok, Gemini and more, with protocol conversion, OAuth orchestration, cost tracking, and real-time traffic observability | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [nvdigitalsolutions/mcp-ai-wpoos](https://github.com/nvdigitalsolutions/mcp-ai-wpoos) | 9 | 2 | NV Digital Open Operator System (NV oOS) is an Object-Oriented AI Framework for WordPress \| Larvell connecting your data with OpenAI, Gemini, Anthropic, DeepSeek, Hugging Face, Cloudflare, OpenRouter &amp; Ollama (Local) models. Create &amp; manage AI Assistants that can interact with users, access API data &amp; perform as a MCP Server &amp; Chat Agent | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [pCwOrM/werr](https://github.com/pCwOrM/werr) | 9 | 0 | Zero-memory System-1 decision engine &amp; TypeSafe Jev runtime powered by Procedural Boundary Dynamics (The Zero-VRAM Gauntlet). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [pCwOrM/werr](https://github.com/pCwOrM/werr) | 9 | 0 | Zero-memory System-1 decision engine &amp; TypeSafe Jev runtime powered by Procedural Boundary Dynamics (The Zero-VRAM Gauntlet). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [bobuk/pi-jewter](https://github.com/bobuk/pi-jewter) | 6 | 2 | Pi 코딩 에이전트 사용자가 작업 성격에 맞춰 적절한 모델과 추론 수준을 자동으로 선택하도록 돕는 확장 도구다.<br>에이전트 단계마다 현재 처리할 작업의 성격과 그에 필요한 모델 역량 수준을 분류해 판단한다.<br>잦은 모델 교체로 캐시 재사용률이 떨어지는 문제를 줄이기 위해 캐시 전환 페널티를 적용한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [0x7067/claude-jev](https://github.com/0x7067/claude-jev) | 27 | 6 | Claude Code plugin: Jev for rule checks, verbatim compaction, and prompt routing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-17 |
 | [AgriciDaniel/gatekeeper](https://github.com/AgriciDaniel/gatekeeper) | 27 | 4 | Routes each request to the right AI agent or skill before your AI picks one. Your rules decide what code can; Jev (TypeSafe) makes the typed call. Installs as Claude Code hooks. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
 | [evoke-build/evoke](https://github.com/evoke-build/evoke) | 26 | 1 | Software, by reflex. An open runtime that turns human intent into inspectable plans across small, composable programs, with explicit permissions and human approval before irreversible actions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [labiium/routiium](https://github.com/labiium/routiium) | 25 | 4 | A self-hosted LLM reverse proxy that adds managed auth, multi-provider model routing, rate limiting, llm as judge, history and cost tracking to as OpenAI-compatible API | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [parth-kp/jev-mail-classifier](https://github.com/parth-kp/jev-mail-classifier) | 25 | 6 | Classify your inbox with Jev (TypeSafe's System One model) — tag, move, flag, and notify, all config-driven. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
-| [zjunlp/JevLoop](https://github.com/zjunlp/JevLoop) | 25 | 6 | Acta: A Decision-Centric Runtime for Agents | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
-| [assistant-ui/jevia](https://github.com/assistant-ui/jevia) | 10 | 0 | outcome-aware &amp; adaptive model routing for coding agents with deterministic cache powered by Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
+| [assistant-ui/jevia](https://github.com/assistant-ui/jevia) | 10 | 0 | outcome-aware &amp; adaptive model routing for coding agents with deterministic cache powered by Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [the-sof/home-assistant-typesafe-conversation-agent](https://github.com/the-sof/home-assistant-typesafe-conversation-agent) | 10 | 2 | Home Assistant voice agent powered by a System One decision model (TypeSafe Jev, or local through Ollama) instead of an LLM. About 250 ms per command, and it asks when it isn't sure. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [AlphaPerseii3000/jev-effort-router](https://github.com/AlphaPerseii3000/jev-effort-router) | 9 | 4 | Per-turn model AND reasoning-effort routing for Hermes Agent on Ollama:Cloud, decided by TypeSafe Jev (a System One decision model, not an LLM). Rewrites the outgoing provider request itself via llm_request middleware. Ollama:Cloud only. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [tamnd/kime](https://github.com/tamnd/kime) | 9 | 0 | Typed decisions over text in milliseconds. A Rust inference engine and server that answers choice, score and yes or no questions with calibrated probabilities, compatible with Jev and Laya. The bar is 10x faster on every benchmark at equal or better accuracy. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [ItsOdeLeo/MLX-Direct-Decider](https://github.com/ItsOdeLeo/MLX-Direct-Decider) | 5 | 2 | Apple Silicon 환경에서 추가 학습 없이 기존 MLX 모델로 행동 선택과 시맨틱 라우팅을 수행하는 로컬 의사결정 엔진이다.<br>사용자 요청과 현재 앱 상태를 바탕으로 허용된 후보 목록 중 실행할 행동 ID를 고르거나 기권 여부를 판정한다.<br>텍스트를 생성하지 않고 기본 모델의 출력 로짓을 직접 조회해 선택지를 채점하며 이전 문맥 캐시를 재사용한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [TheCoder30ec4/model_router_python](https://github.com/TheCoder30ec4/model_router_python) | 5 | 8 | 프롬프트를 분석해 비용 예산과 컨텍스트 제한을 만족하면서 작업을 수행할 수 있는 가장 저렴한 LLM으로 요청을 라우팅해 주는 무의존성 파이썬 라이브러리다.<br>컨텍스트 길이, 출력 토큰 수, 비용 예산으로 후보를 1차 필터링한 후, 남은 모델 목록 중 주어진 작업을 처리하기에 가장 적절하고 저렴한 모델을 선택하도록 질의한다.<br>외부 의존성 없이 동작하며, 실시간 가격 및 사양 정보를 기반으로 1차 필터링을 거친 뒤 Jev 또는 OpenRouter의 decisions API를 통해 최적 모델 ID를 반환받도록 구현되었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [buberlo/dsh-jev](https://github.com/buberlo/dsh-jev) | 24 | 8 | Jev-powered decision layer for DeepSeek Harness | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-03 |
 | [vinilana/live-jev](https://github.com/vinilana/live-jev) | 22 | 8 | 2D autonomous car simulation in the browser, driven by TypeSafe's Jev decision model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-18 |
 | [vercel-labs/jev-ai-sdk-form-router](https://github.com/vercel-labs/jev-ai-sdk-form-router) | 20 | 7 | Route form submissions to the right people with Jev and AI SDK. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
+| [AlphaPerseii3000/jev-effort-router](https://github.com/AlphaPerseii3000/jev-effort-router) | 9 | 4 | Per-turn model AND reasoning-effort routing for Hermes Agent on Ollama:Cloud, decided by TypeSafe Jev (a System One decision model, not an LLM). Rewrites the outgoing provider request itself via llm_request middleware. Ollama:Cloud only. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [ansidium/jev-codex-bridge](https://github.com/ansidium/jev-codex-bridge) | 9 | 1 | Jev model and reasoning-effort routing for Codex Desktop and CLI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [doronp/jevc](https://github.com/doronp/jevc) | 9 | 0 | Compile agent policy prose into deterministic verdict programs: narrow evidence questions for the model, the verdict computed in code. Install: npm i -g jev-compiler | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
-| [Jessie-QingYu/jev-in-the-wild](https://github.com/Jessie-QingYu/jev-in-the-wild) | 9 | 4 | Real-world Jev use cases, open-source projects, benchmarks and criticism — what people actually build with TypeSafe AI's Jev, and where it fails. Machine-readable, updated daily. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [Paullllllllllllllllll/ChronoTranscriber](https://github.com/Paullllllllllllllllll/ChronoTranscriber) | 9 | 0 | A Python tool for transcribing historical documents from PDFs, EPUBs, and images using Tesseract OCR or multi-provider AI vision models (OpenAI, Anthropic, Google, OpenRouter via LangChain). Features intelligent auto-mode, batch processing, structured outputs, token tracking, and configurable preprocessing for large-scale digitization projects. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [Jessie-QingYu/jev-in-the-wild](https://github.com/Jessie-QingYu/jev-in-the-wild) | 9 | 4 | Real-world Jev use cases, open-source projects, benchmarks and criticism — what people actually build with TypeSafe AI's Jev, and where it fails. Machine-readable, updated daily. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [Paullllllllllllllllll/ChronoTranscriber](https://github.com/Paullllllllllllllllll/ChronoTranscriber) | 9 | 0 | A Python tool for transcribing historical documents from PDFs, EPUBs, and images using Tesseract OCR or multi-provider AI vision models (OpenAI, Anthropic, Google, OpenRouter via LangChain). Features intelligent auto-mode, batch processing, structured outputs, token tracking, and configurable preprocessing for large-scale digitization projects. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [replynodes/jev-web-analyzer](https://github.com/replynodes/jev-web-analyzer) | 9 | 2 | See what Jev thinks about your SaaS website — powered by ReplyNodes web context and Vercel AI Gateway. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [romanmeclazcke/codex-sift](https://github.com/romanmeclazcke/codex-sift) | 9 | 2 | Model routing for OpenAI Codex CLI. Choose a model per task to manage token, credit, and quota usage. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [ktaletsk/jevframe](https://github.com/ktaletsk/jevframe) | 21 | 3 | Semantic AI for pandas and Polars: classify text, analyze sentiment, and score DataFrame rows with natural-language questions and full probabilities using TypeSafe Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
@@ -218,9 +216,10 @@
 | [harshil1712/slidepilot](https://github.com/harshil1712/slidepilot) | 8 | 0 | Voice-driven semantic auto-advance for Slidev, powered by Cloudflare Agents and TypeSafe AI Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [Paullllllllllllllllll/ChronoMiner](https://github.com/Paullllllllllllllllll/ChronoMiner) | 8 | 0 | A Python tool for extracting structured data from text files using multiple LLM providers (OpenAI, Anthropic Claude, Google Gemini, OpenRouter) via LangChain with JSON schema-based extraction. Features token-based chunking, semantic boundary detection, context-aware processing, batch mode (OpenAI), and multi-format outputs (JSON, CSV, DOCX, TXT). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [vinzenzu/pi-auto-reviewer](https://github.com/vinzenzu/pi-auto-reviewer) | 8 | 2 | Auto-review commands your Pi agent (pi.dev) wants to execute | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [ishantanu/jevmetrics](https://github.com/ishantanu/jevmetrics) | 7 | 0 | Jev inference for metric assessment and retention in OpenTelemetry. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [ishantanu/jevmetrics](https://github.com/ishantanu/jevmetrics) | 7 | 0 | Jev inference for metric assessment and retention in OpenTelemetry. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [zamax14/Laya-Finetune](https://github.com/zamax14/Laya-Finetune) | 7 | 0 | Fine-tune Laya, the open System One decision model, for any typed-decision task: synthetic data, RLCD, calibration and long context. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
 | [ayhanblt/ay-pi](https://github.com/ayhanblt/ay-pi) | 4 | 0 | Pi 코딩 에이전트에서 프롬프트에 따라 적절한 모델 티어와 도구 사용 권한을 자동으로 골라 주는 확장 프로그램이다.<br>작업 유형 선택과 함께 파일 변경 의도 확률, 난이도 점수, 대기 중인 계획의 승인 여부를 판단하도록 묻는다.<br>파일 변경 확률이 80퍼센트 이상일 때만 편집 권한을 열어 안전을 지키고 난이도 점수에 맞춰 모델 등급을 조정한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
+| [j1s4nn/jev-adaptive-granularity-WM](https://github.com/j1s4nn/jev-adaptive-granularity-WM) | 4 | 1 | 인과적 비디오 생성 모델의 연산 효율을 높이기 위해 구간별 생성 정밀도를 동적으로 선택하는 연구 코드와 실험 기록이다.<br>텍스트 프롬프트를 분석해 특정 비디오 세그먼트가 정밀 연산이 필요한 어려운 구간인지 여부를 판단하게 한다.<br>GPU 하드웨어 특성에 따라 정밀 모드와 거친 모드의 연산 비용 역전 현상을 실측하고 이력 현상 제어로 모드 전환 비용을 줄였다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-06 |
 | [robertn702/reasoning-router](https://github.com/robertn702/reasoning-router) | 4 | 2 | 코딩 에이전트 작업 단계마다 필요한 추론 강도를 분류기로 판단해 모델 설정을 동적으로 조절해 주는 도구다.<br>대화 요약과 도구 실행 결과를 보고 현재 단계에 알맞은 추론 강도 단계를 고르게 한다.<br>모델을 바꾸지 않고 추론 설정만 갱신하므로 긴 대화에서도 프롬프트 캐시를 깨뜨리지 않는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [ShaneLiu04/edge-jev](https://github.com/ShaneLiu04/edge-jev) | 4 | 0 | 경량 모델과 대형 언어 모델을 결합해 로컬 환경에서 지능형 라우팅과 캐싱을 수행하는 듀얼 시스템 런타임이다.<br>요청을 대형 모델 없이 직접 처리할지나 경량 경로를 거칠지 여부를 판별하고 사전·사후 단계의 18개 결정 지점을 판단한다.<br>온디바이스 ONNX 소형 모델과 GGUF 백엔드를 함께 쓰며 실험 평가 기반의 자동 롤백 기능을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
 | [ruban-24/switchboard](https://github.com/ruban-24/switchboard) | 18 | 3 | Open-source model and reasoning effort router for Claude Code and Codex, using Jev or experimental self-hosted Laya. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
@@ -233,17 +232,18 @@
 | [DECRUX9812/hermes-loopguard](https://github.com/DECRUX9812/hermes-loopguard) | 7 | 0 | Hermes Agent plugin that stops automations from burning tokens: a zero-token change gate for cron and kanban, a cheap typed semantic gate (TypeSafe Jev or any OpenAI-compatible model), and cheap computer-use gates. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🔥 +7](../README.md#legend "최근 7일 동안 별이 7개 늘었습니다") | 2026-10-16 |
 | [dongtsi/awesome-trustworthy-jev](https://github.com/dongtsi/awesome-trustworthy-jev) | 7 | 1 | Jev+Security Resources \| Jev+安全相关论文资料集合: Papers, projects, and other resources on Jev trustworthiness, and Jev-based cybersecurity applications  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [garyblankenship/wormhole](https://github.com/garyblankenship/wormhole) | 7 | 0 | High-performance, multi-provider LLM SDK for Go. Unified access to OpenAI, Anthropic, Gemini, Ollama, OpenRouter with adaptive rate limiting and concurrency control. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [shrwnsan/vibekit-claude-plugins](https://github.com/shrwnsan/vibekit-claude-plugins) | 7 | 0 | VibeKit: Productivity Plus Claude Code Plugin Marketplace. A curated collection of productivity-enhancing plugins for developers, vibe coders, context engineers, indie hackers, etc. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [shrwnsan/vibekit-claude-plugins](https://github.com/shrwnsan/vibekit-claude-plugins) | 7 | 0 | VibeKit: Productivity Plus Claude Code Plugin Marketplace. A curated collection of productivity-enhancing plugins for developers, vibe coders, context engineers, indie hackers, etc. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [zcoder-run/rust-sysone](https://github.com/zcoder-run/rust-sysone) | 6 | 1 | System One TypeSafe AI Rust Client (unofficial) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [genai-craft/openvons](https://github.com/genai-craft/openvons) | 16 | 0 | openvons (open-Jev): 有限選択肢に確率で答える判断層 — テキスト / 画像 / 日本語音声コマンド | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
 | [AlexPEClub/Jev-Model-Router-Claude-Code](https://github.com/AlexPEClub/Jev-Model-Router-Claude-Code) | 8 | 6 | Claude Code 사용자가 프롬프트마다 적합한 Claude 모델 등급을 판별해 저비용 하위 에이전트로 작업을 위임하게 돕는 셸 스크립트 도구다.<br>작업 처리에 필요한 가장 저렴한 Claude 모델 등급(haiku, sonnet, opus, fable)과 작업이 이전 대화 맥락에 의존하는지 여부를 판단하게 한다.<br>Claude Code의 프롬프트 제출 훅을 이용해 프롬프트 본문만 Jev로 전송하며 하위 에이전트 위임 결정은 Claude 모델 자체의 판단에 맡긴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
+| [nico-c-hublo/pi-pignon](https://github.com/nico-c-hublo/pi-pignon) | 7 | 0 | 사용자 프롬프트의 난이도를 판별해 최적의 LLM으로 자동 전환해 주는 Pi 코딩 에이전트 확장 기능이다.<br>작업의 난이도 등급과 코드베이스 사전 탐색이 필요한지 여부를 묻는다.<br>판단 결과에 더해 프롬프트 캐시 유지 가치까지 따져 모델 변경 여부를 결정하며 로컬 Laya와 호스팅 Jev를 함께 쓸 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [falabellamichael/SignalR.E.A.C.H](https://github.com/falabellamichael/SignalR.E.A.C.H) | 6 | 0 | REACH — RAG Endpoint &amp; AI Chat Host. A SimpleRAG plugin (installable via GitHub URL) + hosted OpenAI-compatible endpoint. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [gca-americas/discriminative-models-workshop](https://github.com/gca-americas/discriminative-models-workshop) | 6 | 0 | Getting started with Discriminative (Jev/DiffusionGemma) models: workshop workbench | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [instax-dutta/sysone-bench](https://github.com/instax-dutta/sysone-bench) | 6 | 3 | First independent head-to-head benchmark of System One decision models (Laya vs Jev) on byte-identical inputs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [kuhung/understanding-jev](https://github.com/kuhung/understanding-jev) | 6 | 0 | Bilingual deep dive, 20-line local reproduction, 10k+ latency probes &amp; production patterns for TypeSafe Jev (single-step discriminator) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [LeslieLeung/Aletheia](https://github.com/LeslieLeung/Aletheia) | 6 | 1 | AIGC Text Detector | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
-| [rohinrohin/awesome-clef](https://github.com/rohinrohin/awesome-clef) | 6 | 3 | A curated directory of projects, tools, SDKs, demos and resources built with Cloudflare Clef. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [rohinrohin/awesome-clef](https://github.com/rohinrohin/awesome-clef) | 6 | 3 | A curated directory of projects, tools, SDKs, demos and resources built with Cloudflare Clef. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [vinnie291/sunnylink-wiki](https://github.com/vinnie291/sunnylink-wiki) | 6 | 2 | A comprehensive, community-driven database and wiki for Sunnypilot settings and driving models | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
-| [simota/tenbin](https://github.com/simota/tenbin) | 5 | 2 | MCP server and agent skill for the TypeSafe AI System One API (Jev): decompose a judgment into Choice / Score / Noul questions, lint them, measure on labelled data, and put calibrated thresholds in code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [holny/evolve-router](https://github.com/holny/evolve-router) | 3 | 0 | 로컬 환경에서 여러 에이전트 요청을 가장 알맞은 LLM 제공자로 분기해 주는 경량 라우팅 게이트웨이다.<br>후보 모델 중에서 요청 작업 특성에 가장 적합한 모델이 무엇인지 8가지 신호를 보고 고르게 한다.<br>단일 Rust 바이너리로 동작하며 톰슨 샘플링과 피드백 플라이휠을 써서 모델별 가중치를 점진적으로 갱신한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [imayushsawant/Axon](https://github.com/imayushsawant/Axon) | 3 | 0 | 프롬프트의 복잡도와 위험도를 평가해 적절한 가격대의 모델 계층으로 호출을 넘겨주는 라우팅 도구다.<br>프롬프트와 맥락 데이터를 바탕으로 작업의 성격과 난이도를 판별하는 네 가지 기준 축을 choice 질문으로 묻는다.<br>가벼운 휴리스틱 규칙으로 먼저 거르고, 애매한 작업만 Jev나 판정용 모델에 넘겨 라우팅 비용을 아낀다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [Das-rebel/a3m-router](https://github.com/Das-rebel/a3m-router) | 18 | 5 | ⚡ Adaptive multi-model LLM router — 80+ providers, pheromone-trail failover, parallel ensemble, semantic cache. Cuts AI costs 90%. Drop-in OpenAI proxy. Self-hosted. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
@@ -263,15 +263,15 @@
 | [green-dalii/dsh-shift-router](https://github.com/green-dalii/dsh-shift-router) | 5 | 0 | Two-tier model router for DeepSeek Harness — LLM-Judge routing, multi-model fallback chains, exponential-backoff failover, and task-level orchestration (DSH adaptation of pi-shift-router) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [haidarali0/Trading-Signal-Server](https://github.com/haidarali0/Trading-Signal-Server) | 5 | 0 | AI-powered cryptocurrency trading signal server with LLM analysis, technical indicators, Telegram alerts, backtesting, quant models, and a local dashboard. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [hiyoku/jev-orc](https://github.com/hiyoku/jev-orc) | 5 | 0 | My JEV Orchestrator to supply my needs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
-| [mentalfl0w/smart-approve](https://github.com/mentalfl0w/smart-approve) | 5 | 6 | High-risk-only approval hook with LLM risk analysis, behavior detection, protected-path interception, and decision memory for oh-my-pi (OMP) and pi-agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [mentalfl0w/smart-approve](https://github.com/mentalfl0w/smart-approve) | 5 | 6 | High-risk-only approval hook with LLM risk analysis, behavior detection, protected-path interception, and decision memory for oh-my-pi (OMP) and pi-agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [MrCipherSmith/keryx](https://github.com/MrCipherSmith/keryx) | 5 | 0 | CLI-first metaproject toolkit — a versioned .metaproject/ workspace giving AI agents and developers one shared, structured project context. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Query-farm/vgi-typesafe](https://github.com/Query-farm/vgi-typesafe) | 5 | 0 | A VGI worker exposing TypeSafe System One questions (choice, noul, score) to DuckDB/SQL as LATERAL-joinable table functions | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [saberfazliahmadi/clinguard-laya-rag](https://github.com/saberfazliahmadi/clinguard-laya-rag) | 5 | 3 | Calibrated System-1 Decision Layer for Healthcare RAG using Laya &amp; Jev principles | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [shimo4228/agent-knowledge-cycle](https://github.com/shimo4228/agent-knowledge-cycle) | 5 | 0 | Agent Knowledge Cycle (AKC) is a six-phase, human-gated cycle for people who run coding agents day to day: it turns the agent's repeated experience into skills and rules, keeps the setup aligned with the operator's intent, and installs as a rules file or the akc-cycle Claude Code plugin. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
+| [simota/tenbin](https://github.com/simota/tenbin) | 5 | 2 | MCP server and agent skill for the TypeSafe AI System One API (Jev): decompose a judgment into Choice / Score / Noul questions, lint them, measure on labelled data, and put calibrated thresholds in code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [tobert/kaijutsu](https://github.com/tobert/kaijutsu) | 5 | 0 | 会術 Kaijutsu - a mad science project agent fusing music and AI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [townie/awesome-system-one](https://github.com/townie/awesome-system-one) | 5 | 3 | Curated list related to System One | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [upasana1105/it-helpdesk-assistant](https://github.com/upasana1105/it-helpdesk-assistant) | 5 | 0 | Autonomous IT Helpdesk AI Assistant on Gemini Enterprise Agent Platform featuring Dynamic MCP Discovery, Agent Identity Auth Manager (3LO), Model Armor Security, and Cloud Run FastMCP. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
-| [zcoder-run/rust-sysone](https://github.com/zcoder-run/rust-sysone) | 5 | 0 | System One TypeSafe AI Rust Client (unofficial) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [AS214933/astrbot-betterchat](https://github.com/AS214933/astrbot-betterchat) | 2 | 0 | AstrBot에서 1대1 대화 메시지 병합과 중단 처리를 지원하고 그룹 대화에서 봇의 발언 여부를 결정해 주는 플러그인이다.<br>Jev에게 발화가 봇을 향한 것인지, 미답변 질문이 있는지, 봇이 이미 답한 내용인지 세 가지 예/아니오 확률을 묻는다.<br>그룹 메시지를 최대 30개 자체 캐시하고 발언 전 1.5초간 집계해 한 번만 호출하며 코드 내 임계치로 응답 여부를 확정한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [danielmiessler/Deeds](https://github.com/danielmiessler/Deeds) | 39 | 6 | A CLI and Claude Code plugin that reads every commit's diff and counts what actually got better: new capabilities, fixes, and upkeep. A way to measure work done with AI that doesn't depend on counting PRs. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [ali-master/usejev](https://github.com/ali-master/usejev) | 13 | 2 | Run Laya locally with Bun: native ONNX inference, a TypeSafe-compatible API, and a bilingual decision playground. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
@@ -280,16 +280,15 @@
 | [collapseindex/jev-ultralightspeed](https://github.com/collapseindex/jev-ultralightspeed) | 12 | 0 | BRRRRRRRRRRRRRRRRRRRRRR | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
 | [Premo-Cloud/typesafe-sdk-java](https://github.com/Premo-Cloud/typesafe-sdk-java) | 12 | 5 | Community Java SDK for Jev, TypeSafe's System One model: typed questions in, typed answers with calibrated probabilities out. Java 17+, Spring Boot starter (unofficial) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-21 |
 | [yohanargentina-oss/Foq](https://github.com/yohanargentina-oss/Foq) | 12 | 0 | ⚡ Foq — the FREE, local, open-source alternative to Jev. Typed System 1 decisions in ~25 ms — no waitlist, no cloud, no per-token cost. foq.fr | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-18 |
-| [luizqueiroz-br/telegramonitor](https://github.com/luizqueiroz-br/telegramonitor) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
+| [cbeyondcloud/TokenLean](https://github.com/cbeyondcloud/TokenLean) | 4 | 1 | Drop-in LLM proxy that cuts input tokens 30–70% (54.1% measured, quality-gated) across 27 transparent optimisations — caching, routing, compression, prefix-alignment &amp; more. Sits in front of any gateway. Apache-2.0. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [agent-ix/sapho](https://github.com/agent-ix/sapho) | 2 | 0 | Sapho는 복잡한 의사결정을 작은 질문들로 나누고 모델의 확률 판단을 논리 규칙으로 결합해 최종 결정을 내리는 Rust 라이브러리이자 CLI 도구다.<br>코드 변경이 기존 계약을 깨뜨릴 위험이나 테스트 누락 여부, 요구사항 문장의 특정 패턴 부합 여부 등을 예/아니오 확률로 판단하게 한다.<br>YAML이나 JSON으로 정의한 결정 그래프를 통해 여러 계층의 판단을 결합하며, 모델 재호출 없이 임계값을 조정하거나 추적 기록을 검토할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [akamai-developers/jev-model-router](https://github.com/akamai-developers/jev-model-router) | 2 | 2 | 사용자의 프롬프트를 처리할 Ollama 모델을 결정하기 위해 Spin과 TypeScript로 작성한 WebAssembly 기반 모델 라우터다.<br>입력된 프롬프트에 가장 적합한 모델이 무엇인지 선택하게 하고 판단 확신도를 점수로 함께 매기게 한다.<br>Jev의 확신도 점수가 낮으면 설정해 둔 대체 모델로 요청을 올려 보내는 안전장치를 두고 WebAssembly 컴포넌트로 동작하게 만들었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Elio896/AutoResearch](https://github.com/Elio896/AutoResearch) | 2 | 0 | 머신러닝 연구자가 비용을 아끼며 CSV 데이터 분류 실험을 자동화할 때 쓰는 예산 인지형 자율 연구 에이전트 시스템이다.<br>실험 실패가 발생했을 때 고비용 클라우드 모델을 투입할 가치가 있는지 확률이나 선택지로 판단하게 한다.<br>소형 로컬 모델과 클라우드 모델 사이에 다단계 게이트웨이를 두고 가설 검증 결과에 따라 안전하게 이전 버전으로 되돌린다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [itscloud0/effortlane](https://github.com/itscloud0/effortlane) | 2 | 0 | macOS의 Codex 환경에서 코딩 작업에 적합한 모델과 추론 강도를 자동으로 선택해 주는 라우팅 도구다.<br>정제된 작업 정보를 바탕으로 어떤 모델과 어느 수준의 추론 노력을 적용할지 선택지 형태로 판단하게 한다.<br>실제 코딩은 사용자의 기존 Codex 인증 환경에서 처리하며 결정을 즉시 반영하지 않고 기록만 남기는 섀도 모드를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [lilixinsniper/dsh-intent-recognition](https://github.com/lilixinsniper/dsh-intent-recognition) | 2 | 0 | DeepSeek Harness 환경에서 사용자의 입력을 분석해 워크플로나 도구로 연결해 주는 5단계 의도 인식 플러그인이다.<br>상위 후보로 압축된 의도 목록을 바탕으로 각 의도의 확률 점수를 산출해 바로 라우팅할지 다음 계층으로 넘길지 결정한다.<br>규칙 매칭부터 벡터 검색과 Jev 채점 및 LLM 폴백까지 이어지는 5단계 파이프라인을 서비스마다 개별적으로 켜고 끌 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [marcelocruzrpa/uipath-autofix](https://github.com/marcelocruzrpa/uipath-autofix) | 2 | 0 | UiPath Orchestrator 작업 오류가 발생했을 때 로그를 수집해 조치 방식을 분류하고 Claude Code로 수정 PR이나 이슈를 만드는 자동 복구 도구다.<br>오류가 코드 수정이 필요한지 여부(skip, investigate, fix)와 문제 해결에 투입할 적절한 Claude 모델(Sonnet 또는 Opus)을 판단하도록 묻는다.<br>Cloudflare Worker와 GitHub Actions를 연동하며 코드 쓰기 권한을 분리된 단계에만 부여해 안전성을 고려했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
 | [MehradYaghoubi/jev-research-engineering](https://github.com/MehradYaghoubi/jev-research-engineering) | 2 | 0 | Claude Code나 Codex 같은 코딩 에이전트 환경에서 근거 분류와 코드 점검 판단을 저비용 모델로 위임하는 에이전트 스킬 패키지다.<br>작업 중 근거 선별, 클린 코드 준수 여부, 누락된 연동 확인과 같은 좁은 범위의 결정 지점을 묻는다.<br>Jev System One 규격 외에도 일반 채팅 API를 함께 지원하지만, 실제 벤치마크에서 주 에이전트의 전체 토큰 소모가 늘어날 수 있다고 밝힌다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [noripto/pigeonhole](https://github.com/noripto/pigeonhole) | 2 | 0 | Obsidian 사용자가 작성한 노트를 분석해 적절한 폴더와 메타데이터 속성으로 자동 분류해 주는 플러그인이다.<br>노트의 내용이 볼트의 폴더 목록이나 사용자가 정의한 속성 설명 중 어디에 가장 잘 부합하는지 선택하게 한다.<br>상위와 하위 속성을 단계적으로 묻는 계층 분류를 지원하며 신뢰도 점수가 기준에 미치지 못하면 파일을 이동하지 않는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [tsu-ld/dj](https://github.com/tsu-ld/dj) | 2 | 0 | 슬래시 명령어 대신 자연어 대화나 링크 입력으로 음악을 재생하고 제어하는 디스코드 봇이다.<br>사용자가 자연어로 입력한 요청에 대응하여 어떤 동작을 실행할지 선택지로 빠르게 분류하게 한다.<br>Jev를 선택적 동작 라우터로 사용하며 모델을 쓰지 못할 때는 일반 LLM으로 대체해 작업을 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [tsu-ld/dj](https://github.com/tsu-ld/dj) | 2 | 0 | 슬래시 명령어 대신 자연어 대화나 링크 입력으로 음악을 재생하고 제어하는 디스코드 봇이다.<br>사용자가 자연어로 입력한 요청에 대응하여 어떤 동작을 실행할지 선택지로 빠르게 분류하게 한다.<br>Jev를 선택적 동작 라우터로 사용하며 모델을 쓰지 못할 때는 일반 LLM으로 대체해 작업을 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [iefnaf/pi-jev](https://github.com/iefnaf/pi-jev) | 11 | 2 | Pi extension suite powered by Jev: selective context compaction and model routing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [imMamdouhaboammar/fable-jev](https://github.com/imMamdouhaboammar/fable-jev) | 11 | 9 | ⚡ Sub-100ms cognitive reflexes for autonomous coding agents. Powered by TypeSafe AI's Jev &amp; get-fable. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-19 |
 | [jem-computer/bb-live](https://github.com/jem-computer/bb-live) | 11 | 0 | A persistent voice channel for your BB workspace | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
@@ -298,23 +297,18 @@
 | [rupeshpoojary9/poorjev](https://github.com/rupeshpoojary9/poorjev) | 11 | 0 | Open-source, local Jev alternative: a System One decision layer with provably calibrated confidence (ECE 0.170→0.071). Typed decisions, runs offline, no API key, no waitlist. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [SoyJorgePilo/jev-demo](https://github.com/SoyJorgePilo/jev-demo) | 11 | 20 | jev-demo: Jev decide, el LLM razona. Tres demos para alumnos | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
 | [hopit-ai/hopper](https://github.com/hopit-ai/hopper) | 9 | 3 | Hopper: single-pass decision models (Qwen3.5-4B and Gemma-4-12B adapters) and their JevBench-compatible server | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
-| [screen-devs/aggregate-mail](https://github.com/screen-devs/aggregate-mail) | 6 | 0 | 여러 이메일 계정을 한곳에 모아 관리하고 분류해 주는 데스크톱용 이메일 클라이언트다.<br>목차의 Jev sorting 항목으로 보아 수신한 메일을 어떤 범주로 정리하거나 분류할지 판단하도록 묻는다.<br>Electron 기반 앱으로 암호화된 SQLite에 데이터를 보관하며 IMAP과 구글 OAuth 연동을 직접 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
+| [jorgefspereira/opencode-auto-jev](https://github.com/jorgefspereira/opencode-auto-jev) | 9 | 0 | OpenCode plugin that adds an Auto (Jev) virtual model which routes each prompt to a configured real model using TypeSafe AI (Jev). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
 | [SeeNme-art/jev-routed-agent](https://github.com/SeeNme-art/jev-routed-agent) | 6 | 2 | 소형 로컬 언어 모델 기반 에이전트에서 사용자 질문을 분석해 지식 검색이나 계산기 등 알맞은 파이프라인으로 연결하는 웹 서비스다.<br>사용자 질문의 의도가 지식 검색, 계산기, 날씨 조회, 일반 대화 중 어느 경로에 해당하는지 choice 형식으로 묻는다.<br>소형 모델의 부정확한 도구 선택 문제를 해결하기 위해 의도 판단을 분리하고 각 경로에 도구를 하나씩만 배정했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
 | [tiandee/codex-jev-router](https://github.com/tiandee/codex-jev-router) | 6 | 2 | OpenAI Codex CLI 사용자가 각 대화 턴에 알맞은 모델과 추론 강도를 지정받도록 돕는 로컬 프록시다.<br>대화 문맥에 맞는 Codex 모델을 선택하고 reasoning_required 점수를 측정해 필요한 추론 강도를 판단한다.<br>로컬 루프백 프록시로 작동하며 Jev API를 호출할 수 없을 때도 기본 설정으로 중단 없이 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [adityakarki99/OpenKlose](https://github.com/adityakarki99/OpenKlose) | 4 | 0 | NPM to install Klose  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
-| [atostivint/hermes-adaptive-effort](https://github.com/atostivint/hermes-adaptive-effort) | 4 | 2 | Hermes Agent plugin that uses a System One decision model to set the reasoning effort of each request. Off by default, fails open. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [atostivint/hermes-adaptive-effort](https://github.com/atostivint/hermes-adaptive-effort) | 4 | 2 | Hermes Agent plugin that uses a System One decision model to set the reasoning effort of each request. Off by default, fails open. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [bluayer/plumb](https://github.com/bluayer/plumb) | 4 | 0 | Multi-cluster adaptive capacity control plane for inference workload on k8s | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [bohack-2026-hw/QuotaCrux](https://github.com/bohack-2026-hw/QuotaCrux) | 4 | 0 | QuotaCrux 枢决：端云分级协同的自主研究智能体 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [cbeyondcloud/TokenLean](https://github.com/cbeyondcloud/TokenLean) | 4 | 1 | Drop-in LLM proxy that cuts input tokens 30–70% (54.1% measured, quality-gated) across 27 transparent optimisations — caching, routing, compression, prefix-alignment &amp; more. Sits in front of any gateway. Apache-2.0. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
 | [DataZooDE/anofox-decide](https://github.com/DataZooDE/anofox-decide) | 4 | 0 | DuckDB extension: evaluate natural-language predicates and answer sets with TypeSafe Jev or local open decision models (Julia-1, Laya) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Davidasx/pi-typesafe-approve](https://github.com/Davidasx/pi-typesafe-approve) | 4 | 0 | Pi extension: auto-approve routine Bash commands with a System One (Jev) decision model, escalate the rest to a human | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [dorkitude/decision-model-testing](https://github.com/dorkitude/decision-model-testing) | 4 | 0 | Experiments testing specialized decision models against LLM and retrieval baselines | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
-| [fini/warped-sys1-lab](https://github.com/fini/warped-sys1-lab) | 4 | 0 | Jev (TypeSafe System One) experiment lab: SvelteKit workbench and CLI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
-| [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) | 4 | 0 | Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) | 4 | 0 | Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [hanzoai/kai](https://github.com/hanzoai/kai) | 4 | 0 | Getting-started examples and recipes for Kai on api.hanzo.ai. Model implementation is proprietary. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [hwalde/OpenRouter4J](https://github.com/hwalde/OpenRouter4J) | 4 | 0 | Java client library for the OpenRouter API - Access 100+ AI models through a unified interface | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
-| [juanlentino/signal-and-noise-tools](https://github.com/juanlentino/signal-and-noise-tools) | 4 | 1 | The plugin that runs juanlentino.com: agent-safe editing over MCP, signed and Bitcoin-anchored notes, cookieless edge analytics. One site, built in the open. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [JZKK720/cubecloud-skills-bundle-kit](https://github.com/JZKK720/cubecloud-skills-bundle-kit) | 4 | 1 | One-command setup for a full VS Code Copilot Chat agent-skills stack on Windows - 254 bundled skills (281 on disk), 18 CLIs, 11 MCP servers, 50 fork mirrors, and a 74-site design-system library, all security-gated. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [korchasa/awesome-hermes-plugins](https://github.com/korchasa/awesome-hermes-plugins) | 4 | 0 | A curated list of Python plugins and plugin collections for Nous Research Hermes Agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [laguagu/jev-skills](https://github.com/laguagu/jev-skills) | 4 | 1 | Practical agent skills and examples for building with Jev. API setup, routing, ranking, and evidence checks. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [LioApply/LioApply](https://github.com/LioApply/LioApply) | 4 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
@@ -341,29 +335,31 @@
 | [okjpg/jev-hermes-router](https://github.com/okjpg/jev-hermes-router) | 9 | 5 | Escolhe o modelo certo pra cada mensagem no Hermes, usando o Jev da TypeSafe. Codex e Claude via assinatura. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
 | [rawwerks/one-system](https://github.com/rawwerks/one-system) | 9 | 1 | Use local and hosted classifiers aka decision models aka Jev-like models, all through a single TypeSafe API | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
 | [stas4000/jev-papers](https://github.com/stas4000/jev-papers) | 9 | 3 | 1,000 arXiv AI papers classified with one Jev decision each, checked against an LLM judge. Open rebuild, MIT. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
-| [valentynkit/jev-plays-pokemon-red](https://github.com/valentynkit/jev-plays-pokemon-red) | 9 | 2 | Pokemon Red on PyBoy: code owns the route and the arithmetic, Jev picks at branches in about 100 ms, calibration measured instead of assumed | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [joevidev/ui-generator-instinct-jev](https://github.com/joevidev/ui-generator-instinct-jev) | 8 | 2 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
 | [kaustav1996/reflex](https://github.com/kaustav1996/reflex) | 8 | 2 | A coding agent and personal assistant with System One reflexes (TypeSafe Jev) on top of the Pi coding agent | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-27 |
 | [dante01yoon/ComfyUI-SystemOne](https://github.com/dante01yoon/ComfyUI-SystemOne) | 5 | 3 | ComfyUI 워크플로에서 Jev나 Laya 같은 모델의 판단 결과를 받아 그래프 실행 흐름을 분기하는 커스텀 노드다.<br>프롬프트가 요구하는 스타일 선택이나 묘사의 유해성 등급 매기기처럼 텍스트를 분석해 선택지나 점수, 예/아니오 확률을 묻는다.<br>로컬 Laya와 호스팅형 Jev, 이미지 검사가 가능한 Clef를 드롭다운으로 교체할 수 있고 신뢰도 미달 시 동작할 대체 분기 설정을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-03 |
 | [FrancoisChastel/jev-router](https://github.com/FrancoisChastel/jev-router) | 5 | 2 | Claude Code, Codex 등 코딩 에이전트의 매 턴을 완료 가능한 가장 저렴한 모델로 동적 라우팅하는 프록시 릴레이 도구다.<br>작업 상황이 모호할 때 제한된 요약을 바탕으로 5가지 태스크 질문 또는 3가지 실행 질문을 질의해 난이도와 상태를 판단시킨다.<br>도구 실행 신호 기반 휴리스틱과 jev 판단을 결합하며, 전체 대화 대신 요약본만 전달하고 판사 장애 시 기본 모델로 fail-open된다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
+| [screen-devs/aggregate-mail](https://github.com/screen-devs/aggregate-mail) | 5 | 0 | 여러 이메일 계정을 한곳에 모아 관리하고 분류해 주는 데스크톱용 이메일 클라이언트다.<br>목차의 Jev sorting 항목으로 보아 수신한 메일을 어떤 범주로 정리하거나 분류할지 판단하도록 묻는다.<br>Electron 기반 앱으로 암호화된 SQLite에 데이터를 보관하며 IMAP과 구글 OAuth 연동을 직접 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
 | [shashikantdev3/decision-models-lab](https://github.com/shashikantdev3/decision-models-lab) | 5 | 0 | 고객지원 티켓을 TypeSafe Jev와 Microsoft Decision-1으로 분류하고 모호한 건만 Claude로 넘기는 방법을 실습하는 오픈소스 예제 프로젝트다.<br>티켓이 긴급한지(urgent: noul), 담당 부서가 어디인지(team: choice), 심각도 등급이 얼마인지(severity: score)를 한 번에 묻는다.<br>결정 모델로 1초 안에 싼 비용으로 1차 분류를 마치고 신뢰도가 낮거나 심각한 사안만 LLM에 넘기는 방식으로 비용과 지연을 줄였다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
-| [FYWinds/YggdrasilBot](https://github.com/FYWinds/YggdrasilBot) | 3 | 2 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [FYWinds/YggdrasilBot](https://github.com/FYWinds/YggdrasilBot) | 3 | 2 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [luizqueiroz-br/telegramonitor](https://github.com/luizqueiroz-br/telegramonitor) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [sipelepis/basura-vision](https://github.com/sipelepis/basura-vision) | 3 | 0 | Locates and classifies waste in video into the four RA 9003 bins with TypeSafe Jev, zero-shot. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [xavidop/hikyaku](https://github.com/xavidop/hikyaku) | 3 | 0 | A message relay: read from endpoints, deliver to endpoints, route with AI, never drop a message. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [alexei-led/pi-model-router](https://github.com/alexei-led/pi-model-router) | 11 | 1 | Independent Pi extension for four-tier model routing with optional privacy-gated Jev advice, deterministic baselines, budget controls, and safe fallbacks. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [Eurekaleo/awesome-jev-survey](https://github.com/Eurekaleo/awesome-jev-survey) | 8 | 3 | Awesome Jev: an evidence survey of Jev and Jev-like typed decision models — calibration, selective control and open implementations, with a searchable literature site. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [flaviusapop/jev-router](https://github.com/flaviusapop/jev-router) | 8 | 2 | Routes each turn in Claude Code, Codex, Grok and opencode to the cheapest model and reasoning depth that can finish it, using TypeSafe Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-18 |
-| [jorgefspereira/opencode-auto-jev](https://github.com/jorgefspereira/opencode-auto-jev) | 8 | 0 | OpenCode plugin that adds an Auto (Jev) virtual model which routes each prompt to a configured real model using TypeSafe AI (Jev). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
 | [kyle-chalmers/typesafe-jev-incident-router](https://github.com/kyle-chalmers/typesafe-jev-incident-router) | 8 | 1 | Confidence-gated incident routing with TypeSafe Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [ufec/jev-block-android-ad](https://github.com/ufec/jev-block-android-ad) | 8 | 0 | JevNoiseGate filters unwanted notifications and SMS on Android. Rather than   matching keywords, an LLM decides what's noise — and only what it explicitly   flags is blocked. Verification codes are matched on-device and never uploaded;   anything uncertain passes through. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
+| [valentynkit/jev-plays-pokemon-red](https://github.com/valentynkit/jev-plays-pokemon-red) | 8 | 2 | Pokemon Red on PyBoy: code owns the route and the arithmetic, Jev picks at branches in about 100 ms, calibration measured instead of assumed | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [vibe-with-me-tools/n8n-nodes-jev](https://github.com/vibe-with-me-tools/n8n-nodes-jev) | 8 | 1 | Helper n8n community node for Jev by TypeSafe. Classify, route, and score text with questions you define, and get a probability for every answer so unsure items can go to review. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [yanng981/awesome-system-one](https://github.com/yanng981/awesome-system-one) | 8 | 0 | A curated, auto-updated list of System One decision models and open Jev alternatives: Laya, Kev, Von, Decider, Tev1 and more. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [yanqiangmiffy/chinese-decision-studio](https://github.com/yanqiangmiffy/chinese-decision-studio) | 8 | 3 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-25 |
 | [newuser7171/jev-gamepilot](https://github.com/newuser7171/jev-gamepilot) | 7 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [PromptEngineer48/tev1-50-use-cases](https://github.com/PromptEngineer48/tev1-50-use-cases) | 7 | 3 | 50 use cases for tev1 (Together AI decision model) running locally via Ollama /v1/systemone: triage, moderation, routing, guardrails, agents, games. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
+| [16SULPHUR/gutcheck](https://github.com/16SULPHUR/gutcheck) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [ac-kurniawan/omnigo](https://github.com/ac-kurniawan/omnigo) | 3 | 0 | Lightweight AI gateway in Go — OpenAI-compatible API proxy across multiple providers with fallback combos, credential management, and an HTMX dashboard. Single binary, stdlib-only, no database. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [Archkr/Lumiverse-LumiWorld](https://github.com/Archkr/Lumiverse-LumiWorld) | 3 | 0 | A prompt interceptor that asks a controller model how the world should react before the main model replies. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
-| [atiti/agent-router](https://github.com/atiti/agent-router) | 3 | 1 | Local-first, auditable model and provider routing for OpenAI Codex CLI and Desktop. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [atiti/agent-router](https://github.com/atiti/agent-router) | 3 | 1 | Local-first, auditable model and provider routing for OpenAI Codex CLI and Desktop. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [azerothl/akasha-model](https://github.com/azerothl/akasha-model) | 3 | 0 | Akasha one-pass choice model (Jevlike-based) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [Beginner-666/JevCodex](https://github.com/Beginner-666/JevCodex) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [cassiomc1/forgeloop](https://github.com/cassiomc1/forgeloop) | 3 | 0 | A portable engineering protocol for AI coding agents: contract-driven execution, deterministic routing, resumable state, evidence-backed verification, recovery, and trusted completion. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
@@ -380,20 +376,20 @@
 | [imLahm21/odds-bot](https://github.com/imLahm21/odds-bot) | 3 | 2 | Automated football odds polling &amp; handicap analysis backend — API-Football time-series scraping, SQLite storage, Telegram bot control, and LLM-powered pre-match projection &amp; post-match review. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [inboxpraveen/ThinkLess](https://github.com/inboxpraveen/ThinkLess) | 3 | 1 | Stop using an LLM for every decision. ThinkLess learns your AI agent's routine LLM decisions and answers them locally once proven, with one line under the OpenAI or Anthropic client. Or run typed decisions through rules and small models first. Lower LLM cost and latency, every decision traced. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [jangtrinh/design-os-system-one](https://github.com/jangtrinh/design-os-system-one) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
-| [kierandotai/jev-scout](https://github.com/kierandotai/jev-scout) | 3 | 0 | Jev-scored observable web research for MCP agents — every query, result, and fetched page judged for relevance and credibility, with budgets, SSRF-guarded fetching, and a live dashboard | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [juanlentino/signal-and-noise-tools](https://github.com/juanlentino/signal-and-noise-tools) | 3 | 1 | The plugin that runs juanlentino.com: agent-safe editing over MCP, signed and Bitcoin-anchored notes, cookieless edge analytics. One site, built in the open. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [JZKK720/cubecloud-skills-bundle-kit](https://github.com/JZKK720/cubecloud-skills-bundle-kit) | 3 | 1 | One-command setup for a full VS Code Copilot Chat agent-skills stack on Windows - 254 bundled skills (281 on disk), 18 CLIs, 11 MCP servers, 50 fork mirrors, and a 74-site design-system library, all security-gated. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
+| [kierandotai/jev-scout](https://github.com/kierandotai/jev-scout) | 3 | 0 | Jev-scored observable web research for MCP agents — every query, result, and fetched page judged for relevance and credibility, with budgets, SSRF-guarded fetching, and a live dashboard | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [kleenpulse/raven-mail](https://github.com/kleenpulse/raven-mail) | 3 | 0 | Self-hosted email client for Gmail, Outlook, iCloud and any IMAP inbox. See who's waiting on your reply and ask your inbox anything. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [kriscendobot/garden](https://github.com/kriscendobot/garden) | 3 | 2 | Like a garden, you reap what you sow, but mostly pull weeds. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [kriscendobot/garden](https://github.com/kriscendobot/garden) | 3 | 2 | Like a garden, you reap what you sow, but mostly pull weeds. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [Liquid4All/d1-discord-mod-tutorial](https://github.com/Liquid4All/d1-discord-mod-tutorial) | 3 | 2 | Step-by-step tutorial: Build a Discord moderation bot powered by Liquid AI's d1-ultra to detect spam and automate moderation decisions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [MarcelRoozekrans/Minos.NET](https://github.com/MarcelRoozekrans/Minos.NET) | 3 | 0 | Typed, source-generated decision questions for .NET: one IDecisionClient for TypeSafe's Jev, OpenRouter, local /v1/systemone servers and OpenAI's Decisions API. Native AOT and allocation-conscious. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [MarcelRoozekrans/Minos.NET](https://github.com/MarcelRoozekrans/Minos.NET) | 3 | 0 | Typed, source-generated decision questions for .NET: one IDecisionClient for TypeSafe's Jev, OpenRouter, local /v1/systemone servers and OpenAI's Decisions API. Native AOT and allocation-conscious. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [meddle-connect/jev-fault-diagnosis-poc](https://github.com/meddle-connect/jev-fault-diagnosis-poc) | 3 | 4 | Fault Diagnosis PoC replays real compressor telemetry through an emulated Modbus device, spots suspicious behaviour with plain code, and asks a decision model which fault from the machine manual explains it. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Moriaty911/CTN2026](https://github.com/Moriaty911/CTN2026) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [nguyenthieutoan/n8n-nodes-openrouter-official](https://github.com/nguyenthieutoan/n8n-nodes-openrouter-official) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [olanigan/s1sdk](https://github.com/olanigan/s1sdk) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [pungggi/pi-reflex](https://github.com/pungggi/pi-reflex) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [q3learners/jev-demofast](https://github.com/q3learners/jev-demofast) | 3 | 0 | One sentence in, a narrated product demo out. NVIDIA Nemotron on Nebius Token Factory writes the founder's script; Jev drives your site in a real browser. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [ronpinkas/jsfe](https://github.com/ronpinkas/jsfe) | 3 | 1 | JavaScript Flow Engine - Host agnostic workflow orchestration engine for conversational platforms. Supports secured multi-flow, multi-step user journeys, robust error handling, and flexible REST API/tool integration with declarative arguments and response mappings. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [rube11/rev-eyes](https://github.com/rube11/rev-eyes) | 3 | 0 | Even G2 app plugin  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [smartmemory/compose](https://github.com/smartmemory/compose) | 3 | 2 | AI-powered product lifecycle orchestrator — takes a product idea from intent to shipped code through agent-driven pipelines (Claude + Codex) with human gates, postconditions, and auditable traces. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [Starttoaster/reflex](https://github.com/Starttoaster/reflex) | 3 | 0 | Lab project: route Alertmanager alerts to urgent or informational Discord channels using TypeSafe's Jev model, with label-based fallback | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [tung-dnt/omp-starter](https://github.com/tung-dnt/omp-starter) | 3 | 0 | First-run setup plugin for omp (Oh My Pi): Obsidian vault as knowledge base + memory, Paseo phone access over Tailscale, optional agent-skills | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [viniciusfinger/jev-intent-classification](https://github.com/viniciusfinger/jev-intent-classification) | 3 | 0 | JEV intent classification using Python | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
@@ -402,7 +398,7 @@
 | [xz-dev/pi-jev-todo-audit](https://github.com/xz-dev/pi-jev-todo-audit) | 3 | 1 | Pi extension that audits rpiv-todo board drift every 10 agent loops using TypeSafe's jev model, injecting corrective nudges when the agent wanders off-task | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [cmdaltctr/model-effort-router](https://github.com/cmdaltctr/model-effort-router) | 1 | 0 | Claude Code에서 작업 난이도에 맞춰 메인 대화의 추론 노력과 서브에이전트 모델을 동적으로 배정하는 확장 모듈이다.<br>각 프롬프트의 난이도를 평가해 메인 대화의 추론 수준과 서브에이전트에 적합한 모델 및 노력 값을 결정한다.<br>프롬프트 캐시 손실을 막기 위해 메인 세션은 모델 변경 없이 노력만 조절하고 서브에이전트만 모델을 교체한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [frankievalentine/claude-decision-router](https://github.com/frankievalentine/claude-decision-router) | 1 | 0 | Claude Code 사용자가 구독 한도를 아낄 수 있도록 작업마다 알맞은 Claude 모델을 자동으로 골라주는 플러그인이다.<br>사용자 프롬프트의 난이도와 코드 분량, 보안 관련 여부 같은 작업 특성을 판별 모델이 평가하게 한다.<br>로컬 llama.cpp나 TypeSafe Jev 등 다양한 백엔드를 붙일 수 있고 실제 적용 전 선택 이유를 미리 확인하는 watch 모드를 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
-| [Geneonosis/neutron-email-triage](https://github.com/Geneonosis/neutron-email-triage) | 1 | 1 | Proton Mail Bridge와 연동해 수신함을 검사하고 이메일을 자동으로 분류해 정리하는 Electron 및 CLI 애플리케이션이다.<br>수신된 이메일의 제목과 본문을 바탕으로 메시지를 휴지통으로 버릴지 아니면 보관함으로 옮길지 분류를 판단하게 한다.<br>실제 메일 이동 전 모의 실행을 기본으로 삼고 휴지통 이동에는 0.9 이상의 높은 신뢰도 임계값을 요구한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
+| [mike-nott/smart-listening](https://github.com/mike-nott/smart-listening) | 1 | 0 | Home Assistant Voice PE에서 호출어 없이 들린 발화가 보조기기를 향한 요청인지 판별해 대화 에이전트로 넘겨주는 통합 패키지다.<br>들린 발화가 어시스턴트에게 보낸 요청인지, 또는 직전 답변을 이어가는 후속 질문인지를 점수로 평가한다.<br>에코 취소와 퍼지 이름 매칭, 짧은 명령어 규칙을 먼저 거치며 조건에 맞을 때만 모델을 호출하도록 구성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [androiddrew/whatdo](https://github.com/androiddrew/whatdo) | 7 | 0 | What Do is a Zeroshot classifier service for System One style models. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
 | [Foadsf/jev-for-engineers](https://github.com/Foadsf/jev-for-engineers) | 7 | 1 | Eight minimal working examples of TypeSafe's Jev (a System One model) applied to mechanical and electrical engineering: CAD/CAE/CAM routing, FEM result triage, DFM screening, BOM alignment, hallucination-proof extraction. Zero dependencies. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-16 |
 | [joeylukoji/CanopyOS](https://github.com/joeylukoji/CanopyOS) | 7 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
@@ -413,14 +409,14 @@
 | [xucian/talktojev](https://github.com/xucian/talktojev) | 7 | 0 | Generation is Classification: a chatbot with no language model in it. Every word is chosen by a classifier. Code for the paper and the demo at talktojev.com | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
 | [ziyacivan/reflex-router](https://github.com/ziyacivan/reflex-router) | 7 | 1 | Loopback proxy for Claude Code: judges each task's reasoning demand, optionally routes to a cheaper model, and records the outcome. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-17 |
 | [lorenzejay/convo-flow-example-jev](https://github.com/lorenzejay/convo-flow-example-jev) | 4 | 0 | CrewAI 대화형 흐름 안에서 고객지원 요청을 분류하고 반품 대상 품목을 확인하는 예제 코드다.<br>지원 분류(order/returns/clarify)와 특정 품목 요청 여부(예/아니오), 대상 품목 선택(품목명 또는 unresolved)을 묻는다.<br>품목 선택의 확신도가 0.60 미만이거나 미해결 상태면 반품 선택지 대신 명확화(clarify) 경로로 전환한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
+| [BrendanH18/jev-lab](https://github.com/BrendanH18/jev-lab) | 2 | 0 | Six small apps and a workbench that show what TypeSafe's Jev (System One) model can do | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [deepnoodle-ai/decide](https://github.com/deepnoodle-ai/decide) | 2 | 0 | Ask decision models typed questions about text, code, images, audio, video, and PDFs, and get answers with probabilities. A CLI and Go library for Jev, Clef, GPT-6 Luna, and Gemini Decision. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [eordano/speaches-plus](https://github.com/eordano/speaches-plus) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [mhoenes/sortroom](https://github.com/mhoenes/sortroom) | 2 | 1 | Self-hosted IMAP mail sorter: a classification model (any TypeSafe API service, e.g. Jev) files new mail into your folders, stars what needs action and tracks expiring offers. Docker image with a web admin UI. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
-| [ms1963/mercury_agent](https://github.com/ms1963/mercury_agent) | 2 | 0 | Self-hosted, extensible agentic AI platform in TypeScript — 16 chat gateways, 76 built-in tools, MCP client and server, multi-agent workflows, persistent memory, and an optional decision engine. Bring your own LLM. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [ms1963/mercury_agent](https://github.com/ms1963/mercury_agent) | 2 | 0 | Self-hosted, extensible agentic AI platform in TypeScript — 16 chat gateways, 76 built-in tools, MCP client and server, multi-agent workflows, persistent memory, and an optional decision engine. Bring your own LLM. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [social-jev/social-jev](https://github.com/social-jev/social-jev) | 2 | 0 | Simple inference methods for social science text classification | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [svtlv/agrouter](https://github.com/svtlv/agrouter) | 2 | 0 | Automatically selects the coding-agent CLI, model, and reasoning effort for each prompt using Classifier | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [xjccc-skills/agent-skills](https://github.com/xjccc-skills/agent-skills) | 2 | 0 | my skills | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
-| [zirubak/ziru-jev-codex-router](https://github.com/zirubak/ziru-jev-codex-router) | 2 | 0 | Quality-aware model and effort routing for macOS Codex Desktop — private preview | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [ARCJ137442/SysTorch](https://github.com/ARCJ137442/SysTorch) | 1 | 0 | 에이전트나 사용자가 보낸 구조화된 질문을 DAG 기반 경로로 여러 모델이나 작업자에게 분배하고 추적하는 의사결정 런타임이다.<br>Noul, Choice, Score, Box 형식의 구조화된 문제를 전달받아 적절한 업스트림 모델이나 사람 작업자가 답을 고르고 평가하게 한다.<br>Rust 백엔드와 Tauri 기반 앱으로 구현되었으며 비동기 인적 개입과 DAG 경로 추적, 세션 데이터 암호화 저장을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [Bender-88/jev-router](https://github.com/Bender-88/jev-router) | 1 | 0 | Claude Code에서 서브에이전트 작업 난이도에 맞춰 실행할 Claude 모델을 골라주는 모드 플러그인이다.<br>서브에이전트가 수행할 작업 내용을 trivial, standard, hard 중 하나의 선택지로 분류하도록 요청한다.<br>신뢰도가 낮거나 호출이 지연되면 기본 모델을 그대로 써서 작업 중단을 막고, 절감된 토큰 비용도 추산해 보여준다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [beskvladimir-create/ru-jev](https://github.com/beskvladimir-create/ru-jev) | 1 | 0 | 외부 API 호출 없이 폐쇄망 CPU 환경에서 동작하도록 mmBERT 기반으로 학습한 러시아어 전용 타입 결정 모델과 서빙 프레임워크다.<br>주어진 맥락과 질문에 대해 예·아니오(boolean), 다중 선택지(choice), 순서 척도 점수(score) 중 하나를 선택하고 보정된 확률을 반환한다.<br>텍스트 생성을 배제하고 인코더 기반 선형 헤드와 온도 보정을 적용해 분류 확신도를 라우팅 임계값으로 직접 활용하도록 만들었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
@@ -437,22 +433,22 @@
 | [nxck2005/modelmux](https://github.com/nxck2005/modelmux) | 1 | 0 | 작업 내용에 맞춰 미리 정의된 모델과 추론 설정을 선택하고 라우팅 결정을 내리는 프레임워크다.<br>작업 내용을 바탕으로 추론 필요도, 일상성, 모호함의 정도, 결과 중대성이라는 네 가지 항목의 확률을 묻는다.<br>심사자는 모델 카탈로그를 보지 않고 점수만 평가하며 호출자가 전달받은 라우팅 제안의 실제 적용 상태를 확정한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [pragyangarg/content-intelligence-engine](https://github.com/pragyangarg/content-intelligence-engine) | 1 | 0 | RSS 피드 수집과 가공부터 LangGraph 기반 질의응답까지 처리하는 에이전트 RAG 플랫폼이다.<br>사용자 요청이 단순 분류인지 복잡한 생성인지 따져 Jev 직접 처리와 LLM 백엔드 호출 중 하나를 선택한다.<br>판단 신뢰도가 0.75 이상일 때만 Jev가 직접 응답하고 미만이면 상위 RAG 파이프라인으로 넘긴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [saidbouras/nexus](https://github.com/saidbouras/nexus) | 1 | 0 | Claude Code 사용자가 프롬프트 캐시를 유지하면서 작업을 적절한 모델로 분기하기 위해 쓰는 라우터 플러그인이다.<br>사용자 프롬프트가 fast, general, reasoning, coding 범주와 세 단계 난이도 중 어디에 속하는지 분류하게 한다.<br>매 프롬프트마다 모델을 바꾸지 않고 작업 단위로 유지하며 상위 모델이 필요하면 서브에이전트로 위임해 캐시 손실을 방지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
+| [shinyanakashima/30daymapchallenge-2026day27-jev-geoparquet](https://github.com/shinyanakashima/30daymapchallenge-2026day27-jev-geoparquet) | 1 | 0 | 자연어 질문으로 공간 데이터를 검색할 때 먼저 읽을 GeoParquet 파일을 고르고 지물을 판별하는 지도 검색 실험 데모다.<br>메타데이터를 바탕으로 읽을 파일인지 판단하고, 추출한 지물 속성이 질문에 부합하는지 세 가지 선택지 중 하나로 고르게 한다.<br>DuckDB의 jev 확장을 사용해 전체 탐색, 규칙 기반 필터링, AI 파일 선택 방식 간의 처리 시간과 후보 보존율을 비교했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [SimplyVisio/jev-ai-agent-platform](https://github.com/SimplyVisio/jev-ai-agent-platform) | 1 | 0 | 마케팅 캠페인과 광고 성과 데이터를 자연어로 조회하고 분석하는 대화형 에이전트 백엔드 플랫폼이다.<br>사용자가 입력한 자연어 요청의 의도를 JevIntentClassifier를 써서 noul, choice, score 형식으로 분류한다.<br>기본 mock 모드와 실제 TypeSafe Jev 연동을 지원하며 오류가 나면 규칙 기반 대체 방식으로 전환한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [SSoggyTacoMan/chicen-nugget-bot](https://github.com/SSoggyTacoMan/chicen-nugget-bot) | 1 | 0 | 개인용 슬랙 워크스페이스에서 멤버 환영, 채널 접근 요청 처리, AI 챗봇 기능을 지원하는 봇이다.<br>특정 채널에 올라온 메시지에 봇이 응답해야 하는지, 자신을 부른 것인지, 스팸인지, 어떤 유형인지 묻는다.<br>Jev 모델로 일상 대화 메시지를 사전 분류해 꼭 필요한 상황에만 무거운 AI 에이전트를 호출하도록 만들었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [tbrandenburg/UtterRoute](https://github.com/tbrandenburg/UtterRoute) | 1 | 0 | 자연어 요청을 읽고 OpenAPI로 정의된 단일 GET 엔드포인트 호출로 안전하게 변환해 주는 API 게이트웨이 기획안이다.<br>등록된 OpenAPI 작업 목록 중에서 사용자의 자연어 의도와 일치하는 대상 작업을 고르고 적합 점수를 매기게 한다.<br>실제 동작하는 코드가 아직 없는 초기 설계 단계 리포이며, 임의 호출 위험을 막기 위해 허용된 읽기 전용 작업만 단일 건으로 처리하도록 제한했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [thread3d/laya-words-sounds-vision](https://github.com/thread3d/laya-words-sounds-vision) | 1 | 0 | 텍스트와 이미지 등 다양한 입력을 받아 비자기회귀 방식으로 빠르게 분류와 판단을 내리는 의사결정 엔진이다.<br>고객 문의를 처리할 담당 부서 선택이나 긴급도 등급, 이탈 위험 여부 확률을 묻는다.<br>단일 순전파로 약 33밀리초 만에 100개 이상의 언어를 처리하며 점수 규칙 기반의 강화학습으로 훈련했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [udooz/mastering-jev-and-kev-book](https://github.com/udooz/mastering-jev-and-kev-book) | 1 | 0 | 개발자가 TypeSafe Jev와 오픈소스 Kev를 활용해 결정 엔진을 구축하는 방법을 안내하는 기술 서적의 예제 코드 리포지토리다.<br>핀테크 사고 분류에서 사기 의심 여부나 대응 대상을 선택하고 공장 설비의 긴급도와 운영 조치 항목을 판단하도록 묻는다.<br>핀테크 트리아지와 스마트 공장이라는 두 가지 프로젝트로 클라우드 API와 자체 호스팅 모델의 실전 구현체를 함께 다룬다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
+| [vite-hub/email-labeller](https://github.com/vite-hub/email-labeller) | 1 | 0 | 규칙으로 처리되지 않은 새 지메일 수신 메일을 Jev 분류 모델로 자동 라벨링해 주는 도구다.<br>이메일 헤더와 본문 1,000자를 보고 미리 정의된 라벨 설명 중 어떤 라벨이 적합한지 고르게 한다.<br>사용자 정의 규칙을 먼저 실행하고 일치하는 규칙이 없을 때만 Jev를 호출해 분류 비용을 줄인다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-29 |
 | [Manavarya09/verdict](https://github.com/Manavarya09/verdict) | 6 | 3 | Small, fast, honest decision models. Open alternative to Jev: zero-shot, fit on your labels in seconds, calibrated with a coverage guarantee, Jev wire-compatible. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
 | [mingleiw/jev-oncall](https://github.com/mingleiw/jev-oncall) | 6 | 1 | On-call with TypeSafe Jev: the model judges, plain code decides. Root-cause analysis with no LLM in the loop, and alert triage. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
-| [tomek7667/cbjev](https://github.com/tomek7667/cbjev) | 6 | 0 | Typed decisions (choice/score/noul) from one encoder pass - faster, better-calibrated successor to Laya, Jev wire compatible | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
 | [alexdoandev/jev-laya-dsh](https://github.com/alexdoandev/jev-laya-dsh) | 3 | 0 | DeepSeek Harness 에이전트 앞단에서 프롬프트 라우팅과 도구 실행 검증을 로컬로 수행하는 의사결정 계층 플러그인이다.<br>프롬프트 작업 유형 분류와 긴급도 판별을 수행하고 도구 호출의 파괴성이나 비가역성 여부를 noul 투표로 묻는다.<br>텍스트 생성 없이 ONNX 기반 인코더의 단일 순전파로 빠르게 판단하며 실패 시 라우팅을 건너뛰는 fail-open 방식을 쓴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [gecm0/skill-router-mod](https://github.com/gecm0/skill-router-mod) | 3 | 0 | Claude Code에서 사용자 프롬프트에 알맞은 스킬을 골라 모델에게 제안해 주는 확장 플러그인이다.<br>각 스킬을 두고 사용자가 지금 해당 유형의 작업을 해달라고 요청하는 중인지 noul로 묻는다.<br>컨텍스트 비용을 아끼기 위해 스킬을 강제로 로드하지 않고 제안만 건네며, 응답 지연이나 오류 발생 시 라우팅을 건너뛴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-10 |
 | [2796gaurav/shad0w](https://github.com/2796gaurav/shad0w) | 2 | 1 | System 0 for your LLM: learns the fixed-choice answers your LLM gives (intents, routing, moderation) and serves the repeats in microseconds from a small CPU table, at most 5% disagreement, certified. Zero-code proxy for the OpenAI Decisions API, System One and chat models. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [abhisheksharma001/jev-skill](https://github.com/abhisheksharma001/jev-skill) | 2 | 0 | Agent skill for TypeSafe AI's Jev decision model: fit assessment, integration recipes, calibration, multi-Jev, benchmarks | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
-| [Akurganow/lawman](https://github.com/Akurganow/lawman) | 2 | 0 | The only lawman that actually works. An executive branch for software repositories: patrols, investigation, prosecution, court and clerks that run inside the developer's own agent harness. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
+| [Akurganow/lawman](https://github.com/Akurganow/lawman) | 2 | 0 | The only lawman that actually works. An executive branch for software repositories: patrols, investigation, prosecution, court and clerks that run inside the developer's own agent harness. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [alexei-led/codex-router](https://github.com/alexei-led/codex-router) | 2 | 0 | Codex CLI model router: picks the model and reasoning effort for each turn and shows it in Codex's footer | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [allenporter/home-assistant-typesafe](https://github.com/allenporter/home-assistant-typesafe) | 2 | 2 | Home Assistant conversation integration powered by the Jev / TypeSafe AI API for fast, structured intent routing and device control | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [Andrea-Bruno/harness-superfast](https://github.com/Andrea-Bruno/harness-superfast) | 2 | 0 | Decision Gate: a System One front-door model that speeds up AI agent harnesses. White paper + implementation guide by Andrea Bruno (CC BY 4.0). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [az9713/jev-model-router](https://github.com/az9713/jev-model-router) | 2 | 0 | Jev (TypeSafe) model router on the Vercel AI Gateway | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [bebecap/frontier-orchestration](https://github.com/bebecap/frontier-orchestration) | 2 | 0 | Agent skill and plugin that routes high-stakes work across Claude, Codex and Gemini: a decision engine (TypeSafe Jev, OpenJev or local rules) picks the model, and a different vendor reviews the result. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [bettergovph/chat.bettergov.ph](https://github.com/bettergovph/chat.bettergov.ph) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
@@ -463,19 +459,19 @@
 | [copyleftdev/braess-router](https://github.com/copyleftdev/braess-router) | 2 | 1 | Bounded semantic routing with Jev and Poise. Rust, single-server, alpha. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [counterposition/quick-overview](https://github.com/counterposition/quick-overview) | 2 | 0 | Claude Code plugin: a quick overview card above the prompt while Claude works on a conversational question | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [dengyie/decidex](https://github.com/dengyie/decidex) | 2 | 0 | Industrial decision foundation layer for system-one game-playing models. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [dipseth/decision-pipeline](https://github.com/dipseth/decision-pipeline) | 2 | 0 | Let models estimate. Let code decide. Let people correct it later. A TypeScript core for traceable, tunable LLM features. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [DreamLab-AI/codescape](https://github.com/DreamLab-AI/codescape) | 2 | 0 | Human and agent voice collaboration around a near-real-time 3D visualisation of a codebase. Graphicle engine, CUDA layout, desktop and XR on one port. Born in VisionClaw (ADR-2143). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [energon-a-secas/playtrace-site](https://github.com/energon-a-secas/playtrace-site) | 2 | 0 | Discover games shared on r/aigamedev and follow their progress | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [evoclock/pi-agentic-driver](https://github.com/evoclock/pi-agentic-driver) | 2 | 0 | Set of agentic AI tools wrapped as an extension for the Pi harness. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [fatihky/talkative](https://github.com/fatihky/talkative) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [FMXExpress/JevBan](https://github.com/FMXExpress/JevBan) | 2 | 0 | Jev scans your web logs for URL probing and bans them. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [GTC6244/Laya-Decision](https://github.com/GTC6244/Laya-Decision) | 2 | 2 | Pure-Rust port of the Laya non-autoregressive System-1 decision engine — native candle inference (ModernBERT/mmBERT), Router, HTTP server, CLI. Matches PyTorch to 1e-4. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [guanghuang/coding-router-jev](https://github.com/guanghuang/coding-router-jev) | 2 | 1 | TypeScript/Bun launcher routing Codex turns through JEV with model and reasoning effort selection | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-20 |
+| [guanghuang/coding-router-jev](https://github.com/guanghuang/coding-router-jev) | 2 | 1 | TypeScript/Bun launcher routing Codex turns through JEV with model and reasoning effort selection | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [hidenobunagai/commandcode-goat-provider](https://github.com/hidenobunagai/commandcode-goat-provider) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [innocentdiaz/s1_ruby](https://github.com/innocentdiaz/s1_ruby) | 2 | 0 | Makes S1-model 'measurement' (and the collapse that follows it) a Ruby primitive. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [internet-projects/h2o-lightning-mlx](https://github.com/internet-projects/h2o-lightning-mlx) | 2 | 0 | Run H2O-Lightning-4B on Apple Silicon with MLX, with H2O's official shim unchanged. By NetProjects (Internet Projects Ltd). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [ismaelga/omp-config](https://github.com/ismaelga/omp-config) | 2 | 0 | My omp (oh-my-pi) user config: model roles, cavecrew agents, vendored skills | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [Janlhx/Dalet-Proyect](https://github.com/Janlhx/Dalet-Proyect) | 2 | 0 | Multi-LLM AI companion &amp; osu\! analytics platform (Gemini, DeepSeek, Groq) with L0–L3 cognitive memory, Turso libSQL + SQLite dual persistence, and real-time telemetry. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [jkudish/laravel-ai-pricing](https://github.com/jkudish/laravel-ai-pricing) | 2 | 0 | Provenance-aware AI pricing and cost attribution for Laravel. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Joker666/Reflex](https://github.com/Joker666/Reflex) | 2 | 1 | Minimal native macOS intent router for browser and profile selection | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [jonpol01/d1a](https://github.com/jonpol01/d1a) | 2 | 3 | D1A — a small decision model on Gemma 4: typed questions in, calibrated probabilities out (built on Kev) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [jyje/pilot-typesafeai-jev](https://github.com/jyje/pilot-typesafeai-jev) | 2 | 2 | 👩‍🔬 Pilot of the decision model 'jev' from TypeSafe AI  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
@@ -493,12 +489,14 @@
 | [qdequele/lumen](https://github.com/qdequele/lumen) | 2 | 0 | LUMEN — Lightweight Unified Model ENdpoint: a fast, self-hostable universal LLM gateway in Rust (chat, embeddings, rerank). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [raitoxlol/hermes-slash-router](https://github.com/raitoxlol/hermes-slash-router) | 2 | 1 | Unified Hermes Agent + Desktop plugin: TypeSafe Jev routes misspelled, shortened, and meaning-based slash commands to real ones. Advisory memory, fresh Jev decision every time. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [ricardochen1996/dsh-browser-use](https://github.com/ricardochen1996/dsh-browser-use) | 2 | 1 | DeepSeek Harness browser provider: read a page as an indexed action space, then run one guarded operation at a time. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
-| [ricomanifesto/SentryInsight](https://github.com/ricomanifesto/SentryInsight) | 2 | 0 | SentryInsight turns security RSS feeds into exploitation-focused threat reports, with CVE correlation, affected systems, attack vectors, and executive summaries ready for review. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [rohanpradev/ai-chat-app](https://github.com/rohanpradev/ai-chat-app) | 2 | 0 | An ai chat monorepo | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [ricomanifesto/SentryInsight](https://github.com/ricomanifesto/SentryInsight) | 2 | 0 | SentryInsight turns security RSS feeds into exploitation-focused threat reports, with CVE correlation, affected systems, attack vectors, and executive summaries ready for review. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [rohanpradev/ai-chat-app](https://github.com/rohanpradev/ai-chat-app) | 2 | 0 | An ai chat monorepo | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [roywong10/codex-auto-router-clean](https://github.com/roywong10/codex-auto-router-clean) | 2 | 0 | Codex Auto Router Early Access - sanitized publication candidate | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [rwjdk/jev-dotnet](https://github.com/rwjdk/jev-dotnet) | 2 | 1 | An opinionated and convention-based .NET implementation of the Jev Classification AI by TypeSafeAI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
+| [rwjdk/jev-dotnet](https://github.com/rwjdk/jev-dotnet) | 2 | 1 | An opinionated and convention-based .NET implementation of the Jev Classification AI by TypeSafeAI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [smartmemory/compose](https://github.com/smartmemory/compose) | 2 | 2 | AI-powered product lifecycle orchestrator — takes a product idea from intent to shipped code through agent-driven pipelines (Claude + Codex) with human gates, postconditions, and auditable traces. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [swisnl/DecisionEngine](https://github.com/swisnl/DecisionEngine) | 2 | 1 | Typed, probabilistic decisions (Choice / Score / Noul) for System One tasks, powered by TypeSafe Jev, with OpenAI and Anthropic as alternative engines | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [vntrungld/jeffort](https://github.com/vntrungld/jeffort) | 2 | 0 | Claude Code mod that routes each prompt's effort level via TypeSafe's Jev. Fork of jev-router. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
+| [zirubak/ziru-jev-codex-router](https://github.com/zirubak/ziru-jev-codex-router) | 2 | 0 | Quality-aware model and effort routing for macOS Codex Desktop — private preview | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [zjl1985/life-decision](https://github.com/zjl1985/life-decision) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [BeLazy167/typesafe-mod](https://github.com/BeLazy167/typesafe-mod) | 6 | 0 | Claude Code mod that routes decisions to TypeSafe's Jev model: ranks installed skills per prompt, and answers the agent's own this-or-that questions when confident. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-17 |
 | [deyna256/langchain-skill-router](https://github.com/deyna256/langchain-skill-router) | 6 | 4 | Per-turn skill selection for LangChain and deepagents agents: a fast judge picks the few skills a turn needs, so a catalog of hundreds stays out of the prompt. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
@@ -513,10 +511,10 @@
 | [prasanthj/duckdb-dual-cognition](https://github.com/prasanthj/duckdb-dual-cognition) | 6 | 0 | Native DuckDB extension composing fast System One judgments with selective System Two reasoning, provenance, batching, and caching. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [sippulse/meetvcon](https://github.com/sippulse/meetvcon) | 6 | 0 | Transcribe Google Meet calls using built-in browser captions and POST each transcript as an IETF vCon to a user-configured webhook. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [sunyifeng11111/Smart-Favorites](https://github.com/sunyifeng11111/Smart-Favorites) | 6 | 0 | Chrome extension that intelligently classifies bookmarks into existing folders | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
+| [tomek7667/cbjev](https://github.com/tomek7667/cbjev) | 6 | 0 | Typed decisions (choice/score/noul) from one encoder pass - faster, better-calibrated successor to Laya, Jev wire compatible | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
 | [xafold/jev-router](https://github.com/xafold/jev-router) | 6 | 0 | jev-router: automatic model and effort switching for Claude Code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [DoGMaTiiC/hermes-jev](https://github.com/DoGMaTiiC/hermes-jev) | 5 | 6 | Hermes Agent plugin: route each turn to the one skill that fits, via TypeSafe Jev on the Vercel AI Gateway. Fail-open, opt-in, stdlib only. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
 | [gi-dellav/hsom](https://github.com/gi-dellav/hsom) | 5 | 0 | Harness for System One Model \| Connects Jev (or another decision model) to your shell | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
-| [Indigma-Innovations/SeLMRoute](https://github.com/Indigma-Innovations/SeLMRoute) | 5 | 1 | Probabilistic Semantic Evidence for Large Language Model Routing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
 | [JonesSteven/photo-ferret](https://github.com/JonesSteven/photo-ferret) | 5 | 0 | An AI-tagged photo gallery you browse with sliders: TypeSafe's Jev image model rates every photo, exported as a static site to Cloudflare | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
 | [vizuh/sabi](https://github.com/vizuh/sabi) | 18 | 2 | Adaptive inference scheduling for AI agents — per-round model, effort and provider routing for coding harnesses: a Command Code mod or a local OpenAI-compatible proxy. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [5ak3t/ej](https://github.com/5ak3t/ej) | 5 | 4 | An 11 MB model that makes typed decisions on CPU (choice, yes/no, score) with calibrated probabilities. No LLM, no tokens. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
@@ -527,6 +525,7 @@
 | [emreozyoruk/hush](https://github.com/emreozyoruk/hush) | 5 | 1 | Issue triage that stays quiet when it isn't sure. Calibrated labels, spam and duplicate detection — with abstention. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [Engid/question-kit](https://github.com/Engid/question-kit) | 5 | 0 | Tool kits for building with System-One models | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
 | [FeiLiuEM/open-medical-jev](https://github.com/FeiLiuEM/open-medical-jev) | 5 | 1 | High-performance, high-precision, locally-fast-deployed Jev-class medical decision service on national medical exams — four readings, one routed decision, zero training. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
+| [Indigma-Innovations/SeLMRoute](https://github.com/Indigma-Innovations/SeLMRoute) | 5 | 1 | Probabilistic Semantic Evidence for Large Language Model Routing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
 | [javimosch/machin-anvil](https://github.com/javimosch/machin-anvil) | 5 | 0 | Pure-MFL, zero-dependency, OpenAI-compatible LLM runtime for small models (Llama/Qwen/xLAM/OLMoE-MoE) at ~20 tok/s on CPUs you own — and the anvil under a self-hosted coding agent. Forged from scratch; formerly machin-colibri. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-25 |
 | [jig21nesh/model-switcher](https://github.com/jig21nesh/model-switcher) | 5 | 0 | Per-prompt model routing and offline cost tracking for Claude Code — keep simple prompts cheap, delegate complex work to a stronger model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [JustineDevs/meta-architect](https://github.com/JustineDevs/meta-architect) | 5 | 0 | Meta-Architect (MA) is a workflow layer that adds architecture, evidence, and release-gate discipline on top of Codex, MCP, and other 55+ AI coding agents — without replacing them. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
@@ -543,8 +542,8 @@
 | [wiatrM/jevtpp](https://github.com/wiatrM/jevtpp) | 5 | 1 | Jev-like decisions. Strong C++ types. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
 | [xingwudao/OpenJev](https://github.com/xingwudao/OpenJev) | 5 | 0 | OpenJev: an independent Jev-inspired System One decision API based on TypeSafe.ai concepts. Choice, score and noul primitives, local mock server, Python and TypeScript SDKs. Real inference planned; not affiliated with TypeSafe AI. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-18 |
 | [zurk/hekajev](https://github.com/zurk/hekajev) | 5 | 2 | A hundred hands through Git history — reproducible commit analytics powered by Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
-| [Ravinder82/jev-flash-router](https://github.com/Ravinder82/jev-flash-router) | 4 | 1 | open-sourced jev-flash-router: an MCP server for TypeSafe's new Jev model.  AI coding agents waste hundreds of reasoning tokens just deciding which file to edit, which route to pick, or whether a diff breaks tests.  Jev evaluates state and outputs calibrated probabilities.  Works with Cursor, Windsurf, &amp; Claude Code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [zerone-agents/jev-model-router](https://github.com/zerone-agents/jev-model-router) | 3 | 2 | OpenAI나 Anthropic 클라이언트 설정을 유지한 채 요청마다 최적의 LLM을 자동으로 골라 호출해 주는 경량 모델 라우터다.<br>자연어로 정리한 각 모델의 특성과 비용 정보를 바탕으로 들어온 사용자 요청을 어느 업스트림 모델로 보낼지 선택하게 한다.<br>CGO 없는 단일 Go 바이너리와 SQLite로 구동되며 도구 호출과 스트리밍을 지원하고 전용 관리 CLI와 웹 대시보드를 함께 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [akamai-developers/jev-model-router](https://github.com/akamai-developers/jev-model-router) | 2 | 2 | 사용자의 프롬프트를 처리할 Ollama 모델을 결정하기 위해 Spin과 TypeScript로 작성한 WebAssembly 기반 모델 라우터다.<br>입력된 프롬프트에 가장 적합한 모델이 무엇인지 선택하게 하고 판단 확신도를 점수로 함께 매기게 한다.<br>Jev의 확신도 점수가 낮으면 설정해 둔 대체 모델로 요청을 올려 보내는 안전장치를 두고 WebAssembly 컴포넌트로 동작하게 만들었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [blockstars-labs/30x-JEV](https://github.com/blockstars-labs/30x-JEV) | 2 | 0 | 교육 프로그램 등록자 정보를 분류하고 위험 학생 경고와 발송 메시지를 제어하는 결정 시스템이다.<br>신규 등록자의 역할과 고충, 목표, 구매 의도, 프로필 진위 여부를 분류하고 발송 메시지의 안전성을 판단한다.<br>JEV의 단일 호출 응답을 규칙과 결합해 즉각 판정하고 모호한 사안만 LLM이나 사람에게 넘기도록 구성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-10-18 |
 | [brent-phillips/jev-for-marketers](https://github.com/brent-phillips/jev-for-marketers) | 2 | 0 | 마케팅 실무자가 리드 라우팅이나 응답 분류 같은 운영 작업을 처리하도록 돕는 레시피 모음이자 Claude 스킬이다.<br>유입 리드의 구매자 역할과 구매 의도 여부, 답장 유형, 메시지 정합도 점수 등을 판별하도록 요청한다.<br>CSV 데이터를 일괄 처리하면서 Jev가 반환한 확신도 수치에 따라 자동 처리, 검토, 사람 확인 단계로 나눈다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
 | [coder2048hot/jev-cc-codex-router](https://github.com/coder2048hot/jev-cc-codex-router) | 2 | 1 | Codex 사용자가 요청을 가장 저렴한 적합 모델로 보내도록 턴마다 모델 이름을 바꿔주는 단일 파일 파이썬 프록시다.<br>대화 맥락과 도구 실행 오류를 바탕으로 작업 처리에 필요한 모델 등급을 네 가지 선택지 중에서 고르도록 묻는다.<br>턴 안에서 이어지는 도구 호출은 기존 결정을 재사용하고 도구 실패가 감지될 때만 상위 모델로 판올림하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
@@ -552,10 +551,9 @@
 | [JTankariya/langgraph-jev-router](https://github.com/JTankariya/langgraph-jev-router) | 2 | 0 | LangGraph의 기존 LLM 라우터 앞에 Jev 모델을 배치해 조건부 분기를 빠르게 처리하는 라이브러리다.<br>사용자 메시지나 상태가 주어졌을 때 미리 정의된 노드 선택지 중 어디로 분기해야 하는지 choice 형태로 판단하게 한다.<br>확신도가 기준값 이상일 때만 분기하고 오류나 낮은 확신도 상황에서는 기존 LLM 라우터로 안전하게 넘어간다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-10-11 |
 | [KirtanUgreja/jev-mail](https://github.com/KirtanUgreja/jev-mail) | 2 | 0 | Gmail 웹 화면에서 이메일을 분석해 라벨 부착과 정리를 돕는 브라우저 확장 프로그램이다.<br>이메일 발신자와 제목 및 본문 요약을 바탕으로 카테고리, 우선순위, 중요도, 답장 필요 여부, 스팸 점수를 판단하게 한다.<br>별도 백엔드 서버 없이 브라우저에서 직접 TypeSafe나 OpenRouter API를 호출하며, 본문 전체 대신 일부 발췌문만 전송한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [CPGai/video-to-kb-automation](https://github.com/CPGai/video-to-kb-automation) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [MASJV/ai-healthcare-triage-assistant](https://github.com/MASJV/ai-healthcare-triage-assistant) | 1 | 0 | Multi-agent healthcare assistant built with LangGraph for symptom triage, appointment scheduling, emergency escalation, and RAG-grounded guidance, with LLM evaluation and tracing. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
+| [MASJV/ai-healthcare-triage-assistant](https://github.com/MASJV/ai-healthcare-triage-assistant) | 1 | 0 | Multi-agent healthcare assistant built with LangGraph for symptom triage, appointment scheduling, emergency escalation, and RAG-grounded guidance, with LLM evaluation and tracing. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [MinjaeKIM753/jev-llmcall](https://github.com/MinjaeKIM753/jev-llmcall) | 1 | 0 | Pick one model from an allowlist with TypeSafe Jev and a local price policy. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [onprs/Pi-Fusion](https://github.com/onprs/Pi-Fusion) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [s-bed/ninfer-v100-improved](https://github.com/s-bed/ninfer-v100-improved) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [sdogantekin/jev-orchestrator](https://github.com/sdogantekin/jev-orchestrator) | 1 | 0 | Payment Decision Lab: simulation-only test of whether Jev (TypeSafe's decision model) can replace rule-based PSP routing. Never touches real payments. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [acorn181/semantic-bookmark](https://github.com/acorn181/semantic-bookmark) | 4 | 1 | Organize bookmarks with your own semantic rules using Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [adambkovacs/candidate-experience-benchmark](https://github.com/adambkovacs/candidate-experience-benchmark) | 4 | 0 | Compare TypeSafe Jev and LLMs on 60 synthetic candidate-experience reviews: four classification tasks, prompt variants, costs, tokens, and reproducible evidence. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
@@ -567,8 +565,10 @@
 | [ChendongPang/Folio](https://github.com/ChendongPang/Folio) | 4 | 0 | Research-first, resumable long-form document generation. From source materials to structured, traceable Word documents. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [DeepBlueDynamics/typesafe-arena](https://github.com/DeepBlueDynamics/typesafe-arena) | 4 | 0 | A playground for TypeSafeAI's Jev Model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-17 |
 | [deskmind-ai/brain](https://github.com/deskmind-ai/brain) | 4 | 1 | Brain: the decision model of DeskMind. Small local models that answer typed multiple-choice decisions with a probability per option; wire-compatible with /v1/systemone. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
+| [dorkitude/decision-model-testing](https://github.com/dorkitude/decision-model-testing) | 4 | 0 | Experiments testing specialized decision models against LLM and retrieval baselines | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Embodied-AI-System/Qwen3.5-OneForward](https://github.com/Embodied-AI-System/Qwen3.5-OneForward) | 4 | 1 | Jev-style typed decisions from Qwen3.5-2B logits — one forward pass, zero decoding, zero fine-tuning. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
 | [fajarhide/askgrep](https://github.com/fajarhide/askgrep) | 4 | 0 | grep for the questions you cannot write as a pattern. Reads every function instead of sampling a few. Powered by Jev, TypeSafe AI's System One model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
+| [fini/warped-sys1-lab](https://github.com/fini/warped-sys1-lab) | 4 | 0 | Jev (TypeSafe System One) experiment lab: SvelteKit workbench and CLI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [FreePeak/dsh-feature-loop](https://github.com/FreePeak/dsh-feature-loop) | 4 | 0 | Bounded agent loop for DeepSeek Harness: budget ceilings, cheap-first routing, loop hygiene detectors, and a human-in-the-loop ops dashboard. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
 | [gazelle93/decision-models-under-pressure](https://github.com/gazelle93/decision-models-under-pressure) | 4 | 0 | Eight decision models, measured as the candidate list grows, the option order changes, and the wrong answers stop being obvious. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [Gerry9000/awesome-jev](https://github.com/Gerry9000/awesome-jev) | 4 | 0 | Curated directory of real-world tools, interactive video teardowns, empirical benchmarks, and fast System One decision models. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
@@ -582,6 +582,7 @@
 | [muhammedilyasy/jev-mail](https://github.com/muhammedilyasy/jev-mail) | 4 | 1 | Chrome extension that triages Gmail with TypeSafe's Jev model: category, priority, spam % and reply % on every email. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [obetomuniz/auto-mode-for-paseo](https://github.com/obetomuniz/auto-mode-for-paseo) | 4 | 2 | Paseo plugin that routes each message to a preset on Codex, Claude, OpenCode, or any other installed provider. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [raggi/aperture-models](https://github.com/raggi/aperture-models) | 4 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
+| [Ravinder82/jev-flash-router](https://github.com/Ravinder82/jev-flash-router) | 4 | 1 | open-sourced jev-flash-router: an MCP server for TypeSafe's new Jev model.  AI coding agents waste hundreds of reasoning tokens just deciding which file to edit, which route to pick, or whether a diff breaks tests.  Jev evaluates state and outputs calibrated probabilities.  Works with Cursor, Windsurf, &amp; Claude Code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [SecurityMindedSolutions/ai-skills](https://github.com/SecurityMindedSolutions/ai-skills) | 4 | 0 | Skills that let a coding agent do real work on a codebase: auditing, vulnerability remediation, and unattended task execution | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
 | [simodepth96/Reddit-Content-Opportunity-Finder](https://github.com/simodepth96/Reddit-Content-Opportunity-Finder) | 4 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [sontakey/awesome-jev](https://github.com/sontakey/awesome-jev) | 4 | 2 | Unofficial list of insanely useful TypeSafe AI Jev / System One projects | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
@@ -591,13 +592,13 @@
 | [12ian34/miniti](https://github.com/12ian34/miniti) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [abhishek944/pi-classifier](https://github.com/abhishek944/pi-classifier) | 1 | 0 | Moved to Astack: packages/pi-classifier (archived; maintained in the monorepo). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [ABizoman/murmuration](https://github.com/ABizoman/murmuration) | 1 | 0 | Durhack 2026 1st place | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [adam-jackson-cf/oh-mi-pi-config](https://github.com/adam-jackson-cf/oh-mi-pi-config) | 1 | 0 | A dump of all my configuration, skills and agents for use with oh-my-pi harness | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [adaptivesystemsdev/ai-command-center](https://github.com/adaptivesystemsdev/ai-command-center) | 1 | 0 | Front Desk case study (Adaptive Systems): AI receptionist with voice + website chat, grounded support, Google Calendar booking, forms and lead scoring behind a deterministic gate. Live numbers on adaptivesystems.dev/live. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [adam-jackson-cf/oh-mi-pi-config](https://github.com/adam-jackson-cf/oh-mi-pi-config) | 1 | 0 | A dump of all my configuration, skills and agents for use with oh-my-pi harness | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [adaptivesystemsdev/ai-command-center](https://github.com/adaptivesystemsdev/ai-command-center) | 1 | 0 | Front Desk case study (Adaptive Systems): AI receptionist with voice + website chat, grounded support, Google Calendar booking, forms and lead scoring behind a deterministic gate. Live numbers on adaptivesystems.dev/live. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [adelvillar1/dev-decisions](https://github.com/adelvillar1/dev-decisions) | 1 | 0 | Decision-model gates for git + ZCode workflows: scan secrets/PII, classify diffs with Jev/GLiNER/Decide, and log every decision to JSONL for calibration | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [aditnotfound/veil](https://github.com/aditnotfound/veil) | 1 | 0 | Veil — invisible desktop AI overlay with BYO keys, local RAG, and Ask/Listen modes (GPL fork of Pluely 0.1.9) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [aj604/jev-chain](https://github.com/aj604/jev-chain) | 1 | 0 | jev-jev-jev-jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [AJackTi/antigravity-jev-skills](https://github.com/AJackTi/antigravity-jev-skills) | 1 | 0 | Gemini implementation, TypeSafe Jev evidence triage, and Codex final-review skills. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
-| [Akurganow/model-router](https://github.com/Akurganow/model-router) | 1 | 0 | Routes each subagent to a small, middle or large model that fits its task. Plugins for Claude Code, Oh My Pi, OpenClaw and Hermes Agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Akurganow/model-router](https://github.com/Akurganow/model-router) | 1 | 0 | Routes each subagent to a small, middle or large model that fits its task. Plugins for Claude Code, Oh My Pi, OpenClaw and Hermes Agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [albert-mr/promptify](https://github.com/albert-mr/promptify) | 1 | 0 | Turn rough ideas into OpenAI or Anthropic prompts, or native TypeSafe/Jev request templates. A skill for Claude Code and Codex. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [AlexWS12/CanItWork](https://github.com/AlexWS12/CanItWork) | 1 | 0 | 2x Hackathon Winning project for Sharkbyte26 (Best use of Vultr and Second Best use of Prune API | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
 | [amirjavani/jev-test](https://github.com/amirjavani/jev-test) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
@@ -611,13 +612,13 @@
 | [BEKO2210/statim](https://github.com/BEKO2210/statim) | 1 | 0 | Native C++20 engine for System-1 decision models — Laya/Jev-compatible, no Python, bit-exact parity | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [BelaBartok39/Adv_Net_Project](https://github.com/BelaBartok39/Adv_Net_Project) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [blancmathis/goalong-history](https://github.com/blancmathis/goalong-history) | 1 | 0 | Open-source macOS activity history: local-first Computer History, Screen Time and AI conversation indexing with verifiable selective sharing. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [BlossomLabs/thedao-initiatives](https://github.com/BlossomLabs/thedao-initiatives) | 1 | 2 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [BlossomLabs/thedao-initiatives](https://github.com/BlossomLabs/thedao-initiatives) | 1 | 2 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [bojansandhaus/dsh-jev-mcp](https://github.com/bojansandhaus/dsh-jev-mcp) | 1 | 0 | TypeSafe Jev decision tools for DeepSeek Harness: dependency-free client library and stdio MCP server (jev_check, jev_route, jev_score, jev_evaluate). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
-| [braposo/bernardo-fit](https://github.com/braposo/bernardo-fit) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
-| [BrendanH18/jev-lab](https://github.com/BrendanH18/jev-lab) | 1 | 0 | Six small apps and a workbench that show what TypeSafe's Jev (System One) model can do | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [braposo/bernardo-fit](https://github.com/braposo/bernardo-fit) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [BumbleBee-ZDS/laya_decision](https://github.com/BumbleBee-ZDS/laya_decision) | 1 | 0 | a test of laya model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [CannObserv/wslcb-licensing-tracker](https://github.com/CannObserv/wslcb-licensing-tracker) | 1 | 0 | Unofficial Washington State Liquor and Cannabis Board (WSLCB) Licensing Tracker | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Caph-dev/pi-jev-router](https://github.com/Caph-dev/pi-jev-router) | 1 | 0 | Jev-routed two-phase virtual model for pi: plan on a strong model, implement on a cheap one. 利用决策模型根据任务难度进行路由。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [CardSorting/GALXAI-SHOP](https://github.com/CardSorting/GALXAI-SHOP) | 1 | 0 | Federated inference fabric &amp; multi-tenant creator commerce platform in Rust, Cloudflare Workers &amp; React — JoyRide™ reuse, single-flight consolidation, Zenith Cart, Stripe Connect, digital studios, and 5-stage edge ML moderation (Apache-2.0). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [CarterCole/rust-cev](https://github.com/CarterCole/rust-cev) | 1 | 0 | cev (Calibrated Enum Verdicts): typed, calibrated decisions in one forward pass, served from Rust. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [cavack/nwfh](https://github.com/cavack/nwfh) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [chyiiiiiiiiiiii/flutter-jev](https://github.com/chyiiiiiiiiiiii/flutter-jev) | 1 | 1 | Driving a Flutter app with Jev, a model that picks from options and cannot write. Measured, not quoted. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
@@ -625,28 +626,28 @@
 | [DamChan0/team-building-skill](https://github.com/DamChan0/team-building-skill) | 1 | 0 | omp skill: manager session + persistent omp worker sessions in Orca terminals | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [DarkisuSu/Jev-Claude-Router](https://github.com/DarkisuSu/Jev-Claude-Router) | 1 | 0 | A Jev-powered model routing and skill selection MOD for Claude. Compatible with VSCode Claude extension | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [darkomarijaan/nexus-mod](https://github.com/darkomarijaan/nexus-mod) | 1 | 0 | All-in-one Claude Code mod: a live HUD, safety guards (command shield, secret masking, turn checkpoints with rollback), auto lint/test with self-heal, lean mode for fewer tokens, and a provider router that switches to your own hub when Claude's quota runs out. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
-| [davidhoang/davidhoang-web](https://github.com/davidhoang/davidhoang-web) | 1 | 0 | Personal Website | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [davidhoang/davidhoang-web](https://github.com/davidhoang/davidhoang-web) | 1 | 0 | Personal Website | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Dev-Jahn/khala-network](https://github.com/Dev-Jahn/khala-network) | 1 | 0 | Account-independent mail between Claude Code sessions across your machines | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [devops-thiago/class-one](https://github.com/devops-thiago/class-one) | 1 | 0 | ClassOne (Classifier One): single-pass typed decision heads (Noul/Choice/Score) for open-weight LLMs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [Dias8777/mdlt-jev-slm](https://github.com/Dias8777/mdlt-jev-slm) | 1 | 0 | MDLT (AITU): TypeSafe Jev vs an LLM, and a LoRA fine-tuned Qwen3-0.6B ticket router | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
+| [dilneiss/alr](https://github.com/dilneiss/alr) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [eddygarcas/ronny-zig](https://github.com/eddygarcas/ronny-zig) | 1 | 0 | Email assistant in Zig. Watches a mailbox over IMAP and answers on Telegram, by text or voice. Search, summaries and spam checks run on a local model, so mail content never leaves your machine — and nothing is sent without your explicit yes. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [eulogep/manga-wave-bienvenue-fusion](https://github.com/eulogep/manga-wave-bienvenue-fusion) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [feifei-gongzhu/Sorne](https://github.com/feifei-gongzhu/Sorne) | 1 | 0 | Sorne — concurrent security research orchestration with a two-tier blackboard | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-10 |
-| [firdavz/diligent](https://github.com/firdavz/diligent) | 1 | 0 | .  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [firdavz/diligent](https://github.com/firdavz/diligent) | 1 | 0 | .  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [Fizzl13/presign-guard](https://github.com/Fizzl13/presign-guard) | 1 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [floweredao/Speech2Text](https://github.com/floweredao/Speech2Text) | 1 | 0 | Speech2Text (S2T): native macOS dictation that types what you say into the field you're in, with a live notch transcript and an on-device "Hey Computer" wake phrase | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [Franzferdinan51/SystemOne](https://github.com/Franzferdinan51/SystemOne) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [frapetti-dev/pi-verdict](https://github.com/frapetti-dev/pi-verdict) | 1 | 1 | Private copy of jesset/pi-verdict with omp 18.3.0 compat fixes and autoDeny/rules config keys | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [Fushitowa/amaya](https://github.com/Fushitowa/amaya) | 1 | 0 | Amaya is a point-of-sale and store management system for tracking sales, inventory, waste, expenses, budgets, and financial reports. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
-| [gobing-ai/spur](https://github.com/gobing-ai/spur) | 1 | 0 | Spur is a solid harness engineering toolkit which cooperates with these mainstream coding agents. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Fushitowa/amaya](https://github.com/Fushitowa/amaya) | 1 | 1 | Amaya is a point-of-sale and store management system for tracking sales, inventory, waste, expenses, budgets, and financial reports. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [gobing-ai/spur](https://github.com/gobing-ai/spur) | 1 | 0 | Spur is a solid harness engineering toolkit which cooperates with these mainstream coding agents. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [gopaljigaur/decide](https://github.com/gopaljigaur/decide) | 1 | 0 | One Python client for typed decisions (Choice, Score, Noul) over Jev, OpenRouter, OpenAI Decisions, laya, MLX, CrossEncoders and an LLM fallback, with a confidence-gated fallback chain | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [gregb100/gavel](https://github.com/gregb100/gavel) | 1 | 0 | For OpenClaw users, Gavel is a new plugin and skill that connects to OpenRouter so you can use the power of Jev.  Route bugs, triage failures, and gate PRs in 200ms for $0.00002. OpenClaw plugin for TypeSafe Jev structured decisions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [guchengod/typesafe-sdk-go](https://github.com/guchengod/typesafe-sdk-go) | 1 | 0 | Go SDK for TypeSafe AI — classification and rating primitives over text and JSON | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
-| [Gus2708/whatsapp-agent](https://github.com/Gus2708/whatsapp-agent) | 1 | 1 | Production WhatsApp AI agent for a hardware store — 5-layer RAG retrieval (pg_trgm fuzzy matching + OpenAI embeddings/pgvector + LLM semantic rescue), live POS pricing, voice transcription, customer memory and staff handover. n8n + Docker. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [Gus2708/whatsapp-agent](https://github.com/Gus2708/whatsapp-agent) | 1 | 1 | Production WhatsApp AI agent for a hardware store — 5-layer RAG retrieval (pg_trgm fuzzy matching + OpenAI embeddings/pgvector + LLM semantic rescue), live POS pricing, voice transcription, customer memory and staff handover. n8n + Docker. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [haigou-web/pi-suite](https://github.com/haigou-web/pi-suite) | 1 | 0 | pi coding-agent extension suite: cache-friendly context, rule hooks, image offload, skill routing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [hectorj2f/jev-router](https://github.com/hectorj2f/jev-router) | 1 | 0 | Route Claude Code subagents to the right Anthropic model per task, using TypeSafe's Jev to score the task first. Includes the measurements that say where it doesn't work. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [hiinguyen/Friday](https://github.com/hiinguyen/Friday) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [hiitsmax/ucable](https://github.com/hiitsmax/ucable) | 1 | 0 | Your YouTube subscriptions as early-2000s satellite TV | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
+| [HillPhelmuth/DecisionsDotNet](https://github.com/HillPhelmuth/DecisionsDotNet) | 1 | 0 | Type-safe .NET SDK for LLM decision models ("System One" models like Jev.): ask yes/no, choice and score questions and get calibrated probabilities. OpenRouter, OpenAI, Azure OpenAI, Foundry, TypeSafe Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-29 |
 | [himanshu231204/jev_model](https://github.com/himanshu231204/jev_model) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [huytranvan2010/master-typesafe-jev](https://github.com/huytranvan2010/master-typesafe-jev) | 1 | 1 | Master TypeSafe Jev AI: Fast and Low-Cost AI Decision Models | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [hwong103/jevmail](https://github.com/hwong103/jevmail) | 1 | 0 | Self-hostable Gmail triage with Jev classification — read-only prototype on synthetic fixtures (Cloudflare Worker + D1 + React PWA). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
@@ -654,9 +655,9 @@
 | [iksnerd/verdict](https://github.com/iksnerd/verdict) | 1 | 0 | A System 1 for agents: fast, local typed judgments (yes/no, choice, score) with probabilities, from a fine-tuned Laya encoder on Apple Silicon. Answers, never acts. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [insightriot/signal](https://github.com/insightriot/signal) | 1 | 0 | Combination of 'agent skills' and 'gsd' | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Iskandeur/swarm-studio](https://github.com/Iskandeur/swarm-studio) | 1 | 0 | Design, run and watch multi-agent swarms in the browser. Build the topology, pick a model per agent, decide who can talk to whom, then watch the conversation flow through the graph in real time. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [ITalik-gr/money-track](https://github.com/ITalik-gr/money-track) | 1 | 0 | AI-powered personal finance tracker on Cloudflare Workers. React + TS. Deterministic-first pipeline that keeps the AI from ever inventing the numbers | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
+| [ITalik-gr/money-track](https://github.com/ITalik-gr/money-track) | 1 | 0 | AI-powered personal finance tracker on Cloudflare Workers. React + TS. Deterministic-first pipeline that keeps the AI from ever inventing the numbers | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [jackiehluo/likely-home](https://github.com/jackiehluo/likely-home) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
-| [jak119/openrouter-enhanced](https://github.com/jak119/openrouter-enhanced) | 1 | 1 | Open Router integration for Home Assistant that exposes the auto router configs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
+| [jak119/openrouter-enhanced](https://github.com/jak119/openrouter-enhanced) | 1 | 1 | Open Router integration for Home Assistant that exposes the auto router configs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [jakobsoderberg1/mail-agent](https://github.com/jakobsoderberg1/mail-agent) | 1 | 0 | Personal mail agent to handle inbox | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [jashwanthsai678/jevify-analyze](https://github.com/jashwanthsai678/jevify-analyze) | 1 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [JedimEmO/typesafe-client](https://github.com/JedimEmO/typesafe-client) | 1 | 0 | Unofficial typed async Rust client for the TypeSafe System One API | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
@@ -665,7 +666,6 @@
 | [joelgrus/jeviris](https://github.com/joelgrus/jeviris) | 1 | 0 | using jev to solve the iris classification problem | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [joshsymonds/ffr-unstraightened](https://github.com/joshsymonds/ffr-unstraightened) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [juan294/sutura](https://github.com/juan294/sutura) | 1 | 0 | AI agents make CI pass. Sutura verifies the fix, filters flaky failures, rejects unsafe shortcuts, and opens an evidence-backed PR for human review. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
-| [kazuma761/Jevo-autorouting](https://github.com/kazuma761/Jevo-autorouting) | 1 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Kc1t/alethe-jev](https://github.com/Kc1t/alethe-jev) | 1 | 0 | Voice commands and dictation for Alethe, as an external plugin | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [keiffff/jev-kit](https://github.com/keiffff/jev-kit) | 1 | 0 | Jev toolkit for building fast, testable AI decision points for agent permissions, routing, semantic change detection, and evidence checks. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [keithmackay/modelrouter](https://github.com/keithmackay/modelrouter) | 1 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
@@ -674,7 +674,7 @@
 | [knarayanareddy/Menumind](https://github.com/knarayanareddy/Menumind) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [knarayanareddy/myjevuses](https://github.com/knarayanareddy/myjevuses) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [knarayanareddy/SAAF-circuit-breaker](https://github.com/knarayanareddy/SAAF-circuit-breaker) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [KTibow/provider-mappings](https://github.com/KTibow/provider-mappings) | 1 | 0 | Which API host serves which AI model, under which native model ID. Updated hourly. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [KTibow/provider-mappings](https://github.com/KTibow/provider-mappings) | 1 | 0 | Which API host serves which AI model, under which native model ID. Updated hourly. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [lalitsonawane/jev-snake](https://github.com/lalitsonawane/jev-snake) | 1 | 0 | Snake autoplay powered by TypeSafe Jev (System One) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [LAwLi3tCoding/dsh-approval-review](https://github.com/LAwLi3tCoding/dsh-approval-review) | 1 | 2 | Codex-style agent auto-approval for DeepSeek Harness: an independent reviewer model decides allow/deny on the approval answerer chain, fail-closed, with a rationale for every decision (refusals and allows) in a dedicated Approvals tab. · 替我审批：独立复核模型裁决，fail-closed，每次审批留详细理由。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [leafiy/mia](https://github.com/leafiy/mia) | 1 | 0 | Mia 中文情感分析模型：判断评论、微博、问卷、客服对话是正面、负面还是中性，能认出中性、概率已校准；另有多维情绪识别、情感依据词提取、中文关键词提取。Chinese sentiment analysis &amp; emotion recognition models (Apache-2.0). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
@@ -693,12 +693,12 @@
 | [mcpedrogm-art/fia-harness](https://github.com/mcpedrogm-art/fia-harness) | 1 | 0 | Local, dependency-free spec-driven development harness for AI agents: spec-first, machine-validated state and CI enforcement of golden rules. No cloud, no telemetry. Español + English. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [Mercity-AI/heckler](https://github.com/Mercity-AI/heckler) | 1 | 0 | Let AI agents test your deployed AI agent by role-playing real users through realistic scenarios. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [microsoft/Token-Wars](https://github.com/microsoft/Token-Wars) | 1 | 2 | Build, Route &amp; Optimize Your AI Stack - microhack | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [miounet11/jevcode](https://github.com/miounet11/jevcode) | 1 | 0 | JevCode — Jev (TypeSafe System One) 技术解决方案与最佳实践 · https://www.jevcode.ai | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [miounet11/jevcode](https://github.com/miounet11/jevcode) | 1 | 0 | JevCode — Jev (TypeSafe System One) 技术解决方案与最佳实践 · https://www.jevcode.ai | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [monumei/typesafe-cascade](https://github.com/monumei/typesafe-cascade) | 1 | 0 | Typed System 1 → System 2 cascade: TypeSafe Jev answers when confident, a reasoning model takes the rest. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [muthuishere/jevx](https://github.com/muthuishere/jevx) | 1 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [natrajexplore/paywarden](https://github.com/natrajexplore/paywarden) | 1 | 0 | Zero-trust payment firewall for AI agents on PayPal (sandbox) — PayPal AI Hackathon | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [nbiish/local-router](https://github.com/nbiish/local-router) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [nekowasabi/voice-switch](https://github.com/nekowasabi/voice-switch) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [nbiish/local-router](https://github.com/nbiish/local-router) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [nekowasabi/voice-switch](https://github.com/nekowasabi/voice-switch) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [nodaysidle/nodaysidle-cascade-v4](https://github.com/nodaysidle/nodaysidle-cascade-v4) | 1 | 0 | Cascade V4: compile one software idea + locked preset into 5 agent-ready contracts &amp; starter kit, verified by a Claude Sonnet 5.5 review/repair/build loop. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [nomideusz/laya-railway](https://github.com/nomideusz/laya-railway) | 1 | 1 | Moved to https://github.com/two-workspaces/laya — kept for existing Railway deployments | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [novaeslucas/b3](https://github.com/novaeslucas/b3) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
@@ -706,7 +706,7 @@
 | [ozoneRatchapon/reflexwork](https://github.com/ozoneRatchapon/reflexwork) | 1 | 0 | Sub-millisecond AI workflow orchestration with verifiable Solana settlement | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [palcamora/finperk-backend-worker](https://github.com/palcamora/finperk-backend-worker) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
 | [pambrose/laya-server](https://github.com/pambrose/laya-server) | 1 | 0 | A proof of concept implementation of TypeSafe's Jev API, backed by local Laya checkpoints. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [pCwOrM/answerr](https://github.com/pCwOrM/answerr) | 1 | 1 | A.N.S.W.E.R.R. — The Zero-Latency Reflex AI. Bridges deliberative language models with werr's zero-memory procedural boundary engine. Instant, typed decisions in &lt;1ms. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [pCwOrM/answerr](https://github.com/pCwOrM/answerr) | 1 | 1 | A.N.S.W.E.R.R. — The Zero-Latency Reflex AI. Bridges deliberative language models with werr's zero-memory procedural boundary engine. Instant, typed decisions in &lt;1ms. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [plumbus-framework/plumbus](https://github.com/plumbus-framework/plumbus) | 1 | 2 |  AI-native, contract-driven TypeScript application framework  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [queelius/muse](https://github.com/queelius/muse) | 1 | 0 | Model-agnostic multi-modality generation server with plugin discovery: OpenAI-compatible TTS, embeddings, and image generation. Drop a Python file in ~/.muse/models/ to add a backend. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [ran-2012/moca-animation-generator](https://github.com/ran-2012/moca-animation-generator) | 1 | 0 | 使用平鱼绘/SVP创建动画。纯AI，无人工添加。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
@@ -714,10 +714,11 @@
 | [rcondron/Trinity2](https://github.com/rcondron/Trinity2) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [rickndanger-ctrl/dev-studio](https://github.com/rickndanger-ctrl/dev-studio) | 1 | 0 | Dev Studio: a Herdr + JEV multi-agent studio (architect, main, workers) for Claude Code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [rqzbeh/Simple-Trader](https://github.com/rqzbeh/Simple-Trader) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
-| [runedeck/cli](https://github.com/runedeck/cli) | 1 | 1 | Deck toolkit for AI harnesses: your runes, deployed | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [runedeck/cli](https://github.com/runedeck/cli) | 1 | 1 | Deck toolkit for AI harnesses: your runes, deployed | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [s-bed/ninfer-v100-improved](https://github.com/s-bed/ninfer-v100-improved) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [sangdth/jarvis](https://github.com/sangdth/jarvis) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
-| [Savid/nethack-harness](https://github.com/Savid/nethack-harness) | 1 | 0 | Fast NetHack autopilot for an outer-loop agent: rules plus a SystemOne-style decision model, escalating to the agent when judgment is needed | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [selmeci/effect-ts-harness](https://github.com/selmeci/effect-ts-harness) | 1 | 0 | Effect-TS v4 + Alchemy v2 Agentic Engineering Harness (ArchiMate Ontology, Omnigraph .gq, Clef Decision Model &amp; Deterministic Gates) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Savid/nethack-harness](https://github.com/Savid/nethack-harness) | 1 | 0 | Fast NetHack autopilot for an outer-loop agent: rules plus a SystemOne-style decision model, escalating to the agent when judgment is needed | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [selmeci/effect-ts-harness](https://github.com/selmeci/effect-ts-harness) | 1 | 0 | Effect-TS v4 + Alchemy v2 Agentic Engineering Harness (ArchiMate Ontology, Omnigraph .gq, Clef Decision Model &amp; Deterministic Gates) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Shresth-k/Aegis](https://github.com/Shresth-k/Aegis) | 1 | 0 | Aegis: Agentic IT Operations &amp; Autonomous Incident Resolution Platform | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [SpatariuRares/autoGroup](https://github.com/SpatariuRares/autoGroup) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [surajsingh4507-del/FastBrain](https://github.com/surajsingh4507-del/FastBrain) | 1 | 0 | High-performance decision plane &amp; intelligent router for AI agents. Optimizes LLM cost &amp; latency using rule cascades, fast local calibrated models, and real-time tracing. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
@@ -733,8 +734,8 @@
 | [V1cky16112003/pointwise](https://github.com/V1cky16112003/pointwise) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [vacantfury/llm_utils](https://github.com/vacantfury/llm_utils) | 1 | 1 | LLM provider utility layer: one interface over OpenAI/Anthropic/Gemini/Bedrock/local/SLURM-cluster model serving | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [vadimchernets/decidecall](https://github.com/vadimchernets/decidecall) | 1 | 0 | Poly A1 for companies: decidecall (Apache-2.0) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [Venomous-101/n8n-nodes-jev-ai](https://github.com/Venomous-101/n8n-nodes-jev-ai) | 1 | 0 | n8n Node for Typesafe\`s Jev AI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
-| [vicfei/dsh-plugin-atlas](https://github.com/vicfei/dsh-plugin-atlas) | 1 | 0 | A live map of the DeepSeek Harness (DSH) plugin ecosystem — daily-refreshed star counts, staleness markers, bilingual · DSH 插件生态活地图:每日刷新星数与停更标记,双语 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Venomous-101/n8n-nodes-jev-ai](https://github.com/Venomous-101/n8n-nodes-jev-ai) | 1 | 0 | n8n Node for Typesafe\`s Jev AI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [vicfei/dsh-plugin-atlas](https://github.com/vicfei/dsh-plugin-atlas) | 1 | 0 | A live map of the DeepSeek Harness (DSH) plugin ecosystem — daily-refreshed star counts, staleness markers, bilingual · DSH 插件生态活地图:每日刷新星数与停更标记,双语 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [vijaycinn/el-jev](https://github.com/vijaycinn/el-jev) | 1 | 0 | High-speed System One decision sidecar &amp; Copilot CLI pre-turn hook powered by Azure AI Foundry Cohere with keyless Entra ID auth. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [vikasagarwal101/scoutline](https://github.com/vikasagarwal101/scoutline) | 1 | 0 | command line interface for multi-modal and search capabilities: vision analysis, web search, web reader, and GitHub repo exploration. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [vishivishvish/jev-typesafeai](https://github.com/vishivishvish/jev-typesafeai) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
@@ -745,7 +746,6 @@
 | [zhangbububu/claude-code-mods-list](https://github.com/zhangbububu/claude-code-mods-list) | 1 | 0 | Claude Code mods list: 893 mods from 525 authors, with what each one's README says it can reach. Generated from claudecodemod.com. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [zuosus/dsh-decision-engine](https://github.com/zuosus/dsh-decision-engine) | 1 | 2 | Cheap decision plugin for DeepSeek Harness | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [suenot/codex-jev-router](https://github.com/suenot/codex-jev-router) | 12 | 2 | Portable JevRouter setup for cost-aware Codex subagent model selection, with English and Russian instructions | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
-| [16SULPHUR/gutcheck](https://github.com/16SULPHUR/gutcheck) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
 | [455-dIAO/jev-codex-router-skill](https://github.com/455-dIAO/jev-codex-router-skill) | 3 | 0 | Portable Codex Skill for Jev model and reasoning-effort routing, with safe installation and Chinese usage guides | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [Andy8647/dsh-auto-approval](https://github.com/Andy8647/dsh-auto-approval) | 3 | 1 | Automode for DeepSeek Harness: a fourth permission preset — full access with an LLM classifier as the only gate before every tool call. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [AnthusAI/Jev-Calibration](https://github.com/AnthusAI/Jev-Calibration) | 3 | 1 | Does Jev's confidence mean what it says? Calibrating Jev (TypeSafe System One) with Platt scaling and isotonic regression. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
@@ -771,6 +771,7 @@
 | [mcftira/jev-route](https://github.com/mcftira/jev-route) | 3 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
 | [pewriebontal/typesafe-sdk-cpp](https://github.com/pewriebontal/typesafe-sdk-cpp) | 3 | 0 | An unofficial CPP 20 SDK for the TypeSafe API | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
 | [poponline63/north-star](https://github.com/poponline63/north-star) | 3 | 1 | Hermes Agent skill whose north-star gate is judged by Jev (TypeSafe System One): turn an intention into a checkable finish line, generate the run prompt, and let Jev rank what is still unproven. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
+| [q3learners/jev-demofast](https://github.com/q3learners/jev-demofast) | 3 | 0 | One sentence in, a narrated product demo out. NVIDIA Nemotron on Nebius Token Factory writes the founder's script; Jev drives your site in a real browser. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Quintui/jev-use-cases](https://github.com/Quintui/jev-use-cases) | 3 | 2 | Demo app: Jev (TypeSafe System One) use cases with the AI SDK and shadcn/ui | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
 | [rajasekharponakala/awesome-system1-decision-models](https://github.com/rajasekharponakala/awesome-system1-decision-models) | 3 | 6 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
 | [Sabari-Vijayan/Portfolio](https://github.com/Sabari-Vijayan/Portfolio) | 3 | 0 | A personal showcase built with React, integrated with an AI assistant to answer all your questions about my work instantly. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
@@ -790,6 +791,7 @@
 | [zkjoie/jevbus](https://github.com/zkjoie/jevbus) | 3 | 1 | A streaming event bus whose routing, subscription and consumption are decided by a probabilistic judge. The reference judge is TypeSafe AI's Jev (System One) model: send it a payload and a set of typed questions, get back calibrated probabilities instead of prose. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [Zuhair-01/laya-windows](https://github.com/Zuhair-01/laya-windows) | 3 | 0 | Windows port of Laya typed-decision AI (ONNX Runtime + DirectML) — Core ML/Apple Neural Engine alternative with first-class Arabic support. No text generation, no hallucination, runs on any DX12 GPU. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
 | [zushicat/gliner2-api-jev-schema](https://github.com/zushicat/gliner2-api-jev-schema) | 3 | 0 | Local classification API using GLiNER2 with GLiNER2.5-Decide model, serving a Typesafe Jev compatible endpoint. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
+| [Geneonosis/neutron-email-triage](https://github.com/Geneonosis/neutron-email-triage) | 1 | 1 | Proton Mail Bridge와 연동해 수신함을 검사하고 이메일을 자동으로 분류해 정리하는 Electron 및 CLI 애플리케이션이다.<br>수신된 이메일의 제목과 본문을 바탕으로 메시지를 휴지통으로 버릴지 아니면 보관함으로 옮길지 분류를 판단하게 한다.<br>실제 메일 이동 전 모의 실행을 기본으로 삼고 휴지통 이동에는 0.9 이상의 높은 신뢰도 임계값을 요구한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [0NotApplicable0/pi-classifier-router](https://github.com/0NotApplicable0/pi-classifier-router) | 0 | 0 | pi와 Oh My Pi 환경에서 프롬프트 난이도에 맞춰 알맞은 모델로 대화 세션을 연결해 주는 확장 도구다.<br>입력된 프롬프트의 처리 난이도가 trivial, standard, hard 중 어느 범주에 해당하는지 선택하게 한다.<br>분류 실패나 인증 문제가 발생해도 대화를 중단하지 않고 기존 모델을 유지하며 서킷 브레이커로 장애를 방지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [0xjgv/s1r](https://github.com/0xjgv/s1r) | 0 | 0 | Claude Code나 Codex 작업을 실행하기 전에 소형 의사결정 모델로 작업에 적합한 모델과 추론 강도를 골라주는 도구다.<br>입력된 작업의 성격이 단순 구현인지 원인을 모르는 고난도 문제인지 가치 판단이 필요한 작업인지 난이도 티어를 분류하게 한다.<br>TypeSafe Jev를 기본으로 여러 제공자 간 폴백 체인을 지원하며 도구 호출 훅과 런처 방식으로 연동한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [AcceleratorYue/astrbot_plugin_attention_gate](https://github.com/AcceleratorYue/astrbot_plugin_attention_gate) | 0 | 0 | AstrBot 기반 챗봇에서 단체 채팅 메시지를 분석해 봇이 자발적으로 대화에 끼어들 가치가 있는지 판단하는 플러그인다.<br>메시지가 봇 페르소나나 방 주제에 맞는지, 끼어들기 자연스러운 타이밍인지, 위험성과 즉흥적 반응 가치가 있는지를 판단한다.<br>임베딩과 리랭크로 메시지를 사전 선별한 뒤 Jev의 세부 판정 결과와 임계값 규칙에 따라 응답 여부를 확정한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
@@ -797,12 +799,12 @@
 | [Amantux/mcp-router](https://github.com/Amantux/mcp-router) | 0 | 1 | AI 에이전트에게 필요한 MCP 도구만 골라 노출하는 라우터 시스템이다.<br>사용자 요청이 어느 도메인에 속하는지 고르고 각 도구 후보의 적합도를 매기며 적합한 도구가 있는지 확인한다.<br>결정 모델 실패 시 결정론적 검색 순위로 내려가는 대체 동작을 지원하며 기본 거부 정책으로 권한을 엄격하게 통제한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [ameernsr/metis-auto](https://github.com/ameernsr/metis-auto) | 0 | 0 | Metis LLM API 앞단에서 요청의 의도 분류, 캐싱, 모델 티어 라우팅, 프롬프트 압축을 처리하는 라우팅 미들웨어다.<br>사용자 메시지의 의도를 분류해 템플릿 응답이나 상담원 전환을 선택할지 결정하고, 요청 난이도에 맞는 모델 티어와 생성 결과 승급 여부를 점수화해 판단한다.<br>추론 시 PyTorch 없이 경량 int8 ONNX와 임베딩 헤드 기반으로 동작하며, 모델이 특정 LLM 이름을 직접 알지 않고 추상화된 티어만 예측한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
 | [Anirach/ai-core-engineering-workbench](https://github.com/Anirach/ai-core-engineering-workbench) | 0 | 0 | Jev 기반 판단과 가드레일 설계를 다루는 15개 엔지니어링 강의 실습 코드다.<br>이슈를 처리할 적절한 스킬 경로를 선택하고 우회 허용 여부를 판단하게 한다.<br>외부 의존성 없이 오프라인 픽스처만으로 제어 흐름과 검증 경계를 테스트할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
-| [anonthedev/email-triage-prompt](https://github.com/anonthedev/email-triage-prompt) | 0 | 0 | 대학 교직원과 사무 직원이 읽지 않은 Gmail 받은편지함을 빠르게 분류하고 처리 우선순위를 파악하도록 돕는 웹 앱이다.<br>이메일 종류와 처리 시급도를 선택지로 고르고, 직원이 바로 응답할 수 있는지 아니면 사람이 직접 개입해야 하는지 확률로 판별한다.<br>답장을 자동 생성해 발송하지 않고 분류만 수행하며, 신뢰도 점수가 낮으면 약한 예측으로 표시해 검토자가 가늠할 수 있게 돕는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
+| [anonthedev/email-triage-prompt](https://github.com/anonthedev/email-triage-prompt) | 0 | 0 | 대학 교직원과 사무 직원이 읽지 않은 Gmail 받은편지함을 빠르게 분류하고 처리 우선순위를 파악하도록 돕는 웹 앱이다.<br>이메일 종류와 처리 시급도를 선택지로 고르고, 직원이 바로 응답할 수 있는지 아니면 사람이 직접 개입해야 하는지 확률로 판별한다.<br>답장을 자동 생성해 발송하지 않고 분류만 수행하며, 신뢰도 점수가 낮으면 약한 예측으로 표시해 검토자가 가늠할 수 있게 돕는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [ansonboby/twila](https://github.com/ansonboby/twila) | 0 | 0 | 경량 결정 모델과 추론 모델을 결합해 질문 난이도에 따라 연산 예산을 동적으로 조절하는 로컬 추론 프레임워크다.<br>입력 질문의 분야와 난이도 레벨을 분류하고 추론 활성화 여부와 토큰 예산을 결정하며 생성된 답변의 신뢰도를 검증한다.<br>결정 모델과 추론 모델을 분리해 토큰 낭비를 줄이고 검증 점수가 낮으면 예산을 높여 재시도하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [AnzioNiko/astrbot_plugin_smart_reply_gate](https://github.com/AnzioNiko/astrbot_plugin_smart_reply_gate) | 0 | 0 | AstrBot 챗봇 운영자가 불필요한 LLM 호출을 줄이고 적절한 메시지에만 반응하도록 응답 여부를 제어하는 플러그인이다.<br>사용자 메시지와 이전 대화 문맥을 바탕으로 봇이 이번 메시지에 응답할 만한 가치가 있는지 noul 확률이나 score 평점으로 판단한다.<br>TypeSafe Jev의 판단 수치와 함께 확률 추첨, 쿨다운, 에너지 기반 빈도 제한 시스템을 연계해 메인 모델 호출을 차단한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [armedi/opencode-backstop](https://github.com/armedi/opencode-backstop) | 0 | 0 | OpenCode 에이전트가 작업 수행 중 고성능 모델의 개입이 필요한지 가려내어 에스컬레이션하도록 돕는 서버 플러그인이다.<br>현재 작업에 고가 프론티어 모델의 개입이 실제로 얼마나 필요한지 판단하게 한다.<br>판단 모델의 결과에 따라 읽기 전용 oracle 서브에이전트의 조언을 구하거나 general 에이전트로 작업을 위임한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [ash-au/apigee-ai-gateway-demo](https://github.com/ash-au/apigee-ai-gateway-demo) | 0 | 0 | 구글 클라우드 Apigee X를 AI 게이트웨이로 구성해 LLM 비용 절감과 라우팅 및 안전 정책을 시연하는 데모 프로젝트다.<br>요청 복잡도와 제약 조건을 바탕으로 호출할 모델 등급을 고르고, 생성 결과에 환각이나 모순이 있는지 여부를 검증하도록 요청한다.<br>사전 라우팅뿐 아니라 응답 검증 단계에서 5개 항목의 noul 판단 중 최댓값을 임계치와 비교해 상위 모델로 에스컬레이션하도록 구현했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
-| [badia-41v4r0/enterprise-rag](https://github.com/badia-41v4r0/enterprise-rag) | 0 | 0 | 기업 내부 문서의 접근 권한 관리와 모델 보안 정책을 적용해 안전하게 질의응답을 처리하는 셀프호스팅 RAG 및 MCP 구축 시스템이다.<br>사용자 질문을 분석하여 이미 접근 권한이 허용된 모델 후보군 중 가장 적합한 모델을 선택지로 결정한다.<br>검색 단계부터 PostgreSQL 권한 필터를 적용하고 데이터 기밀 등급에 따라 클라우드 모델 호출을 원천 차단하는 보안 중심 설계를 갖췄다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
+| [badia-41v4r0/enterprise-rag](https://github.com/badia-41v4r0/enterprise-rag) | 0 | 0 | 기업 내부 문서의 접근 권한 관리와 모델 보안 정책을 적용해 안전하게 질의응답을 처리하는 셀프호스팅 RAG 및 MCP 구축 시스템이다.<br>사용자 질문을 분석하여 이미 접근 권한이 허용된 모델 후보군 중 가장 적합한 모델을 선택지로 결정한다.<br>검색 단계부터 PostgreSQL 권한 필터를 적용하고 데이터 기밀 등급에 따라 클라우드 모델 호출을 원천 차단하는 보안 중심 설계를 갖췄다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [bcheng004/genie-smart-router](https://github.com/bcheng004/genie-smart-router) | 0 | 0 | Databricks Unity AI Gateway와 Genie 에이전트를 연동해 턴마다 모델과 도구를 동적으로 선택하는 Plotly Dash 기반 챗봇 앱이다.<br>사용자 질문에 응답할 최적 LLM 후보와 호출할 적절한 Genie 에이전트 데이터 소스를 choice 질문으로 판별하게 한다.<br>판별 확신도 기준 미달 시 Unity Gateway 기본 라우팅으로 폴백하고 판별 결과에 맞춰 사용할 MCP 도구 목록을 즉시 제한한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [bigbrownking/jev-ticket-router](https://github.com/bigbrownking/jev-ticket-router) | 0 | 0 | 고객지원 문의를 담당 팀 큐와 우선순위로 자동 분류하고 일반 LLM의 JSON 생성 방식과 비교하는 워크플로다.<br>문의 내용을 보고 담당 큐(Choice), 응답 시급도(Score), 무단 계정 접근 여부(Noul), 프롬프트 주입 시도 여부(Noul)를 동시에 판단하게 한다.<br>Jev로 네 가지 질문의 확률 분포를 한 번에 받고, 확신도 임계값과 보안 오버라이드 같은 비즈니스 규칙은 파이썬 코드로 직접 제어한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [bradsec/mynameisjev](https://github.com/bradsec/mynameisjev) | 0 | 0 | Claude Code에서 사용자 메시지의 크기와 특성을 파악해 더 저렴하거나 적합한 모델로 작업을 넘겨주는 플러그인이다.<br>작업 규모, 이전 대화 의존 여부, 방대한 출력 생성 여부, 코딩 작업 여부, 새로운 주제 전환 여부를 Jev에게 묻는다.<br>호출당 약 0.00002달러의 적은 비용으로 요청을 평가하며 상황에 맞춰 보조 에이전트나 Codex 모델을 제안한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
@@ -820,7 +822,7 @@
 | [farchanjo/caveman-plugin-dsh](https://github.com/farchanjo/caveman-plugin-dsh) | 0 | 0 | dsh 환경에서 에이전트 답변을 간결한 단문 어투로 바꿔 토큰을 절약하는 플러그인이다.<br>슬래시 없이 자연어로 입력된 사용자 문장이 케이브맨 모드를 켜거나 끄려는 명령인지 분류하게 한다.<br>외부 의존성이 없는 순수 ESM 구조이며 호출 실패나 낮은 확신도 상황에서도 대화 흐름을 끊지 않도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [franco-roura/scrapbook-01](https://github.com/franco-roura/scrapbook-01) | 0 | 1 | 다른 앱에서 공유한 링크와 한 줄 메모를 카테고리별로 자동 분류하고 지식 그래프 형태로 관리하는 개인 북마크 앱이다.<br>사용자가 입력한 링크 설명글을 분석해 기존에 만든 카테고리 목록 중 어디에 속하는지 선택하게 한다.<br>Jev로 기존 카테고리를 먼저 선택하고 일치하는 분류가 없을 때만 LLM을 호출해 새로운 카테고리를 생성한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [Fruitkwan/interop-medic-ai-hub](https://github.com/Fruitkwan/interop-medic-ai-hub) | 0 | 0 | InterSystems IRIS 연동 환경에서 오류가 난 HL7 v2 및 FHIR 메시지를 분류하고 조치 방향을 정하는 에이전트 시스템이다.<br>실패한 의료 메시지에 대해 재전송, 수정 후 재전송, 경로 재지정, 격리, 에스컬레이션 중 어떤 조치를 취할지 분류하도록 묻는다.<br>Jev를 빠른 1단계 판정 모델로 배치해 신뢰도가 높고 위험도가 낮으면 즉시 처리하고 복잡한 사례만 상위 도구 에이전트로 넘긴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
-| [fstandhartinger/benchmark-heaven-decision](https://github.com/fstandhartinger/benchmark-heaven-decision) | 0 | 0 | fstandhartinger/benchmark-heaven-decision은 classifier.dev 및 TypeSafe 규격과 호환되는 신뢰도 기반 분류 라우팅 엔드포인트 서비스다.<br>Jev 모델로 입력 데이터의 분류 확률을 계산하고, 원시 확신도가 0.85 미만인지 확인해 Gemini 3.8 Flash로 전달할지 판단한다.<br>온도 재보정을 거쳐 확신도가 낮을 때만 거대 언어 모델을 호출하지만, 단일 호출 대비 지연 시간과 비용이 늘어난다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [fstandhartinger/benchmark-heaven-decision](https://github.com/fstandhartinger/benchmark-heaven-decision) | 0 | 0 | fstandhartinger/benchmark-heaven-decision은 classifier.dev 및 TypeSafe 규격과 호환되는 신뢰도 기반 분류 라우팅 엔드포인트 서비스다.<br>Jev 모델로 입력 데이터의 분류 확률을 계산하고, 원시 확신도가 0.85 미만인지 확인해 Gemini 3.8 Flash로 전달할지 판단한다.<br>온도 재보정을 거쳐 확신도가 낮을 때만 거대 언어 모델을 호출하지만, 단일 호출 대비 지연 시간과 비용이 늘어난다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [GabrieleGhisleni/freeway](https://github.com/GabrieleGhisleni/freeway) | 0 | 0 | 여러 무료 LLM 제공자의 모델을 지능 등급에 따라 묶어 장애 발생 시 자동으로 우회 호출하는 OpenAI 호환 라우터다.<br>README에 판단 지점 설명이 없다.<br>동일한 설정으로 동작하는 파이썬과 러스트 구현체를 제공하며 외부 벤치마크 점수를 바탕으로 등급을 나눠 순차 장애 우회를 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [gbesse/jev-meteo-vigilance-brief](https://github.com/gbesse/jev-meteo-vigilance-brief) | 0 | 0 | 프랑스 기상청의 기상 경보를 조직의 운영 상황과 대조해 실행 가능한 업무 브리핑 범주로 분류하는 도구다.<br>기상 경보와 운영 맥락을 비교해 즉시 실행 가능한 브리핑인지 추가 검토가 필요한 상황인지 판단을 맡긴다.<br>데이터 부재 같은 명확한 규칙은 코드로 먼저 처리하고 판단 확신도가 낮을 때만 사람 검토 플래그를 붙인다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [Green-Needle-Tech/llm-smart-router](https://github.com/Green-Needle-Tech/llm-smart-router) | 0 | 0 | 작업 복잡도(L1~L5)에 따라 사용자 요청을 최적의 LLM으로 전달하는 도커 기반 AI 게이트웨이다.<br>사용자 요청을 안정적으로 처리할 수 있는 가장 낮은 복잡도 등급(L1~L5)을 choice 형태로 묻는다.<br>첫 턴에 결정된 등급으로 세션을 고정해 지연을 줄이고 오류 발생 시 상위 등급으로 자동 승격한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
@@ -832,16 +834,18 @@
 | [i-am-jyotirmaya/careermap](https://github.com/i-am-jyotirmaya/careermap) | 0 | 0 | 로컬 SQLite와 네오브루탈리즘 UI를 바탕으로 여러 직무 로드맵과 실습 과제를 관리하는 학습 플랫폼이다.<br>각 작업에 가장 적합한 AI 모델과 추론 강도가 무엇인지 판단하게 한다.<br>Jev API 키가 없으면 자체 로컬 라우터로 전환하고, SHA-256 지문 캐시를 써서 불필요한 모델 호출을 막는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [irislilymoon/astrbot_plugin_voice_intent](https://github.com/irislilymoon/astrbot_plugin_voice_intent) | 0 | 0 | 사용자가 음성 답장을 원하는지 판단해 챗봇의 TTS 발송 여부를 결정하는 AstrBot 플러그인이다.<br>사용자의 마지막 메시지가 상대방에게 음성 형태의 답장을 요구하는지 여부를 voice와 text 중 선택하도록 묻는다.<br>기존 확률형 발송을 막고 Jev 장애 시 일반 대화 모델로 넘어가며 모델이 음성 도구를 잘못 호출하지 않게 가로챈다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [isHeSatoshi/smalljev](https://github.com/isHeSatoshi/smalljev) | 0 | 1 | 로컬 장비에서 텍스트 생성 없이 한 번의 연산으로 선택지 확률을 계산하는 소형 오픈 가중치 모델 라이브러리다.<br>입력 문장을 바탕으로 허용된 선택지 중 최적 항목, 참과 거짓 확률, 순서 척도 등급을 단일 호출로 묻는다.<br>선택지 텍스트를 평균 풀링해 공유 헤드로 점수를 매겨 위치 편향을 줄이고 생성 과정 없는 빠른 추론을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
-| [itzmail/poc-smart-search](https://github.com/itzmail/poc-smart-search) | 0 | 0 | 학교 관리 애플리케이션 사용자의 자연어 검색어를 메뉴 이동이나 필터 링크 같은 정형화된 동작으로 변환해 주는 검색 시스템이다.<br>사용자 검색 문장에서 메뉴 이동·링크·문서 출력 중 어떤 의도인지와 대상 경로가 무엇인지를 choice 방식으로 분류하게 한다.<br>Jev 클라우드를 주 분류기로 사용하면서도 로컬 임베딩 모델을 예비 엔진으로 두어 오프라인이나 장애 상황에 대응하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [jai/gchat-mentions](https://github.com/jai/gchat-mentions) | 0 | 0 | 구글 챗의 읽지 않은 멘션을 주기적으로 조회해 JSON으로 저장하고 긴급 메시지를 분류해 알리는 Go CLI 도구다.<br>수신한 멘션이나 다이렉트 메시지가 즉각적인 조치가 필요한 긴급 상황인지 판단하게 한다.<br>gog CLI 기반으로 동작하며 판정 결과에 따라 웹훅 호출이나 로컬 명령 실행으로 긴급 메시지를 전달한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
+| [jgavinray/agentic-os](https://github.com/jgavinray/agentic-os) | 0 | 0 | LLM 코딩 에이전트의 도구 호출과 검증 실패 같은 실행 기록을 로컬에 보존하고 백엔드 라우팅을 돕는 제어 평면 도구다.<br>모델에 요청을 보내기 전 단계에서 사용자의 의도, 도메인, 작업 복잡도, 위험도, 라우팅 대상 레이블을 분류하도록 요청한다.<br>Rust 기반으로 동작하며 실행 궤적과 테스트 실패 내역을 구조화된 메모리로 저장해 컨텍스트 복원과 도구 실행 인가를 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-29 |
 | [jj-stuff/relay](https://github.com/jj-stuff/relay) | 0 | 0 | 지라(Jira) 티켓 상태를 분석해 우선순위에 밀린 작업을 여유가 있는 팀원에게 인계하도록 제안하는 아틀라시안 포지(Forge) 앱이다.<br>티켓의 진행 상태 분류, 담당자가 티켓을 계속 유지하고 싶어하는지 여부, 작업을 넘겨받기 가장 적합한 팀원 선택을 모델에 묻는다.<br>텍스트 생성은 로보(Rovo) 에이전트가 맡고 모델은 결정만 내리며, 담당자의 동의 없이 티켓을 임의로 재할당하지 않는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
-| [joaolucascolaresm-ui/laya](https://github.com/joaolucascolaresm-ui/laya) | 0 | 0 | 100개 이상의 언어를 지원하며 한 번의 순전파로 빠른 결정을 내리는 비자기회귀 의사결정 엔진이다.<br>고객 문의 텍스트를 보고 담당 부서 선택, 긴급도 점수, 이탈 위험 여부 확률을 판단한다.<br>RLCD 강화학습과 라우터를 기반으로 입력 언어와 길이에 맞춰 적절한 모델 체크포인트를 골라 빠르게 추론한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
-| [JonahBotelho/jev-priority-inbox](https://github.com/JonahBotelho/jev-priority-inbox) | 0 | 0 | 수신된 이메일의 내용을 분석해 중요도별로 분류해 보여주는 받은편지함 웹 애플리케이션이다.<br>이메일 제목과 본문을 전달받아 Emergency, Urgent, Routine 중 어느 우선순위에 해당하는지 판단한다.<br>Resend 수신 웹훅과 Neon 데이터베이스를 연동하고 사용량 제한 및 백그라운드 재시도 로직을 갖추었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
-| [josetabuyo/local-model-router](https://github.com/josetabuyo/local-model-router) | 0 | 0 | 작업 유형에 따라 로컬 Ollama 모델이나 클라우드 LLM 중 가장 적합한 모델로 요청을 전달하는 OpenAI 호환 프록시 서버다.<br>사용자 요청이 주어졌을 때 코딩이나 추론 같은 작업 카테고리별로 로컬과 클라우드 중 어떤 모델이 최선인지 choice로 판단하게 할 수 있다.<br>사전 벤치마크 결과를 담은 YAML 설정 파일을 기반으로 요청을 분기하며 비용이 들지 않는 로컬 모델을 우선하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [joaolucascolaresm-ui/laya](https://github.com/joaolucascolaresm-ui/laya) | 0 | 0 | 100개 이상의 언어를 지원하며 한 번의 순전파로 빠른 결정을 내리는 비자기회귀 의사결정 엔진이다.<br>고객 문의 텍스트를 보고 담당 부서 선택, 긴급도 점수, 이탈 위험 여부 확률을 판단한다.<br>RLCD 강화학습과 라우터를 기반으로 입력 언어와 길이에 맞춰 적절한 모델 체크포인트를 골라 빠르게 추론한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [JonahBotelho/jev-priority-inbox](https://github.com/JonahBotelho/jev-priority-inbox) | 0 | 0 | 수신된 이메일의 내용을 분석해 중요도별로 분류해 보여주는 받은편지함 웹 애플리케이션이다.<br>이메일 제목과 본문을 전달받아 Emergency, Urgent, Routine 중 어느 우선순위에 해당하는지 판단한다.<br>Resend 수신 웹훅과 Neon 데이터베이스를 연동하고 사용량 제한 및 백그라운드 재시도 로직을 갖추었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-29 |
+| [josetabuyo/local-model-router](https://github.com/josetabuyo/local-model-router) | 0 | 0 | 작업 유형에 따라 로컬 Ollama 모델이나 클라우드 LLM 중 가장 적합한 모델로 요청을 전달하는 OpenAI 호환 프록시 서버다.<br>사용자 요청이 주어졌을 때 코딩이나 추론 같은 작업 카테고리별로 로컬과 클라우드 중 어떤 모델이 최선인지 choice로 판단하게 할 수 있다.<br>사전 벤치마크 결과를 담은 YAML 설정 파일을 기반으로 요청을 분기하며 비용이 들지 않는 로컬 모델을 우선하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [JR91387/Preen-AI-email-sorting](https://github.com/JR91387/Preen-AI-email-sorting) | 0 | 1 | 썬더버드 메일 클라이언트에서 수신 이메일을 분석해 태그를 붙이고 정렬해 주는 확장 기능이다.<br>이메일이 실제 사람이 보낸 것인지, 답장이 필요한지, 스팸인지와 함께 개인·업무·고지서 중 어떤 범주에 속하는지 확률로 판단한다.<br>외부 서버를 거치지 않고 직접 API를 호출하며, 카드 번호 같은 민감 정보를 로컬에서 먼저 마스킹 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
+| [junkaleb-hash/jev-omp](https://github.com/junkaleb-hash/jev-omp) | 0 | 0 | oh-my-pi 환경에서 서브에이전트를 띄울 때 적합한 모델을 고르고 긴 실행 결과 로그를 정리해 주는 확장 도구다.<br>작업 지시서 내용과 파일 맥락을 보고 정해진 모델 풀 중 어떤 모델로 작업을 처리할지와 실행 출력 블록을 요약하거나 숨길지 묻는다.<br>서브에이전트 생성 훅에서 질문 트리 기반 분류를 수행하고 여러 구독 서비스의 남은 사용량 비율을 계산해 모델 호출량을 조절한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [k-tech/worktrace](https://github.com/k-tech/worktrace) | 0 | 0 | 팀원이 직접 작성하거나 AI 에이전트가 MCP로 전송한 일일 업무 일지를 기록하고 관리하는 웹 시스템이다.<br>작성된 업무 일지의 세부 작업 내용이 사용자가 참여 중인 특정 이슈에 해당하는 내용인지 여부와 확률을 판정한다.<br>REST API와 MCP 규격을 함께 제공해 에이전트 연동을 지원하며 본문 텍스트와 첨부 이미지까지 외부 이슈 트래커로 동기화한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [kentKH245/jev-mode](https://github.com/kentKH245/jev-mode) | 0 | 0 | 일반 대화형 언어 모델을 마크다운 프롬프트 규칙만으로 Jev 방식의 경량 의사결정 엔진처럼 동작하게 만드는 스킬이다.<br>주어진 상태 데이터를 바탕으로 예/아니오 확률, 다중 선택지 분류, 점수 척도 판정 및 승인 여부를 묻는다.<br>추론 체인과 불필요한 설명을 억제하고 최소화된 JSON 규격과 페일클로즈 게이팅 규칙을 프롬프트만으로 강제한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
 | [kkwelfare/jev-route-screening-public](https://github.com/kkwelfare/jev-route-screening-public) | 0 | 0 | Hermes Agent 환경에서 Jev 기반 작업자 체크포인트 기록과 경로 자문을 연동하는 실험용 플러그인이다.<br>작업자 진행 상황과 요청에 맞춰 최소한의 참조 번들을 연결할 경로 라벨을 선택지로 판별한다.<br>Jev의 판단은 권한 없는 순수 자문으로만 동작하며 허용 목록에 등록된 경로 라벨만 매핑한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
+| [kongpop10/local-harness-api](https://github.com/kongpop10/local-harness-api) | 0 | 0 | 로컬 Ignis 추론 서버 앞단에서 추가 VRAM 없이 요청 라우팅, 샌드박스 검증, 안전성 감사를 수행하는 게이트웨이다.<br>요청 인입 시 단순 전달 여부 판별, 검색 문헌 필터링, 위험 코드 차단, 그리고 최종 답변 감사 여부를 묻는다.<br>로컬 헤드의 처리 용량이 넘치거나 불확실 구간에 들면 호스팅된 TypeSafe Jev API로 자동 에스컬레이션한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [ksmarty/typesafe-openai-proxy](https://github.com/ksmarty/typesafe-openai-proxy) | 0 | 0 | Home Assistant와 LLM 서버 사이에서 동작하며 단순 명령을 빠르게 처리하고 복잡한 요청만 원래 모델로 넘겨주는 프록시 서버다.<br>사용자 발화가 명확한 단일 제어 명령인지, 상태 질문인지, 위험한 동작인지, 아니면 LLM 전체 추론으로 넘겨야 할지 분류한다.<br>Home Assistant 커스텀 컴포넌트를 설치하지 않고 서버 주소 변경만으로 적용할 수 있으며 확신이 서지 않는 요청은 원래 LLM으로 그대로 넘긴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [lawrence3699/jev-style-v3](https://github.com/lawrence3699/jev-style-v3) | 0 | 0 | Hugging Face Space용 Jev-Style-0.8B-Decision-v3 데모 인터페이스를 구현한 Gradio 애플리케이션이다.<br>입력 텍스트와 질문을 받아 선택지(choice), 예/아니오(yes/no), 점수(score) 형태의 보정된 확률 분포를 판단한다.<br>0.8B 파라미터 경량 모델로 최대 25,600 토큰의 입력을 처리하며 ZeroGPU 환경에서 자체 PyTorch 런타임으로 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [liangkingjin/jev-demo](https://github.com/liangkingjin/jev-demo) | 0 | 0 | 이커머스 고객센터 문의 처리 흐름에서 TypeSafe Jev 모델의 원시 질의와 3단계 임계값 분기 처리를 시연하는 파이썬 데모 프로젝트다.<br>고객 문의 텍스트를 보고 처리 의도와 담당 부서 선택, 환불 실행 적합 여부, 긴급도 점수 등을 판별하게 한다.<br>외부 라이브러리 없이 표준 라이브러리만 쓰며, 텍스트 일치율 기반의 오프라인 모의 클라이언트와 실제 API 호출 방식을 모두 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
@@ -850,53 +854,49 @@
 | [luw2007/pi-jev-suggest](https://github.com/luw2007/pi-jev-suggest) | 0 | 0 | Pi 코딩 에이전트에서 이전 대화를 바탕으로 사용자의 다음 의도를 파악해 단축키로 입력할 수 있는 추천 문구를 띄워 주는 확장 기능이다.<br>직전 대화 내용을 바탕으로 사용자가 다음에 입력하려는 요청이 내장 태그와 사용자 추가 태그 중 어느 분류에 속하는지 choice로 판단하게 한다.<br>모델이 문장을 직접 생성하지 않고 분류된 태그의 문구 풀에서 미리 정해진 추천어를 골라 보여 주며 에디터가 비어 있는 TUI 모드에서만 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [madousho-ai/sors](https://github.com/madousho-ai/sors) | 0 | 0 | 주어진 상태와 질문을 바탕으로 최대 255개 선택지의 확률 분포를 예측해 반환하는 모델 서빙 시스템이다.<br>고객 발화 상태를 보고 원하는 의도를 여러 선택지 중에서 choice로 고르고 즉시 처리해야 하는지 긴급성을 noul 확률로 판단하게 한다.<br>선택지 사이의 위치 인코딩을 배제하고 젠슨-섀넌 손실을 사용해 선택지 배치 순서가 바뀌어도 점수가 흔들리지 않게 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [mahmedasim/Axeom-Challenge](https://github.com/mahmedasim/Axeom-Challenge) | 0 | 0 | 콘텐츠 제작 스튜디오의 운영 데이터 불일치와 요청 누락 문제를 해결하기 위해 구축한 모바일 중심 대시보드 웹 앱이다.<br>유입된 고객 메시지가 영상 편집 요청, 영상 링크, 진행 독촉, 고객 이탈 신호, 스팸 중 어디에 해당하는지 판단하도록 묻는다.<br>유료 결제 제한을 피하려고 Groq 기반 오픈소스 모델로 Jev의 응답 스키마를 모방하여 메시지 분류 벤치마크를 수행했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
+| [maly/remail](https://github.com/maly/remail) | 0 | 0 | Gmail 메일을 로컬에 캐시하여 본문 URL 마스킹을 테스트하고 TypeSafe Jev 모델로 메일을 분류하는 도구다.<br>선택한 개별 메일의 본문 내용에 대해 Jev L0 모델을 호출해 분류를 수행한다.<br>Gmail은 읽기 전용으로만 연동하며 메일 텍스트 정제와 URL 마스킹 처리를 로컬 캐시 위에서 완전히 오프라인으로 반복 검증한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [maolbsMd/astrbot_plugin_jev_router](https://github.com/maolbsMd/astrbot_plugin_jev_router) | 0 | 0 | AstrBot에서 사용자의 메시지 의도에 맞춰 서브 에이전트와 LLM 모델을 전환해 주는 라우팅 플러그인이다.<br>대화 내용과 이전 맥락을 바탕으로 사전에 정의한 서브 에이전트 목록 중에서 가장 적절한 선택지를 choice로 고르게 한다.<br>메인 대화 흐름을 가로채지 않고 훅으로 해당 턴의 모델과 도구 목록만 변경하며, 판정 점수가 낮으면 기본 설정으로 되돌린다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [maolbsMd/astrbot_plugin_snippet_router](https://github.com/maolbsMd/astrbot_plugin_snippet_router) | 0 | 0 | AstrBot에서 대화마다 최적의 모델과 도구 목록을 전환하고 페르소나를 임시 주입해 주는 라우팅 플러그인이다.<br>사용자 메시지와 대화 기록을 바탕으로 사전에 정의된 하위 에이전트 목록 중 어느 쪽에 전달할지 선택하도록 묻는다.<br>프롬프트 캐시를 보존하기 위해 시스템 프롬프트 대신 메시지 끝에 임시 분할 조각으로 페르소나를 덧붙인다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
 | [Matcha-Eason/dsh-zhiyan](https://github.com/Matcha-Eason/dsh-zhiyan) | 0 | 0 | DeepSeek Harness 입력창에서 글을 작성하는 도중 실시간으로 조언이나 피드백을 제공해 주는 보조 플러그인이다.<br>작성 중인 초안을 보고 끼어들어 조언을 제시할 타이밍인지 아니면 대기할지 wait와 suggest 중 하나를 선택하도록 Jev에 묻는다.<br>초안을 직접 수정하거나 자동 완성하지 않고 독립적인 조언만 띄우며 입력 멈춤 시간과 최소 글자 수 기준으로 요청 빈도를 제어한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [MBarc/nectra](https://github.com/MBarc/nectra) | 0 | 0 | 개발자가 단일 대화창에서 Claude Code, Codex, Gemini CLI, Ollama 중 가장 알맞은 AI 모델로 메시지를 자동 라우팅해 실행하는 Rust 기반 CLI 도구다.<br>사용자가 입력한 프롬프트의 작업 유형(디버깅, 코드 리뷰 등)과 난이도 점수를 분류해 어떤 급의 모델로 처리할지 판단한다.<br>원격 분류기 Jev 외에 오프라인용 키워드 매처 폴백을 갖추고 있으며 각 CLI를 실제 터미널 세션으로 띄워 고유 UI와 승인 과정을 유지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [mike-nott/smart-listening](https://github.com/mike-nott/smart-listening) | 0 | 0 | Home Assistant Voice PE에서 호출어 없이 들린 발화가 보조기기를 향한 요청인지 판별해 대화 에이전트로 넘겨주는 통합 패키지다.<br>들린 발화가 어시스턴트에게 보낸 요청인지, 또는 직전 답변을 이어가는 후속 질문인지를 점수로 평가한다.<br>에코 취소와 퍼지 이름 매칭, 짧은 명령어 규칙을 먼저 거치며 조건에 맞을 때만 모델을 호출하도록 구성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [mmyddd/astrbot_plugin_systemone_keyreply](https://github.com/mmyddd/astrbot_plugin_systemone_keyreply) | 0 | 0 | AstrBot 챗봇에서 정규식으로 걸러낸 메시지가 미리 등록한 표준 질의응답의 실제 질문인지 검증해 자동 응답하는 플러그인이다.<br>정규식 검색에 걸린 사용자 메시지가 실제로 해당 답변을 요구하는 질문인지 아니면 단순 키워드 우연 일치인지 여부를 판단한다.<br>정규식 1차 필터링으로 API 호출 비용을 아끼고, API 호출 실패나 오류 발생 시 오답 대신 침묵하도록 안전장치를 뒀다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [MoonTechnica/orochi](https://github.com/MoonTechnica/orochi) | 0 | 0 | 주어진 작업 내용과 사용량 제한, 과거 기록을 바탕으로 적절한 코딩 에이전트와 모델을 골라 실행해 주는 Rust CLI 도구다.<br>작업 요구사항과 사용량 한도 제약을 고려할 때 작업에 가장 적합한 에이전트나 모델 후보가 무엇인지 선택하게 한다.<br>사용량 제한 도달 시 다른 에이전트로 자동 전환하며 독립 세션 간 협업과 프로세스 강제 종료 복구를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [musey168/muse-action](https://github.com/musey168/muse-action) | 0 | 0 | macOS 화면에서 메신저 대화를 읽어 상대방 메시지의 의도와 위험도를 분석하고 답장 초안을 추천하는 데스크톱 도구다.<br>상대방 메시지가 어떤 의도 범주에 속하는지 분류하고 위험 등급과 행동 제안을 판별하며 후보 답변의 순위를 매긴다.<br>화면 주입 없이 화면 캡처 OCR이나 접근성 API로 텍스트를 읽고 로컬 모델로 판별하여 사용자가 직접 전송하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [ousiassllc/nefos-inbox](https://github.com/ousiassllc/nefos-inbox) | 0 | 0 | 여러 구글 계정을 한곳에 모아 송신 계정이 뒤바뀌지 않게 답장할 수 있도록 돕는 데스크톱 메일 클라이언트다.<br>받은 편지함 정리 시 광고나 일정 초대 및 뉴스레터처럼 보관 처리할 이메일인지 분류하도록 판단을 맡긴다.<br>별도 서버 없이 사용자의 구글 클라우드 OAuth로 직접 통신하며 AI가 선별한 메일은 사용자가 확인한 뒤에만 일괄 보관한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [PH-OpenResty/OpenResty_Plugin](https://github.com/PH-OpenResty/OpenResty_Plugin) | 0 | 0 | Lua 없이 C와 C++ 및 Go 기반으로 봇 차단, 인증 보호, 계층 캐시, 노드 동기화와 AI API 라우팅을 처리하는 Nginx/OpenResty 플러그인 모음이다.<br>요청이 일반 API 호출인지, AI/스트리밍 요청인지 판별하고 캐시 우회 여부와 프록시 경로를 선택하게 한다.<br>Lua 의존성을 배제한 순수 네이티브 모듈 구성이며 eBPF 기반 IP 차단과 계층화된 캐시 무효화 기능을 갖추었다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [phoem/jev-router](https://github.com/phoem/jev-router) | 0 | 0 | Claude Code 환경에서 프롬프트 난이도에 맞추어 적절한 Claude 모델을 동적으로 할당해 주는 확장 플러그인이다.<br>입력된 프롬프트가 얼마나 어려운지 Jev에게 평가하게 하여 해당 턴을 실행할 Claude 모델을 선택하게 한다.<br>실제 모델을 바꾸지 않고 추천 결과만 확인하는 리포트 모드를 지원하며 토큰 사용량과 예상 비용을 함께 집계한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [pmanal1/ait-670-project](https://github.com/pmanal1/ait-670-project) | 0 | 0 | 사용자의 신체 정보와 목표에 맞춰 운동 루틴을 생성하고 자세 피드백을 제공하는 웨이트 트레이닝 코칭 웹 애플리케이션이다.<br>사용자 메시지가 지원 가능한 요청인지 noul로 확인하고, 운동 생성·운동 수정·운동 조언·자세 분석 중 어디에 속하는지 choice로 분류한다.<br>Jev로 분류한 의도에 따라 Codex Terra CLI를 격리된 임시 실행 환경에서 호출해 운동 계획 생성과 조언 처리를 분기한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [psbuilds/retail-mem0-poc](https://github.com/psbuilds/retail-mem0-poc) | 0 | 0 | Mem0 클라우드와 로컬 Llama 3.1을 연동해 사용자 취향을 기억하고 상품을 추천하는 쇼핑 어시스턴트 프로토타입이다.<br>고객의 입력 메시지를 분석해 매 턴마다 어떤 처리 단계들을 실행할지 결정한다.<br>Jev 장애에 대비한 규칙 기반 폴백을 두고, LLM 대신 순수 파이썬 코드로 상품을 확정적으로 필터링하고 순위를 매긴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
-| [psthi/hermes-jev-routing](https://github.com/psthi/hermes-jev-routing) | 0 | 0 | Hermes Agent 사용자가 프롬프트를 실행하기 전에 최적의 모델 계층으로 요청을 전달하도록 돕는 라우팅 플러그인이다.<br>작업 유형 분류와 난이도, 요구 능력 등급, 확장된 심층 추론이 필요한지에 대한 확률과 선택지를 묻는다.<br>별도 계정 없이 OpenRouter의 Alpha Decisions API를 직접 쓰며 사용 예산 상태를 라우팅 결정에 반영한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [QuesoMan/jev-router](https://github.com/QuesoMan/jev-router) | 0 | 0 | Claude Code의 턴과 서브에이전트마다 적절한 모델과 추론 강도를 골라 비용을 아끼는 확장 모듈이다.<br>사용자 요청과 작업 맥락을 바탕으로 여러 모델과 추론 강도 조합 가운데 어느 선택지가 적합한지 묻는다.<br>선택지 확률 합산으로 저렴한 모델군을 고르고 모델과 추론 단계를 조합해 비용을 줄이도록 구현했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [reallygood83/mycl-plugin-public](https://github.com/reallygood83/mycl-plugin-public) | 0 | 0 | Claude Code와 Codex에서 브라우저 자동화로 마이클(mycl.io) 교사용 문서 작성을 돕는 비공식 로컬 플러그인이다.<br>교사가 자연어로 입력한 요청에 가장 적합한 마이클 문서 도구 카탈로그 항목이 무엇인지 Choice 질문으로 판단한다.<br>공식 API가 없는 마이클을 Playwright MCP로 조작하며 Jev 판정 신뢰도가 0.8 미만이면 사용자에게 상위 후보를 다시 묻는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
-| [Reaper1994/sift](https://github.com/Reaper1994/sift) | 0 | 0 | Microsoft 365와 Gmail 수신함을 감시하며 개인정보를 마스킹한 뒤 이메일 분류 라벨과 플래그를 자동으로 달아주는 도구다.<br>단일 호출로 메일 유형 선택(choice), 0부터 2 사이의 긴급도(score), 답장 필요 여부와 피싱 위험도(noul)를 묻는다.<br>외부 Go 의존성 없이 표준 라이브러리만 썼으며, 메일을 삭제하거나 이동하지 않고 오직 라벨과 플래그만 추가한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
+| [Reaper1994/sift](https://github.com/Reaper1994/sift) | 0 | 0 | Microsoft 365와 Gmail 수신함을 감시하며 개인정보를 마스킹한 뒤 이메일 분류 라벨과 플래그를 자동으로 달아주는 도구다.<br>단일 호출로 메일 유형 선택(choice), 0부터 2 사이의 긴급도(score), 답장 필요 여부와 피싱 위험도(noul)를 묻는다.<br>외부 Go 의존성 없이 표준 라이브러리만 썼으며, 메일을 삭제하거나 이동하지 않고 오직 라벨과 플래그만 추가한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [Rhys-Lindmark/model-router-workshop](https://github.com/Rhys-Lindmark/model-router-workshop) | 0 | 0 | AI 엔지니어가 Jev의 판단 API와 코드 진리표를 결합해 프롬프트별 최적 언어 모델을 고르는 라우터를 만드는 실습 자료다.<br>어떤 모델을 쓸지 직접 묻거나 프롬프트의 난이도와 유형을 세부 질문으로 나누어 판단하게 한다.<br>모델에게 라우팅 결정을 통째로 맡기지 않고 세부 판단을 코드 속 진리표와 결합해 비용과 통과율을 평가한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [risingpresage/pi-sieve](https://github.com/risingpresage/pi-sieve) | 0 | 0 | Pi 코딩 에이전트에서 작업 복잡도에 따라 모델을 자동 연결하고 컨텍스트를 압축하는 도구 모음이다.<br>사용자 프롬프트의 작업 종류와 복잡도, 심층 추론 필요 여부를 점수화하고 도구 출력의 보존 가치를 판단한다.<br>결정 모델이 없을 때는 휴리스틱 규칙으로 즉시 전환하며 이전 턴의 모델 캐시 온도를 유지하도록 구현했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-16 |
 | [romkey/llama-router](https://github.com/romkey/llama-router) | 0 | 2 | 여러 Ollama 및 OpenAI 호환 백엔드를 하나로 묶어 통합 API와 웹 대시보드로 최적의 백엔드에 요청을 전달하는 라우터다.<br>Jev 호환 API를 통해 들어온 예/아니오, 선택지, 점수 질문에 대해 로컬 챗 모델이나 업스트림을 써서 확률을 계산해 판단한다.<br>지연 시간과 벤치마크 기반의 메모리 라우팅 테이블, 세션 어피니티, WebSocket 기반 허브-워커 연결 구조를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Ronak-jain-afk/Nirnay](https://github.com/Ronak-jain-afk/Nirnay) | 0 | 0 | 단일 순방향 패스로 보정된 확률 분포를 출력해 빠른 결정을 내리도록 설계한 0.5B 파라미터 판단 모델이다.<br>안전성 검증을 위한 참·거짓(noul), 다지선다 분류와 도구 선택(choice), 0에서 5점 척도 평점(score)을 묻는다.<br>토큰 생성 과정을 생략하고 마지막 토큰의 은닉 상태를 선택지에 직접 투영해 28밀리초 미만의 낮은 지연 시간을 달성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [s1mar/kelter](https://github.com/s1mar/kelter) | 0 | 0 | 로컬 환경에서 다지선다 질문에 답하고 불확실하면 판단을 보류하는 경량 AI 모델 서버다.<br>고객 지원 티켓을 담당할 적합한 팀이나 안전 여부처럼 주어진 여러 선택지 중 무엇이 맞는지 묻는다.<br>판단 근거가 된 원문 어휘를 함께 제시하고 적합한 선택지가 없거나 확신이 서지 않으면 실행을 유예한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
+| [s1mar/kelter](https://github.com/s1mar/kelter) | 0 | 0 | 로컬 환경에서 다지선다 질문에 답하고 불확실하면 판단을 보류하는 경량 AI 모델 서버다.<br>고객 지원 티켓을 담당할 적합한 팀이나 안전 여부처럼 주어진 여러 선택지 중 무엇이 맞는지 묻는다.<br>판단 근거가 된 원문 어휘를 함께 제시하고 적합한 선택지가 없거나 확신이 서지 않으면 실행을 유예한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [sara-h27/Metis_Project](https://github.com/sara-h27/Metis_Project) | 0 | 1 | 품질 요구 수준을 충족하면서 비용이 가장 저렴한 모델로 호출을 전달하고 응답을 캐싱하는 OpenAI 호환 가상 라우터다.<br>B2C 요청의 역할 분류와 질의 점수 측정 또는 주입 공격 신호 감지 여부를 판단하게 한다.<br>router 디렉터리를 I/O와 비동기가 없는 순수 함수로 구성해 p95 기준 5밀리초 미만으로 동작하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [sayzard/orca-coordinator](https://github.com/sayzard/orca-coordinator) | 0 | 0 | Orca IDE에서 여러 코딩 에이전트를 동시에 실행할 때 사용자 개입이 필요한 결정만 모아주고 작업 등급에 맞춰 모델을 배정하는 조율 보드다.<br>작업 난이도를 A부터 D 등급으로 매겨 모델을 고르거나 에이전트의 대화 턴이 사용자의 답변을 요구하는 상황인지 분류하게 한다.<br>공용 CLI로 상태를 관리하며 세션 진행 상태를 확인해 엉뚱한 터미널 창으로 답변이 잘못 전송되지 않도록 막아준다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [seatidemc/bot](https://github.com/seatidemc/bot) | 0 | 0 | NoneBot2 기반으로 마인크래프트 서버 상태 조회와 AI 대화를 지원하는 QQ 메신저 봇이다.<br>사용자 메시지가 일반 잡담인지 지식 기반 질의인지 분류해 각 전용 에이전트로 라우팅하도록 판별한다.<br>router 판별 확률값에 최소 임계치(MIN_KNOWLEDGE_PROBABILITY)를 두어 기준에 못 미치면 일반 대화로 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
 | [SebastianZonta/jev-pr-review-router](https://github.com/SebastianZonta/jev-pr-review-router) | 0 | 0 | 풀 리퀘스트를 사람이 검토할지 에이전트가 검토할지 판단해 라벨과 한 줄 댓글을 달아 주는 GitHub PR 라우터 도구다.<br>풀 리퀘스트를 두고 사람이 검토할 상태인지 에이전트가 검토할 상태인지 choice 형태로 분류하게 한다.<br>머지를 강제로 차단하지 않고 분류 실패 시 사람 검토로 넘기며 특정 경로에 대해 사람 검토를 강제할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [sebkrupa/skills](https://github.com/sebkrupa/skills) | 0 | 0 | 로컬 판단 모델을 써서 작업에 알맞은 Claude 모델과 추론 강도를 고르고 작업을 위임하는 Claude Code 플러그인 모음이다.<br>주어진 작업 텍스트가 어떤 Claude 모델과 추론 강도에 맞는지 또는 작업 크기가 얼마인지 선택지나 척도로 판단하게 한다.<br>llama.cpp 기반의 로컬 모델이 단일 순전파로 텍스트를 읽고 확률값을 산출하며 확신도가 낮으면 질문을 다시 다듬어 재질의한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [shinyanakashima/30daymapchallenge-2026day27-jev-geoparquet](https://github.com/shinyanakashima/30daymapchallenge-2026day27-jev-geoparquet) | 0 | 0 | 자연어 질문으로 공간 데이터를 검색할 때 먼저 읽을 GeoParquet 파일을 고르고 지물을 판별하는 지도 검색 실험 데모다.<br>메타데이터를 바탕으로 읽을 파일인지 판단하고, 추출한 지물 속성이 질문에 부합하는지 세 가지 선택지 중 하나로 고르게 한다.<br>DuckDB의 jev 확장을 사용해 전체 탐색, 규칙 기반 필터링, AI 파일 선택 방식 간의 처리 시간과 후보 보존율을 비교했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [shirstejal-code/mess-decider-final](https://github.com/shirstejal-code/mess-decider-final) | 0 | 0 | 기숙사 식당의 음식물 쓰레기를 줄이기 위해 공지와 불만을 분석하고 식수 인원을 예측해 조리량을 정하는 의사결정 도구다.<br>기숙사 공지에서 휴일·시험·행사 여부를 판단하고 학생 불만 내용에서 분류 범주와 긴급도, 식품 안전 위험 여부를 가려낸다.<br>공지 분석으로 예측 변수를 채운 뒤 신문팔이 문제(Newsvendor) 모델로 적정 조리 수량을 계산하는 파이프라인을 갖췄다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [sien75/Engineer-Blueprint](https://github.com/sien75/Engineer-Blueprint) | 0 | 0 | 단일 HTML 파일 안에서 선언적 SQLite 스키마와 자연어 워크플로를 다루는 경량 도구 모음이다.<br>자연어로 작성된 백엔드 워크플로에서 어떤 분기로 이어갈지 흐름 제어를 판단하게 한다.<br>Bun과 내장 SQLite를 바탕으로 제로 디펜던시 CLI와 상주 데몬을 제공해 단일 파일 앱 개발을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [sir-ad/codex-jev-task-router](https://github.com/sir-ad/codex-jev-task-router) | 0 | 0 | Codex와 Claude Code에서 작업 특성에 맞춰 모델, 추론 강도, 스킬 조합을 결정해 주는 작업 라우터 도구다.<br>모호한 작업에 대해 적합한 모델 티어, 추론 수준, 보조 스킬 활용 여부, 작업 분할과 병렬 실행 가능성을 Choice와 Noul 형식으로 판단하게 한다.<br>외부 호출 없이 로컬 규칙만으로 기본 라우팅을 처리할 수 있고, 민감 정보 유출을 막기 위해 정제된 요약본만 단일 요청으로 전달하며 오류 시 로컬 정책으로 되돌아간다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [sivamatic/Keel](https://github.com/sivamatic/Keel) | 0 | 0 | AI 에이전트와 애플리케이션이 로컬 머신에서 빠르게 정형 판단을 내릴 수 있도록 돕는 오픈 가중치 판단 모델이다.<br>입력된 텍스트와 지침을 바탕으로 어느 팀이 처리할지와 같은 범주를 고르거나 척도 평가 및 참/거짓 판단을 묻는다.<br>TypeSafe Jev 및 Microsoft-Decision-1과 동일한 API 규격을 지원해 URL 변경만으로 로컬 교체가 가능하다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [sjaffry/model-routing-with-adk-jev](https://github.com/sjaffry/model-routing-with-adk-jev) | 0 | 0 | 구글 ADK 2.0 워크플로에서 들어온 프롬프트를 적절한 제미나이 모델로 분기하는 라우팅 예제다.<br>작업을 완수할 수 있는 가장 비용 효율적인 모델로 fast와 powerful 중 하나를 고르게 한다.<br>텍스트 생성 과정 없이 단일 순전파로 선택지와 보정 확률을 얻어 워크플로 조건부 분기에 활용한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
+| [SkyNet-Hackaton/AI](https://github.com/SkyNet-Hackaton/AI) | 0 | 0 | SkyNet Core 시스템과 연동하여 사용자 발화의 의도와 동작을 분석하는 독립형 지능형 분석 서비스다.<br>사용자 발화에 대한 의도 분류에는 Noul을 쓰고 취해야 할 동작 결정에는 Choice를 써서 판단한다.<br>클라우드 Jev와 LLM 외에도 로컬 머신러닝 폴백과 사실 보호 정책을 두어 충돌 시 로컬 규칙을 우선한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [sophist0/hackathon_q4_2026](https://github.com/sophist0/hackathon_q4_2026) | 0 | 0 | 질문 트리를 따라 프롬프트를 분류하고 백엔드별 판단 결과를 기록하는 프레임워크다.<br>주어진 상태와 질문 트리 단계마다 예 혹은 아니오를 판정하는 noul 질문을 던져 분류한다.<br>내부 모듈은 네트워크를 직접 호출하지 않고 호출자가 주입한 transport 함수로 Jev와 Clef를 호출한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [StarKly1/antigravity-effort-guard](https://github.com/StarKly1/antigravity-effort-guard) | 0 | 0 | 사용자 프롬프트의 난이도를 분석해 Antigravity의 사고 비용과 모델 추론 강도를 조절하는 플러그인이다.<br>프롬프트 요구 수준을 choice로 low, medium, high 중 하나로 판별하고 병렬 noul로 복잡도 신호를 측정한다.<br>외부 의존성 없이 Node.js 내장 모듈만 쓰며 2.5초 타임아웃 시 작업을 차단하지 않는 fail-open 방식으로 작동한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [steve-swanson/work-skills](https://github.com/steve-swanson/work-skills) | 0 | 0 | 개발자가 코딩 에이전트를 이용해 구현 계획 수립부터 작업 실행, 코드 리뷰까지 처리하도록 돕는 에이전트 스킬 모음이다.<br>하위 에이전트 작업에 적합한 모델이 무엇인지와 해당 모델에 부여할 추론 강도(effort level)를 무엇으로 할지 선택형 질문(choice)으로 묻는다.<br>Jev API에 저장소 코드를 올리지 않고 작업 요약과 모델 목록만 보내며, API 응답이 늦거나 실패하면 메인 에이전트가 자체 규칙으로 모델을 결정한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [stilllostinla/pi-pocket-pipelines](https://github.com/stilllostinla/pi-pocket-pipelines) | 0 | 0 | Pi Pocket 환경에서 병렬 에이전트와 분기 흐름을 캔버스 위에서 조립하고 실행하는 시각적 파이프라인 확장 도구다.<br>자연어로 주어지는 텍스트의 분류 항목이나 예/아니오 판별, 점수 수준을 질문해 다음 실행 경로를 결정한다.<br>모든 실행 상태를 체크포인트로 저장해 서버가 재시작되어도 파이프라인이 중단 지점부터 그대로 이어진다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [taufikterdidik/lgllm](https://github.com/taufikterdidik/lgllm) | 0 | 0 | 여러 LLM 공급자 앞단에서 요청 형식 변환과 장애 복구 폴백을 처리하는 경량 Go 기반 프록시다.<br>README에 판단 지점 설명이 없다.<br>CGO 없이 단일 정적 바이너리로 동작하며 버퍼링 없는 스트리밍 전달과 설정 실시간 반영을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [Thakshil/routelab](https://github.com/Thakshil/routelab) | 0 | 0 | 사용자 질문의 복잡도를 분류해 적절한 모델 티어를 선택해 주는 라우터 도구다.<br>사용자 질문의 난이도가 simple, medium, complex 중 어디에 해당하는지 choice 방식으로 판단하게 한다.<br>Jev의 확신도가 기준치 미만이면 티어를 한 단계 높이고, 모델을 직접 호출해 답변을 생성하지는 않는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [tikhonroschupkin-lang/smart-llm-router](https://github.com/tikhonroschupkin-lang/smart-llm-router) | 0 | 0 | SimpleQA 벤치마크 질문을 비싼 모델과 저렴한 모델 중 어디로 보낼지 결정해 비용과 정답률을 최적화하는 라우터 실험 리포다.<br>질문을 어떤 모델로 처리할지 선택하거나, 생성된 답변이 답변 거부 상태인지 여부 등을 확률로 판별하도록 요청한다.<br>고성능 모델이 거부했을 때만 추측 모드로 다시 묻는 캐스케이드 방식과 복수 프롬프트 앙상블로 랜덤 라우터 대비 비용 효율을 개선했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [ttdua/pi-jev-pilot](https://github.com/ttdua/pi-jev-pilot) | 0 | 0 | Pi 코딩 에이전트에서 프롬프트별 사고 수준을 조정하고 서브에이전트 모델을 라우팅해 주는 확장 도구다.<br>프롬프트별 추론 노력 수준, 서브에이전트에 적합한 모델 등급, 필요한 스킬 하나와 작업 분할 전략을 판단한다.<br>타임아웃이나 API 오류가 생기면 기존 설정을 그대로 유지한 채 바로 넘어가는 페일 오픈 방식으로 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [underactive/pi-topping-routesense](https://github.com/underactive/pi-topping-routesense) | 0 | 0 | pi 코딩 어시스턴트에서 사용자 요청의 복잡도에 따라 실제 처리할 LLM 모델을 골라주는 라우팅 가상 모델 확장 기능이다.<br>사용자의 최근 질문과 대화 이력을 바탕으로 요청을 처리하기에 가장 알맞은 성능 등급(티어)을 분류하도록 판단을 맡긴다.<br>별도 프록시 서버 없이 pi의 가상 모델 API를 직접 구현해 동작하며, Jev 자격 증명이 없으면 휴리스틱 점수 계산기로 자동 전환된다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
-| [Valkea/System1Router](https://github.com/Valkea/System1Router) | 0 | 0 | Claude Code나 OpenCode 사용자가 프롬프트마다 적합한 추론 노력 수준을 자동으로 조절하도록 돕는 도구다.<br>최근 대화 맥락과 사용자 입력을 바탕으로 필요한 추론 노력 수준을 low부터 max 중에서 선택하게 한다.<br>로컬에서 가벼운 분류 모델로 빠르게 추론 수준만 바꿔서 기존 모델의 프롬프트 캐시를 그대로 유지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Verrat0/s1gate](https://github.com/Verrat0/s1gate) | 0 | 0 | 코딩 에이전트와 LLM 게이트웨이가 캐시 효율과 작업 복잡도에 맞춰 모델을 선택하도록 돕는 2단계 라우팅 엔진이다.<br>민감 정보가 가려진 요청 내용을 바탕으로 작업 도메인, 복잡도 점수, 오케스트레이터 모델 사용 여부 확률을 판단하게 한다.<br>프롬프트 캐시 파기 비용을 고려해 세션을 고정하고, 벤치마크 기반 결정론적 파레토 점수로 실제 모델을 고른다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
 | [vijay0707/limen](https://github.com/vijay0707/limen) | 0 | 0 | 개발자가 모델이 반환한 확률값에 임계값 정책을 적용해 실행, 기권, 격상의 세 가지 상태로 결정을 내리도록 돕는 파이썬 라이브러리다.<br>지원 티켓의 긴급 여부나 담당 팀, 작업 위험도처럼 미리 정의한 질문 세트에 대해 모델이 예·아니오 확률이나 선택지를 고르도록 묻는다.<br>판단이 애매한 구간을 명시적 기권 상태로 분류해 비용이 드는 LLM이나 사람에게 넘기도록 구성하고 여러 질문을 한 번에 평가한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [vitorGgC569/Oxta-Decision-Liquid](https://github.com/vitorGgC569/Oxta-Decision-Liquid) | 0 | 0 | 기존 대규모 언어 모델 없이 밑바닥부터 학습하여 TypeSafe System One 규격 호환 API 서버를 띄울 수 있는 1억 1500만 파라미터 경량 결정 모델이다.<br>스팸 여부나 독성 발언 같은 분류 문제부터 사용자 발화의 의도 선택과 감정 등급 평가까지 다양한 입력 상태에 대한 선택지나 확률을 묻는다.<br>포트 해밀토니안 리퀴드 신경망 동역학을 적용하고 린으로 수식 검증을 마쳤으며 지연 시간을 1밀리초 미만으로 낮췄다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [WesleySmits/spark-jev-email-triage](https://github.com/WesleySmits/spark-jev-email-triage) | 0 | 0 | Spark CLI와 TypeSafe Jev를 연동하여 수신 이메일을 분류하고 인간이 검토할 수 있는 TanStack Start 기반의 이메일 트리아지 웹 앱이다.<br>최소화된 이메일 스레드 내용을 바탕으로 이메일의 분류 카테고리와 처리 우선순위 레이블을 판단하도록 요청한다.<br>모델 분류값과 인간의 검토 결정을 SQLite에 분리 저장해 인간의 결정을 우선하며, 명시적 승인 전까지 실제 메일을 변경하지 않는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
-| [writersrinivasan/jev-thepotential](https://github.com/writersrinivasan/jev-thepotential) | 0 | 0 | 개발자가 TypeSafe JEV 모델의 동작 원리와 활용 방식을 둘러볼 수 있는 Next.js 기반 학습용 웹 애플리케이션이다.<br>하이브리드 파이프라인에서 입력 요청을 즉시 처리할지, LLM 초안으로 넘길지, 사람 검토로 보낼지 결정한다.<br>실습 환경에서 Groq API로 JEV의 출력 형식을 모사해 별도의 JEV 키 없이도 워크플로를 체험할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [x-mesh/raindrop-autosort](https://github.com/x-mesh/raindrop-autosort) | 0 | 0 | 웹페이지 내용을 바탕으로 Raindrop.io에 북마크를 저장할 때 적절한 컬렉션과 태그를 자동으로 골라주는 크롬 확장 프로그램이다.<br>페이지 텍스트를 분석해 사용자가 지정한 조건 목록 중 알맞은 컬렉션을 고르고 각 태그가 부합하는지 예/아니오 확률로 판단한다.<br>판단 신뢰도가 기준치 미만이면 대체 컬렉션에 넣으며, 사용자가 팝업에서 수정한 이력을 바탕으로 정적 분류 규칙을 제안한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [yario-ai/dsh-route-keeper](https://github.com/yario-ai/dsh-route-keeper) | 0 | 0 | DeepSeek Harness에서 기본 모델을 고정해 쓰다가 오류 시 대체 모델로 안전하게 넘겨 작업을 이어가게 돕는 플러그인이다.<br>기본 모델에서 오류나 할당량 초과가 발생했을 때 다음에 시도할 권장 대체 모델 라우트를 묻는다.<br>유료 상태 확인 요청 없이 실제 요청으로 복귀를 시험하며 미완성 출력 블록은 강제로 합치지 않고 안전하게 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
 | [yasaman1994/metis-gateway](https://github.com/yasaman1994/metis-gateway) | 0 | 0 | metis-gateway는 사용자의 LLM 요청을 분석해 적절한 모델 티어로 라우팅하고 캐시와 장애 조치를 관리하는 미들웨어 게이트웨이다.<br>입력 요청의 의도가 단순 템플릿 처리나 상담원 연결 대상인지 분류하고 작업 난이도에 알맞은 0에서 4까지의 모델 복잡도 티어를 선택한다.<br>구체적인 모델 이름 대신 추상화된 티어로 예측하며 ONNX 모델이 없을 때도 휴리스틱 규칙으로 즉시 대체되어 중단 없이 동작한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
@@ -927,12 +927,14 @@
 | [vitas/dsh-jev-subagent-dispatch](https://github.com/vitas/dsh-jev-subagent-dispatch) | 1 | 0 | DeepSeek Harness에서 일상적 작업을 저렴한 서브에이전트 모델로 위임하도록 추천하는 플러그인이다.<br>작업의 난이도나 위험도 등 작업 특성에 관한 질문들을 choice/score/noul 형식으로 판단한다.<br>위임을 강제하지 않고 조언으로 주입하며 호출 전 도구와 위임 깊이 등 가용 조건을 검증해 불필요한 호출을 막는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-03 |
 | [xingzhen199186/dsh-subagent-custom](https://github.com/xingzhen199186/dsh-subagent-custom) | 1 | 1 | DeepSeek Harness에서 고비용 주 모델 낭비를 막기 위해 작업 속성에 맞춰 보조 에이전트의 모델을 지정하고 분류하는 플러그인이다.<br>작업 내용이 어떤 업무 범주에 속하는지, 요구되는 작업량과 영향 범위 및 고위험 여부를 구조화된 결과로 판별하도록 묻는다.<br>DSH의 요청 훅을 가로채 모델과 추론 강도를 강제로 덮어쓰며 민감 정보 정규식 마스킹과 타임아웃 시 기본 모델로 넘기는 안전장치를 뒀다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [YYTbit/dsh-plugin-jev-router](https://github.com/YYTbit/dsh-plugin-jev-router) | 1 | 0 | DeepSeek Harness 코딩 에이전트에서 턴마다 적합한 모델과 추론 강도를 골라 비용을 줄이는 라우팅 플러그인이다.<br>현재 대화 요약과 도구 실행 내역을 보고 여러 모델과 추론 강도 후보 중 어떤 것이 적절한지 choice 형식으로 선택하게 한다.<br>규칙 기반 에스컬레이션과 빠른 경로를 먼저 거치고, 영수증 로그에 결정 분포를 기록해 무비용으로 재시뮬레이션할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-03 |
-| [Pukujan/agent-custom-setup](https://github.com/Pukujan/agent-custom-setup) | 3 | 0 | Execution coordination for multi-agent work on one repository: the multi-agent hotload pack (join-order roles, boss lease + claim queue, agent-less watchdog, proposals -&gt; PRs). ACS runs tickets; it does not log them (OIO), own continuity (PCM), write prose (CGM), own versions (train), or decide between agents (JEV, parked). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
+| [ddlaws0n/jevportfolio](https://github.com/ddlaws0n/jevportfolio) | 2 | 0 | 1,000 synthetic SaaS accounts, 6,000 constrained judgments from TypeSafe's Jev, and ordinary TypeScript deciding who needs a human today. TanStack Start on Bun. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [mraghakhani/pi-triage-router](https://github.com/mraghakhani/pi-triage-router) | 2 | 0 | Model triage for Pi: a local or remote classifier sorts each request, then a deterministic benchmark-and-price policy picks the execution model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-27 |
+| [Pukujan/agent-custom-setup](https://github.com/Pukujan/agent-custom-setup) | 3 | 0 | Execution coordination for multi-agent work on one repository: the multi-agent hotload pack (join-order roles, boss lease + claim queue, agent-less watchdog, proposals -&gt; PRs). ACS runs tickets; it does not log them (OIO), own continuity (PCM), write prose (CGM), own versions (train), or decide between agents (JEV, parked). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [54yyyu/rev](https://github.com/54yyyu/rev) | 2 | 1 | Typed decisions from a frozen open model, one forward pass; a local Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
 | [AABBAASS1/jev-router](https://github.com/AABBAASS1/jev-router) | 2 | 1 | Route any task to the right AI agent in under 1 second using Jev (TypeSafe System One). Supports Claude, ChatGPT, Cursor, and Antigravity with auto-launch on macOS, Windows, and Linux. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [aldinelabs/trutina](https://github.com/aldinelabs/trutina) | 2 | 0 | trutina-4b: a typed decision model with calibrated per-option probabilities in one forward pass | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
 | [alexandru/opencode-shell-safety](https://github.com/alexandru/opencode-shell-safety) | 2 | 1 | OpenCode v2 plugin that blocks unsafe shell commands (via Jev) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
+| [Andrea-Bruno/harness-superfast](https://github.com/Andrea-Bruno/harness-superfast) | 2 | 0 | Decision Gate: a System One front-door model that speeds up AI agent harnesses. White paper + implementation guide by Andrea Bruno (CC BY 4.0). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Anmol8835/Token_Mining](https://github.com/Anmol8835/Token_Mining) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-18 |
 | [Ayush0054/metis](https://github.com/Ayush0054/metis) | 2 | 0 | Metis: automatic GitHub issue triage powered by TypeSafe AI Jev. A reusable GitHub Action. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [bitomule/jevi](https://github.com/bitomule/jevi) | 2 | 0 | Ask typed questions about a text and branch on the answer. A shell front end for TypeSafe's Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
@@ -944,6 +946,7 @@
 | [dansya-arsana/jev-harness](https://github.com/dansya-arsana/jev-harness) | 2 | 0 | Jev (TypeSafe) as the decision layer for Claude Code: permission gate, skill routing, conditional instructions, effort-tiered subagents, context packs. Tested PoC with evals. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [derrickqin/litellm-gemini-laya-router](https://github.com/derrickqin/litellm-gemini-laya-router) | 2 | 0 | Experimental LiteLLM hook that routes Antigravity CLI asks to the right Gemini model on Vertex AI, with Laya running locally | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
 | [DevvGwardo/ghost-route](https://github.com/DevvGwardo/ghost-route) | 2 | 1 | Flock-camera-aware privacy navigation: see ALPR cameras near you and get driving routes ranked by camera exposure (TypeSafe Jev ranking + heuristic fallback). Paste your own key, find clean routes. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
+| [dipseth/decision-pipeline](https://github.com/dipseth/decision-pipeline) | 2 | 0 | Let models estimate. Let code decide. Let people correct it later. A TypeScript core for traceable, tunable LLM features. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [enesozturk/intentbar](https://github.com/enesozturk/intentbar) | 2 | 0 | Natural-language navigation for your command palette. Type what you want, land on the right page — the model classifies into your own route list, never writes URLs. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-17 |
 | [exponen-agi/jev-playground](https://github.com/exponen-agi/jev-playground) | 2 | 0 | a simulated playground along with actual code samples scenario-based examples | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
 | [FirasSX914/Janus](https://github.com/FirasSX914/Janus) | 2 | 0 | Measure when to use Jev and other models on your data, then route accordingly. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
@@ -1004,9 +1007,10 @@
 | [zarruk/jev-local-casanorte](https://github.com/zarruk/jev-local-casanorte) | 2 | 1 | Demo local de Jev: carga Excel, decisiones con probabilidades y exportación. Front y servidor Node sin npm install. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [ZHUBoer/ego-jev](https://github.com/ZHUBoer/ego-jev) | 2 | 0 | Complete browser tasks with Ego Lite and actively call Jev for semantic target selection, filtering, ranking, classification and text evidence judgments. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-19 |
 | [conan-8/crazyAgent](https://github.com/conan-8/crazyAgent) | 2 | 0 | DeepSeek V4.1 Flash 1017-optimised Chrome/Edge browser agent with guarded actions and Google Docs editing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
-| [KanavjeetS/Equilibrium-Latent-MoE-Decision-Engine-ELMDE-](https://github.com/KanavjeetS/Equilibrium-Latent-MoE-Decision-Engine-ELMDE-) | 2 | 0 | Non-Autoregressive Decision Intelligence with Exact Manifold Projection &amp; Conformal Risk Guarantees | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [ferraroroberto/local-llm-hub](https://github.com/ferraroroberto/local-llm-hub) | 2 | 0 | playground to use different local LLM models as a API hub | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [generic-automation-and-it/smooth-ai-report-review](https://github.com/generic-automation-and-it/smooth-ai-report-review) | 2 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
+| [KanavjeetS/Equilibrium-Latent-MoE-Decision-Engine-ELMDE-](https://github.com/KanavjeetS/Equilibrium-Latent-MoE-Decision-Engine-ELMDE-) | 2 | 0 | Non-Autoregressive Decision Intelligence with Exact Manifold Projection &amp; Conformal Risk Guarantees | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
+| [dantedeprenda/routing-success-prediction](https://github.com/dantedeprenda/routing-success-prediction) | 1 | 0 | Predicting LLM success is not enough for routing — code, pre-registrations and results | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [difflabai/stillwatch](https://github.com/difflabai/stillwatch) | 1 | 0 | Protect your attention: a decision model finds what matters across live events from your apps, with persistent modals and better notifications | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-27 |
 | [0113-xuan/FinSim-Core](https://github.com/0113-xuan/FinSim-Core) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [01Joseph-Hwang10/pi-jev-router-pro](https://github.com/01Joseph-Hwang10/pi-jev-router-pro) | 0 | 0 | Single-surface TypeSafe Jev model router for the Pi coding agent: one virtual model (jev/auto) with judgment routing, mid-turn transient fallback, and first-class routing profiles. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
@@ -1025,22 +1029,22 @@
 | [adarshbaburaj/Egocheck](https://github.com/adarshbaburaj/Egocheck) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [adelvillar1/sys1](https://github.com/adelvillar1/sys1) | 0 | 0 | Reusable System One decision-model abstraction: Jev, GLiNER-2.5-Decide, local GLiNER2, ModernBERT behind one Python API + HTTP service. Stdlib-only. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [adibirzu/llm-router-axi](https://github.com/adibirzu/llm-router-axi) | 0 | 0 | AXI: policy-driven LLM router that turns a task descriptor plus live usage into one harness/model/effort decision with fallback chain and spawn flags | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [Aditya-2629/carrer-gps-asessment](https://github.com/Aditya-2629/carrer-gps-asessment) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Aditya-2629/carrer-gps-asessment](https://github.com/Aditya-2629/carrer-gps-asessment) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [advaithajith-coder/parser-ai](https://github.com/advaithajith-coder/parser-ai) | 0 | 0 | AI accounts payable invoice processing with TypeSafe Jev judgment and a versioned decision engine (FastAPI, React, LLM) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [ahmed35636/jev-triage](https://github.com/ahmed35636/jev-triage) | 0 | 0 | Windows event classification and confidence-aware review routing with TypeSafe Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
-| [ai-ecoverse/slicc-agent](https://github.com/ai-ecoverse/slicc-agent) | 0 | 0 | SLICC agent core: session storage in wasm SQLite, remoting, compaction, and pi extensions | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [ai-ecoverse/slicc-agent](https://github.com/ai-ecoverse/slicc-agent) | 0 | 0 | SLICC agent core: session storage in wasm SQLite, remoting, compaction, and pi extensions | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [ai-ecoverse/slicc-ortllama](https://github.com/ai-ecoverse/slicc-ortllama) | 0 | 0 | Built-in ort-llama server: ONNX Runtime from OPFS with OpenAI-compatible APIs on a fake localhost | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [ai-harness-labs/.github](https://github.com/ai-harness-labs/.github) | 0 | 0 | Organization profile and architecture map for AI Harness Labs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [aiii-dot-id/aii-codequality-plugin](https://github.com/aiii-dot-id/aii-codequality-plugin) | 0 | 0 | Source code quality checks and model-based review for AII OS. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [aintpu/ntpu-ai-assistant](https://github.com/aintpu/ntpu-ai-assistant) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [akhileshrangani4/Frostline](https://github.com/akhileshrangani4/Frostline) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [akiraNuma/jev-experiments](https://github.com/akiraNuma/jev-experiments) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [akleizor/iphone-pilot](https://github.com/akleizor/iphone-pilot) | 0 | 0 | Drive a real iPhone over Wi-Fi from an AI agent: tap, type, read the screen, run goal-driven flows. Command: iphone-pilot (alias iph). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [akleizor/iphone-pilot](https://github.com/akleizor/iphone-pilot) | 0 | 0 | Drive a real iPhone over Wi-Fi from an AI agent: tap, type, read the screen, run goal-driven flows. Command: iphone-pilot (alias iph). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [akulafb/osra](https://github.com/akulafb/osra) | 0 | 0 | 3D/2D family tree app with hardware-accelerated graphics and mechanism for controlled growth of members | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [alancapco/aiintel](https://github.com/alancapco/aiintel) | 0 | 0 | AI Intelligence Center | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [aleadag/agent-steward](https://github.com/aleadag/agent-steward) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [alejandroparis17/router-jev](https://github.com/alejandroparis17/router-jev) | 0 | 0 | Claude Code hook and skill that routes each task to the model best suited to its weight: Claude, Codex or Antigravity. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [Alex6460064/observatoire-economique-pays-basque](https://github.com/Alex6460064/observatoire-economique-pays-basque) | 0 | 0 | Observatoire économique automatisé du Pays Basque : Sirene, BODACC, BMO → DuckDB → tableau de bord statique | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Alex6460064/observatoire-economique-pays-basque](https://github.com/Alex6460064/observatoire-economique-pays-basque) | 0 | 0 | Observatoire économique automatisé du Pays Basque : Sirene, BODACC, BMO → DuckDB → tableau de bord statique | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [alexkhomenko/agentic-judgement-benchmark](https://github.com/alexkhomenko/agentic-judgement-benchmark) | 0 | 0 | Agentic judgement evaluator | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [Alinme-Co/ComplaintTriage](https://github.com/Alinme-Co/ComplaintTriage) | 0 | 0 | Complaint classification and QA routing with Jev decision models, structured predictions, confidence scores, and rule-based escalation. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [AliUraish/FableCast](https://github.com/AliUraish/FableCast) | 0 | 0 | A bedtime story that draws itself while it is told: Claude writes and directs, Jev routes every line, ElevenLabs performs it with emotion, tone and pace, and a pen sketches it live. Built at Night Hack. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
@@ -1053,7 +1057,7 @@
 | [AndreaDAmicis22/Jev_vs_LLM_benchmark](https://github.com/AndreaDAmicis22/Jev_vs_LLM_benchmark) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [Andreas440/SillyTavern-Speaker-Router](https://github.com/Andreas440/SillyTavern-Speaker-Router) | 0 | 0 | Use a decision model to decide the next speaker in group chat. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [ani6439walc/openclaw-plugin-typesafe](https://github.com/ani6439walc/openclaw-plugin-typesafe) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [antoniogsouzaag/orbita](https://github.com/antoniogsouzaag/orbita) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [antoniogsouzaag/orbita](https://github.com/antoniogsouzaag/orbita) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Antony-12s/hermes-jev-quota-routing](https://github.com/Antony-12s/hermes-jev-quota-routing) | 0 | 0 | TypeSafe Jev picks the model for Hermes Agent (main chat + subagents) with a Claude-to-Codex quota fallback | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [anwaroodin/job-tracker](https://github.com/anwaroodin/job-tracker) | 0 | 0 | A personal job-application tracker and auto filler built on React Router 7 and deployed to Cloudflare Workers. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [ApoloEducation/apolo-v2](https://github.com/ApoloEducation/apolo-v2) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
@@ -1061,20 +1065,22 @@
 | [apramodk/AuthorsIntent](https://github.com/apramodk/AuthorsIntent) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [Aravindh-dev12/cieav-personal-agent](https://github.com/Aravindh-dev12/cieav-personal-agent) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [areeb26/Laya](https://github.com/areeb26/Laya) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [artifact-keeper/ak-bot](https://github.com/artifact-keeper/ak-bot) | 0 | 0 | JEV-powered decision bots for the artifact-keeper org | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [artifact-keeper/ak-bot](https://github.com/artifact-keeper/ak-bot) | 0 | 0 | JEV-powered decision bots for the artifact-keeper org | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [arunpune/von-fault-diagnosis-poc](https://github.com/arunpune/von-fault-diagnosis-poc) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [aschi-marksetai/smart-router](https://github.com/aschi-marksetai/smart-router) | 0 | 0 | Routes delegated coding tasks to the right harness and model, spawns it, and hands back a resumable session | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [aschi-marksetai/smart-router](https://github.com/aschi-marksetai/smart-router) | 0 | 0 | Routes delegated coding tasks to the right harness and model, spawns it, and hands back a resumable session | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [AsHeish/BYOK](https://github.com/AsHeish/BYOK) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [Asterbons/Provision-type-classification](https://github.com/Asterbons/Provision-type-classification) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
+| [athenawin00-boop/lorebook-triage](https://github.com/athenawin00-boop/lorebook-triage) | 0 | 0 | 로어북이 커질수록 캐릭터가 멍청해지는 문제를 해결하는 SillyTavern 확장 — 매 턴 필요한 항목만 판정해서 주입합니다 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [attraction-final/attraction-reservation](https://github.com/attraction-final/attraction-reservation) | 0 | 2 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [badpx/Laya-Vision](https://github.com/badpx/Laya-Vision) | 0 | 0 | Vision-modality-capable Laya. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [BAIKEMARK/amnesty-site](https://github.com/BAIKEMARK/amnesty-site) | 0 | 0 | B站公开评论与私信抓取，规则 + Jev 判定生成赦免名单站点 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [BAIKEMARK/amnesty-site](https://github.com/BAIKEMARK/amnesty-site) | 0 | 0 | B站公开评论与私信抓取，规则 + Jev 判定生成赦免名单站点 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [batbilguun44/toktok_chatbot](https://github.com/batbilguun44/toktok_chatbot) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [belentani7/mimo_patch](https://github.com/belentani7/mimo_patch) | 0 | 0 | Enrutador de Sistema 1 en un único archivo Python: decide si una acción es segura antes de llamar a un LLM caro. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [benbooth493/factory](https://github.com/benbooth493/factory) | 0 | 0 | An opinionated Software Factory | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [BenedekMolnarVito/systemone-microcircuit](https://github.com/BenedekMolnarVito/systemone-microcircuit) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
+| [bhadkamkar9snehil/Nexus](https://github.com/bhadkamkar9snehil/Nexus) | 0 | 0 | Agent Bridge to give agents various toold | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [bhavika-vk/agentic-rag-router](https://github.com/bhavika-vk/agentic-rag-router) | 0 | 0 | Agentic RAG over OpenAI docs, 10-K filings, and web search: sub-query planning, Jev vs. LLM router evaluation (accuracy, safety, speed, cost), and a role-aware semantic cache with RBAC. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
-| [BillJr99/llmproxy](https://github.com/BillJr99/llmproxy) | 0 | 0 | OpenAI-compatible HTTP proxy that aggregates multiple LLM providers behind a single endpoint; routes requests by provider-prefix in the model name to Anthropic, OpenAI, Ollama, and others. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [BillJr99/llmproxy](https://github.com/BillJr99/llmproxy) | 0 | 0 | OpenAI-compatible HTTP proxy that aggregates multiple LLM providers behind a single endpoint; routes requests by provider-prefix in the model name to Anthropic, OpenAI, Ollama, and others. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [BjBodner/decision-levers](https://github.com/BjBodner/decision-levers) | 0 | 0 | Information, not instructions: tested prompting levers for typed decision models (independent; not affiliated with TypeSafe) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [bluewakame/donguriko-live](https://github.com/bluewakame/donguriko-live) | 0 | 0 | コメントにローカルAIが返事をして、Live2Dアバターが喋る自動配信ボット。Ollama + IrodoriTTS + OBS。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [bobbywzl/unitos](https://github.com/bobbywzl/unitos) | 0 | 0 | Unified toolbox of everything needed to dissect and understand content | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
@@ -1088,32 +1094,31 @@
 | [budityw23/fhir_jev](https://github.com/budityw23/fhir_jev) | 0 | 0 | Typed AI decision layer for FHIR R4 data using TypeSafe AI's Jev: quality scoring, Bundle routing and notifiable-disease detection. 95% routing accuracy on 204 labelled records. Synthetic data. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [builtbyd3v/kuro](https://github.com/builtbyd3v/kuro) | 0 | 0 | A TypeScript Manifest V3 Chrome extension for ADHD readers with bionic word bolding, a zooming focus reader, and bring-your-own-key AI summaries. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [bunnyyxtan/vivolith](https://github.com/bunnyyxtan/vivolith) | 0 | 1 | VIVOLITH: a 3D market town where the economy is the gameplay. NEAR testnet merchants, NEAR AI decisions. NEAR Hackathon 2026, Games track. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
-| [bwinken/llm-gateway](https://github.com/bwinken/llm-gateway) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [bwinken/llm-gateway](https://github.com/bwinken/llm-gateway) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [cabi/pi-irc](https://github.com/cabi/pi-irc) | 0 | 0 | IRC as the communication bus for pi agents and humans — RFC 2812 client-side pi extension with background bootstrap, roster, and one lean irc tool | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [caelis-labs/tiny-magpie](https://github.com/caelis-labs/tiny-magpie) | 0 | 0 | A reduced Magpie fork: multi-provider model gateway, compatible plugins, and a focused desktop and Web GUI. MIT licensed. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
-| [carlosgmt/curio](https://github.com/carlosgmt/curio) | 0 | 0 | Curio — curiosity meets curation. A self-organizing card-based brain dump. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [carlosgmt/curio](https://github.com/carlosgmt/curio) | 0 | 0 | Curio — curiosity meets curation. A self-organizing card-based brain dump. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [cenkergultekin/cenkbot](https://github.com/cenkergultekin/cenkbot) | 0 | 0 | An embeddable portfolio chatbot with local RAG, OpenRouter and optional Jev review. Your content, your voice, your website. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [charetterat/awesome-laya](https://github.com/charetterat/awesome-laya) | 0 | 0 | Runtimes, language ports, servers, MCP connectors &amp; apps for Laya — the open, non-autoregressive System 1 decision engine. 29 repos, verified. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [chase-grey/my-brain](https://github.com/chase-grey/my-brain) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [ChaudhariKshitij/Decision-Router](https://github.com/ChaudhariKshitij/Decision-Router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
-| [cheahhl814/herdr-lab](https://github.com/cheahhl814/herdr-lab) | 0 | 0 | herdr-lab — workflow skill for coding agents: safe herdr delegation (pane-first launch, verified completion, provider/model preflight, task-tier matching, parallel delegation, multi-agent debate) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [ChefTaco/Emberpath](https://github.com/ChefTaco/Emberpath) | 0 | 0 | OpenAI-compatible model gateway with provider routing, failover, quotas and traces | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [ChaudhariKshitij/Decision-Router](https://github.com/ChaudhariKshitij/Decision-Router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [cheahhl814/herdr-lab](https://github.com/cheahhl814/herdr-lab) | 0 | 0 | herdr-lab — workflow skill for coding agents: safe herdr delegation (pane-first launch, verified completion, provider/model preflight, task-tier matching, parallel delegation, multi-agent debate) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [ChefTaco/Emberpath](https://github.com/ChefTaco/Emberpath) | 0 | 0 | OpenAI-compatible model gateway with provider routing, failover, quotas and traces | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [chialab/system-one-italian-tests](https://github.com/chialab/system-one-italian-tests) | 0 | 0 | A suite to test System One AI models against italian inputs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [chinesepowered/hack-mlhaie](https://github.com/chinesepowered/hack-mlhaie) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [choko510/jev-browser-py](https://github.com/choko510/jev-browser-py) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [ckyong826/Supplier-Flow-RAG](https://github.com/ckyong826/Supplier-Flow-RAG) | 0 | 0 | AI Powered Automation B2B Wholesaler Website | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [clarencechien/jevlike](https://github.com/clarencechien/jevlike) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [clasen/Jevers](https://github.com/clasen/Jevers) | 0 | 0 | Chainable decision models (Jev, d1, pplx-decider, GLiDE, Decision-1, OpenAI Decisions) with fallback and multimodal input | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
-| [Cloud-Computing-Oy/cco-llm-router](https://github.com/Cloud-Computing-Oy/cco-llm-router) | 0 | 0 | Shared LLM-router package for Cloud-Computing-Oy services (Anthropic / Google / OpenAI / Groq / OpenRouter / Ollama + Cohere rerank) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Cloud-Computing-Oy/cco-llm-router](https://github.com/Cloud-Computing-Oy/cco-llm-router) | 0 | 0 | Shared LLM-router package for Cloud-Computing-Oy services (Anthropic / Google / OpenAI / Groq / OpenRouter / Ollama + Cohere rerank) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [cloud-itonami/itonami-agent](https://github.com/cloud-itonami/itonami-agent) | 0 | 0 | itonami agent（正本）: Otehon .cljc core, Native selfhost migration, and the Tauri v3 Android app. Moved from kotoba-lang/itonami-agent 2026-11-18 (AWAI-3327). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [CMaintz/jev-tools](https://github.com/CMaintz/jev-tools) | 0 | 0 | TypeScript tools built on TypeSafe AI's Jev: an agent tool-call guardrail, a GitHub issue-triage Action, and a bulk classification CLI (npm workspaces monorepo). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [cognitive-agents-uc3m/aclaracion_expresiones_deicticas](https://github.com/cognitive-agents-uc3m/aclaracion_expresiones_deicticas) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [community-ports/typesafeai-sdk-rust-community](https://github.com/community-ports/typesafeai-sdk-rust-community) | 0 | 0 | Community-built Rust SDK for the TypeSafe AI API (System One / Jev). A port of typesafe-sdk-python | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [CooLCHI-gun/CooLRouter](https://github.com/CooLCHI-gun/CooLRouter) | 0 | 0 | Local-first tiered LLM routing: one request, one intent, one faculty. Cost-aware dispatch across local and cloud with a fail-closed privacy guard. Measured prompt-cache economics, reproducible probes, and an honest account of what it does not solve. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
-| [CoresoftHQ/pi-litellm-autorouter](https://github.com/CoresoftHQ/pi-litellm-autorouter) | 0 | 0 | LiteLLM auto-router, running in Pi | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [CR0ZER/NHL-Predictor](https://github.com/CR0ZER/NHL-Predictor) | 0 | 0 | Prédiction des matchs NHL (modèle xG, actualité lue par LLM + Jev) et simulation de paris fictifs à mise fixe, mise à jour chaque jour par GitHub Actions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [CrowBe/weave](https://github.com/CrowBe/weave) | 0 | 0 | Agent Harness for System One model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
-| [CTRL-Neo-Studios/model-chat-studio](https://github.com/CTRL-Neo-Studios/model-chat-studio) | 0 | 0 | A Studio for Chatting with Large Language Models. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [CTRL-Neo-Studios/model-chat-studio](https://github.com/CTRL-Neo-Studios/model-chat-studio) | 0 | 0 | A Studio for Chatting with Large Language Models. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [daibenzhe/dsh-decision](https://github.com/daibenzhe/dsh-decision) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [daisbrown/bat-dashboard](https://github.com/daisbrown/bat-dashboard) | 0 | 0 | Local-first dashboard for bills, Gmail notices, and email lookouts | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [danekkalivoda/jev-skill](https://github.com/danekkalivoda/jev-skill) | 0 | 0 | Agent skill: route subagent tasks to the cheapest capable model via TypeSafe Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
@@ -1123,18 +1128,16 @@
 | [danielsamo-se/receipt-intelligence](https://github.com/danielsamo-se/receipt-intelligence) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [Daniiell03/Sistemas_Inteligentes_de_borde_EdgeAI](https://github.com/Daniiell03/Sistemas_Inteligentes_de_borde_EdgeAI) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [danpeg/pebble-ring-router](https://github.com/danpeg/pebble-ring-router) | 0 | 0 | Talk to your Claude Code sessions with the Pebble Index 01 ring | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
-| [dantedeprenda/routing-success-prediction](https://github.com/dantedeprenda/routing-success-prediction) | 0 | 0 | Predicting LLM success is not enough for routing — code, pre-registrations and results | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [dantetekanem/pi-jev-lazy-load](https://github.com/dantetekanem/pi-jev-lazy-load) | 0 | 0 | Lazy-load Pi tools and skills with optional Jev relevance classification. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [danutzcodrescu/podcast-checker](https://github.com/danutzcodrescu/podcast-checker) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [DarkLvrd/model-router](https://github.com/DarkLvrd/model-router) | 0 | 0 | Pi coding-agent extension: an LLM classifier sizes each message and routes small jobs to cheaper models, falling back to the default model when unsure, slow or down. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [data-director-agent/classmark](https://github.com/data-director-agent/classmark) | 0 | 0 | Classify research datasets against controlled vocabularies and metadata standards, with calibrated confidence so uncertain answers go to a person. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [DawnEver/ai-lab](https://github.com/DawnEver/ai-lab) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [dctongsheng/jev-elevator-dispatch](https://github.com/dctongsheng/jev-elevator-dispatch) | 0 | 0 | Hospital elevator dispatch simulation with a nonblocking Jev-compatible decision harness and reproducible validation. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [DecibillyJoel/pi-nanogpt](https://github.com/DecibillyJoel/pi-nanogpt) | 0 | 0 | NanoGPT provider for the pi coding agent: catalog-backed models, routing suffixes, service tiers, stop guard, and image guard. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
+| [Deepusleepy/jeff](https://github.com/Deepusleepy/jeff) | 0 | 0 | A chatbot that cannot write. TypeSafe Jev ranks a checked-in bank of 242 replies instead of generating text. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [dev-ansung/moshi-pilot](https://github.com/dev-ansung/moshi-pilot) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [dev-arekusandoru/minimail](https://github.com/dev-arekusandoru/minimail) | 0 | 0 | Minimalistic Mail Client in GPUI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [dev-mskhan/daymark](https://github.com/dev-mskhan/daymark) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
-| [Devaj6190/FireSight](https://github.com/Devaj6190/FireSight) | 0 | 1 | Incident Intelligence for our first responders | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Devaj6190/FireSight](https://github.com/Devaj6190/FireSight) | 0 | 1 | Incident Intelligence for our first responders | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [devdavidedson/case-vicioAi](https://github.com/devdavidedson/case-vicioAi) | 0 | 0 | VicioAI — Demo offline do classificador de tópicos (case complementar) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [df-yamashitamasashi/jev_blog](https://github.com/df-yamashitamasashi/jev_blog) | 0 | 0 | TypeSafe AI Jev 実践ユースケース・サンプルコード集 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [dgr8akki/jev-voice](https://github.com/dgr8akki/jev-voice) | 0 | 0 | Voice control for Chrome: open sites, search, click links and fill in forms hands-free. MV3 extension, on-device speech recognition, bring your own TypeSafe or Vercel key. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
@@ -1146,15 +1149,13 @@
 | [dok-the-blogger/server_AI_API](https://github.com/dok-the-blogger/server_AI_API) | 0 | 0 | Серверное API для работы с AI/LLM | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [DonitaSalonga/icu](https://github.com/DonitaSalonga/icu) | 0 | 0 | ICU (I Caught You): a Chrome extension and admin dashboard for online certification exams. It flags tab switches, other sites, copy-paste and screenshots so an examiner can review each candidate, with risk scores and an AI suggestion. No webcam. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [dosorio79/jev_test](https://github.com/dosorio79/jev_test) | 0 | 0 | Offline-first multilingual CX sentiment routing benchmark | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [dotpopo/call-pele-answer](https://github.com/dotpopo/call-pele-answer) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [DoubleP14/project_2](https://github.com/DoubleP14/project_2) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [dspinillo/branddi-case](https://github.com/dspinillo/branddi-case) | 0 | 0 | Case Gerente Operacional de SaaS: capacidade N1/N2 e protótipo de triagem com IA | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [dulltakes/slurdletwo](https://github.com/dulltakes/slurdletwo) | 0 | 0 | idk why but i remade it | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [dungle-scrubs/model-router](https://github.com/dungle-scrubs/model-router) | 0 | 0 | Ranks routes from a model-registry file for a query (RFC-01) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [eason8811/x-intelligence](https://github.com/eason8811/x-intelligence) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [ebcodev/bicing-planner](https://github.com/ebcodev/bicing-planner) | 0 | 0 | Desktop trip planner for Barcelona's Bicing bike-share: reliable pickup/drop-off stations, map, ca/es/en, TypeSafe Jev plain-language requests | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [Eboiz/shopmate](https://github.com/Eboiz/shopmate) | 0 | 2 | ShopMate - AI sales assistant for small Vietnamese fashion shops | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [eddoww/cliproxyapi-combo-router](https://github.com/eddoww/cliproxyapi-combo-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
+| [Eboiz/shopmate](https://github.com/Eboiz/shopmate) | 0 | 2 | ShopMate - AI sales assistant for small Vietnamese fashion shops | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [eepstein201/jev-mcp](https://github.com/eepstein201/jev-mcp) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [eitaar/jev-skill-router](https://github.com/eitaar/jev-skill-router) | 0 | 1 | Semantic skill routing for Pi, powered by Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [Eitan20/cheapgetaway](https://github.com/Eitan20/cheapgetaway) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
@@ -1162,12 +1163,10 @@
 | [elosigma/mailroom](https://github.com/elosigma/mailroom) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [embabel/dice-customer-commitments](https://github.com/embabel/dice-customer-commitments) | 0 | 0 | Ask what a customer team promised and trace each answer to the supporting evidence | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [engineersamuel/copilot-proxy-rs](https://github.com/engineersamuel/copilot-proxy-rs) | 0 | 0 | Simple lightweight rust-based proxy to access your copilot subscription | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [eordano/litellm-landing](https://github.com/eordano/litellm-landing) | 0 | 0 | Dependency-free browser test bench for an OpenAI-compatible endpoint: chat, transcription, TTS, embeddings, OCR, PII redaction and realtime voice | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [erisleci/kosovo-import-cost](https://github.com/erisleci/kosovo-import-cost) | 0 | 0 | Chrome extension that shows Kosovo import costs on Amazon, with AI tariff classification and package weight estimation | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [espetro/bidding-wizards](https://github.com/espetro/bidding-wizards) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [EvrMoar/zugbrain-public](https://github.com/EvrMoar/zugbrain-public) | 0 | 0 | A small Discord guild assistant for WoW Forever, with bounded context and explicit budgets. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [ExactorResearch/exactor-accelerator](https://github.com/ExactorResearch/exactor-accelerator) | 0 | 0 | Hybrid Neuro-Symbolic AI engine unifying Unsupervised Regime Discovery, Supervised Exact Boolean Rules, and Zero-Data Cold-Start with 100% mathematical auditability and &lt;1ms latency. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
-| [exMemory/PAI_Report_public](https://github.com/exMemory/PAI_Report_public) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [expanso-io/demo-expanso-jev](https://github.com/expanso-io/demo-expanso-jev) | 0 | 0 | Expanso x Jev demos: live edge-pipeline dashboard, pipeline configs, and flow UI. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [eXpresser-UXM/decisions-api-playground](https://github.com/eXpresser-UXM/decisions-api-playground) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [eyeoverthink/nomo](https://github.com/eyeoverthink/nomo) | 0 | 0 | Self-contained local agent. Ollama for language, optional Needle 3 for tools, files for memory. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
@@ -1209,7 +1208,6 @@
 | [hadleyrich/localchat](https://github.com/hadleyrich/localchat) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
 | [hamzayaman9/toplumsal-katki-otomasyon](https://github.com/hamzayaman9/toplumsal-katki-otomasyon) | 0 | 0 | Ankara Üniversitesi Toplumsal Katkı Koordinatörlüğü için haber tarama ve toplumsal katkı sınıflandırma sistemi | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [hanhquyenna/odds-beebalst](https://github.com/hanhquyenna/odds-beebalst) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [hank-go1/tiny-world](https://github.com/hank-go1/tiny-world) | 0 | 0 | Interactive creature and town worlds driven by structured AI decisions. Source preview. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [hanzpo/job-form-autofill](https://github.com/hanzpo/job-form-autofill) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [harrienn/zeno](https://github.com/harrienn/zeno) | 0 | 0 | A research project exploring a lightweight Zig-based, Jev-style structured decision engine built on DiffusionGemma | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [harry18456/cc-jev-routing](https://github.com/harry18456/cc-jev-routing) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
@@ -1217,31 +1215,30 @@
 | [harshparmar2004/tech-news-website-](https://github.com/harshparmar2004/tech-news-website-) | 0 | 0 | this web site is for the tech news auto posting on website  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [harshsrivastava05/job-hunt](https://github.com/harshsrivastava05/job-hunt) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [healthventureslm/ramais](https://github.com/healthventureslm/ramais) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [HENILCHOPRA/laya](https://github.com/HENILCHOPRA/laya) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
-| [hexuria/open-ai-gateway](https://github.com/hexuria/open-ai-gateway) | 0 | 0 | An internal AI gateway in Rust: cost-optimised model routing, credential pooling, and one canonical form between four wire dialects. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [HENILCHOPRA/laya](https://github.com/HENILCHOPRA/laya) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [hexuria/open-ai-gateway](https://github.com/hexuria/open-ai-gateway) | 0 | 0 | An internal AI gateway in Rust: cost-optimised model routing, credential pooling, and one canonical form between four wire dialects. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [heyitsR1/myna-app](https://github.com/heyitsR1/myna-app) | 0 | 0 | Backup only, not a published project. Local folder ~/mentorship/myna-app, pushed 2026-10-29 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [him300/corporation-001](https://github.com/him300/corporation-001) | 0 | 0 | A microstructure market simulator where every participant is a TypeSafe Jev answering one atomic probability question per round. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [homebox78/powerplus-platform-public](https://github.com/homebox78/powerplus-platform-public) | 0 | 0 | powerPlus — SI 실무자 올인원 플랫폼 (powerAssets · powerDeck · powerMock · powerGuide · powerMCP) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [honghotaek2020/Tongdory2-exethon](https://github.com/honghotaek2020/Tongdory2-exethon) | 0 | 0 | 파일 통돌이 — Liner .EXE-THON 예선 최종 제출본 (Liner API 기반 개발 자료 분류·인수인계 로컬 에이전트) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [hpharmsen/justai](https://github.com/hpharmsen/justai) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [hrnareshabd/jev-data-incident-triage](https://github.com/hrnareshabd/jev-data-incident-triage) | 0 | 0 | Typed AI judgments for routing data-pipeline incidents with TypeSafe Jev and transparent Python rules. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [hrustalq/knowledge](https://github.com/hrustalq/knowledge) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [hrustalq/knowledge](https://github.com/hrustalq/knowledge) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [hsk-victor/Dump](https://github.com/hsk-victor/Dump) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [hugoromerorico/decision-model-patterns](https://github.com/hugoromerorico/decision-model-patterns) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [huynguyen305/agent-hub](https://github.com/huynguyen305/agent-hub) | 0 | 0 | Agent Hub for my agents | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
+| [IC-Alchemy/AndroidOpenRouterAgent](https://github.com/IC-Alchemy/AndroidOpenRouterAgent) | 0 | 0 | The app embeds OpenRouter’s official TypeScript Agent SDK.  Requests go directly from your phone to OpenRouter.  Create custom tools, skills, mini apps from natural language.  Detailed open router usage charts in the app, and access built in open router workspace cloud features.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [idan2025/tier-router](https://github.com/idan2025/tier-router) | 0 | 1 | Claude Code plugin: picks Haiku, Sonnet or Opus per prompt with a local tev1 decision model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [InfraMeshLabs/infra-router](https://github.com/InfraMeshLabs/infra-router) | 0 | 0 | Routing engine for intelligent Worker selection in the InfraMesh distributed AI inference network. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
-| [iqbalShafiq/daily-route](https://github.com/iqbalShafiq/daily-route) | 0 | 0 | A public-transit route planner and disruption monitor for Greater Jakarta: a deterministic A* planner over Transjakarta, MRT, LRT and KRL, plus an agent that reads operator announcements and explains the answer. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [iqbalShafiq/daily-route](https://github.com/iqbalShafiq/daily-route) | 0 | 0 | A public-transit route planner and disruption monitor for Greater Jakarta: a deterministic A* planner over Transjakarta, MRT, LRT and KRL, plus an agent that reads operator announcements and explains the answer. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [isaaciseiler-beep/website-8-26](https://github.com/isaaciseiler-beep/website-8-26) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [itsarielelise/writingdesk](https://github.com/itsarielelise/writingdesk) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [J-A-Y-0/tickmark-financial-research](https://github.com/J-A-Y-0/tickmark-financial-research) | 0 | 0 | Verified AI research for financial analysts: cited answers from SEC filings, internal research and the web, checked against sources and access rights. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
-| [JacobNWolf/opencode-subagent-router](https://github.com/JacobNWolf/opencode-subagent-router) | 0 | 0 | An OpenCode plugin that helps intelligently route subagent tasks for improved speed, lower cost, and faster results | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [jakemctigue/feature-ladder](https://github.com/jakemctigue/feature-ladder) | 0 | 1 | Orchestration ladder for Claude Code and the Claude app: deterministic model routing, deterministic skill selection, and Hindsight memory for adding features with subagents. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [jakucermak/pi-jev-router](https://github.com/jakucermak/pi-jev-router) | 0 | 0 | Opt-in adaptive model routing and assignment scoring for Pi. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
-| [JamesLove03/cis6614](https://github.com/JamesLove03/cis6614) | 0 | 0 | Our CIS6614 Project | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [JangMan-J/pi-router](https://github.com/JangMan-J/pi-router) | 0 | 0 | Session-level 3-axis model router with local two-stage pivot detection and calibration pipeline for Pi. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [janvrzal/decision-engine](https://github.com/janvrzal/decision-engine) | 0 | 0 | Ze zadání k nářezovému plánu a ceně zakázky — semestrální práce (GenAI) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
-| [jaredwray/autonomo.us](https://github.com/jaredwray/autonomo.us) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
+| [jaredwray/autonomo.us](https://github.com/jaredwray/autonomo.us) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [jaysonsantos/sudoku-jev](https://github.com/jaysonsantos/sudoku-jev) | 0 | 0 | Sudoku game played by the TypeSafe Jev decision model through OpenRouter | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [jayvir-git/training-own-decisions-model](https://github.com/jayvir-git/training-own-decisions-model) | 0 | 0 | A small typed-decision model case study: fine-tuning, calibration, evaluation, and local inference for job-posting triage. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [JaywardhanYadav/LegalDrishti-AI](https://github.com/JaywardhanYadav/LegalDrishti-AI) | 0 | 0 | Enterprise-grade Two-Stage RAG legal intelligence platform for the Indian Legal System (BNS, BNSS, BSA 2023). Features Jev System 1 Intent Routing, Section-Aware Semantic Chunking, Weaviate Hybrid Search, FlashRank Cross-Encoder reranking (99.4% Hit Rate @ 5), dual-stream evidence synthesis, and DeepEval RAG Triad benchmarking. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
@@ -1250,11 +1247,11 @@
 | [JesusAntonio27/brand-harness](https://github.com/JesusAntonio27/brand-harness) | 0 | 0 | Agentic research service that profiles a brand and its store locations in Mexico from its name alone, publishing only source-cited data. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [Jewon-Moon/mawd-pandok](https://github.com/Jewon-Moon/mawd-pandok) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [jhonsfran/pricelog](https://github.com/jhonsfran/pricelog) | 0 | 0 | Every week Pricelog captures the pricing pages of AI products, checks each price against the page, and files every version. See what they charge, and what moved. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
+| [jjsurmeda/veriforge](https://github.com/jjsurmeda/veriforge) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [jleifeld/maclaya](https://github.com/jleifeld/maclaya) | 0 | 0 | Run Laya typed-decision models locally with one command on Apple Silicon behind a Jev-compatible API, with a dashboard and playground | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [jmqcooper/orbitdesk](https://github.com/jmqcooper/orbitdesk) | 0 | 0 | An open-source agentic assistant for all your Google inboxes, calendars, tasks and files. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [joeRob2468/lists](https://github.com/joeRob2468/lists) | 0 | 0 | A simple, collaborative shopping list app. Create templates, share with family, and check off items in real-time. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [Johnkecops/General-Viral-Gene-Annotator](https://github.com/Johnkecops/General-Viral-Gene-Annotator) | 0 | 0 | General Viral Gene Annotator, using two tiered AI-architecture | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [JohnsonRan/pi-cliproxyapi-provider](https://github.com/JohnsonRan/pi-cliproxyapi-provider) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [jonikanerva/rss](https://github.com/jonikanerva/rss) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [jonpol01/d1a-playground](https://github.com/jonpol01/d1a-playground) | 0 | 1 | D1A playground: eleven live use cases for a small decision model, including photo and voice (built on Kev, Gemma 4) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [jordilopez/pi-smart-router](https://github.com/jordilopez/pi-smart-router) | 0 | 1 | A Pi coding-agent extension that routes each prompt to the best backend model — cheap, fast, balanced, or powerful — using local heuristics, with optional TypeSafe Jev classification. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
@@ -1274,18 +1271,19 @@
 | [Kandarp-Joshi-007/firstlight](https://github.com/Kandarp-Joshi-007/firstlight) | 0 | 0 | Early warning for Irish brand impersonation, read from public Certificate Transparency logs. Benchmarked: 4x the catch rate of keyword matching at 97% precision. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [kartikrathee/Intent-Router](https://github.com/kartikrathee/Intent-Router) | 0 | 0 | reconstructed workspace import: Intent-Router | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
 | [Kay-pht/foodfolio](https://github.com/Kay-pht/foodfolio) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [KBOlifant/ScribeBox](https://github.com/KBOlifant/ScribeBox) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [KBOlifant/ScribeBox](https://github.com/KBOlifant/ScribeBox) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [keepsuit/laravel-threat-blocker](https://github.com/keepsuit/laravel-threat-blocker) | 0 | 0 | Block threat request to your application | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [kevarome/isa2026-term-project](https://github.com/kevarome/isa2026-term-project) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
+| [khal1dkh0n/inference-arbiter](https://github.com/khal1dkh0n/inference-arbiter) | 0 | 0 | Answers a question with one model call by default, and adds sandboxed execution, retrieval or tool use only where measurements show the extra step pays. Every run is traced to SQLite. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [kIieret/clef-desktop-usage](https://github.com/kIieret/clef-desktop-usage) | 0 | 0 | An example for using Cloudflare Clef (Flash) to interact with your MacOS desktop without data leaving the local network. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
-| [kim1232aa/kimi-code-web-search](https://github.com/kim1232aa/kimi-code-web-search) | 0 | 0 | Multi-provider web search, web fetch, social platform research, per-session Search Mode, and standalone Web UI Dashboard for Kimi Code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
+| [kim1232aa/kimi-code-web-search](https://github.com/kim1232aa/kimi-code-web-search) | 0 | 0 | Multi-provider web search, web fetch, social platform research, per-session Search Mode, and standalone Web UI Dashboard for Kimi Code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [kimtaekkyun/jevgame](https://github.com/kimtaekkyun/jevgame) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [kiranpratyush/focuslock](https://github.com/kiranpratyush/focuslock) | 0 | 0 |  A Windows focus timer you can't casually quit. An AI judge covers off-task tabs and apps until the timer ends. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [kkwelfare/docs-final-output-completion-guard-public](https://github.com/kkwelfare/docs-final-output-completion-guard-public) | 0 | 0 | Hermes Agent plugin for deterministic document quality checks and bounded, optional final-output review. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [knowlet/agentworld-web-simulator](https://github.com/knowlet/agentworld-web-simulator) | 0 | 0 | An entire internet — search, pages &amp; links — hallucinated on the fly by the System One Model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [kotisivukamu/kamu-llm-gateway](https://github.com/kotisivukamu/kamu-llm-gateway) | 0 | 0 | Platform LLM gateway - resource server whose product is API keys (sibling to kamusites). ADR 0001. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [KpihX/stockline-jarvis](https://github.com/KpihX/stockline-jarvis) | 0 | 0 | Stockline x X-Forum Hackathon — J.A.R.V.I.S (Juste un Agent Rapide pour la Voix et l'Inventaire Stockline) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
-| [krdn/gon-orca-bots](https://github.com/krdn/gon-orca-bots) | 0 | 0 | Orca 다중 봇(Antigravity + Codex 2원 체제) 범용 Jev 트리아지 라우터, 의사결정 위원회 엔진 및 프로젝트 프로파일 템플릿 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [krdn/gon-orca-bots](https://github.com/krdn/gon-orca-bots) | 0 | 0 | Orca 다중 봇(Antigravity + Codex 2원 체제) 범용 Jev 트리아지 라우터, 의사결정 위원회 엔진 및 프로젝트 프로파일 템플릿 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [kyungpyokim/model-effort-router](https://github.com/kyungpyokim/model-effort-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [latinowallstreet/mailroom](https://github.com/latinowallstreet/mailroom) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [lauroPereira/ai-getnet-case-web](https://github.com/lauroPereira/ai-getnet-case-web) | 0 | 0 | Streamlit interface for the Getnet multi-agent merchant assistant | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
@@ -1293,7 +1291,6 @@
 | [lawrence3699/jev-style-2b](https://github.com/lawrence3699/jev-style-2b) | 0 | 0 | GitHub mirror of the chaoliangUNSW/jev-style-2b Hugging Face Space | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [lawrence3699/Jev-Style-2B-Decision-v3-GGUF](https://github.com/lawrence3699/Jev-Style-2B-Decision-v3-GGUF) | 0 | 0 | GitHub mirror of the chaoliangUNSW/Jev-Style-2B-Decision-v3-GGUF Hugging Face model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [leduyquang-end/SystemOne](https://github.com/leduyquang-end/SystemOne) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [lgranie/pi-decision-provider](https://github.com/lgranie/pi-decision-provider) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [lifeipkg/dsh-gitlab-workstation](https://github.com/lifeipkg/dsh-gitlab-workstation) | 0 | 0 | GitLab Workstation for DeepSeek Harness (DSH): compact workbench for automated Todo mentions, manual assigned issues, session tracking and human handoff. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [light-cheng/skills](https://github.com/light-cheng/skills) | 0 | 0 | Orthogonal agent skill plugins (light &amp; light-manuscript) for Claude Code, Codex, Copilot, and Agent Skills harnesses | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
 | [liseren91/TechRadar](https://github.com/liseren91/TechRadar) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
@@ -1315,9 +1312,10 @@
 | [MarioJoao31/MCP-PenTester](https://github.com/MarioJoao31/MCP-PenTester) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
 | [markus-tobler/model-one-connectors](https://github.com/markus-tobler/model-one-connectors) | 0 | 0 | A Power Platform custom connector for TypeSafe's Jev System One model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [matthewcauble-boop/matt-cauble-studios](https://github.com/matthewcauble-boop/matt-cauble-studios) | 0 | 1 | Matt Cauble Studios: an open field guide and toolkit for AI cartoon episodes: model routing, consistent characters and sets, animation principles, local ffmpeg editing, voice, QA gates | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [maxmaxme/zen-autotag](https://github.com/maxmaxme/zen-autotag) | 0 | 0 | Categorises new ZenMoney transactions with an AI classifier and asks in Telegram only when unsure — self-hosted | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
+| [MausumiCD/OmniRouter](https://github.com/MausumiCD/OmniRouter) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
+| [maxmaxme/zen-autotag](https://github.com/maxmaxme/zen-autotag) | 0 | 0 | Categorises new ZenMoney transactions with an AI classifier and asks in Telegram only when unsure — self-hosted | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [MaxRecursion/Archeo](https://github.com/MaxRecursion/Archeo) | 0 | 0 | Source-grounded architecture explorer for public GitHub repositories. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [mbuckbee/dollarvote](https://github.com/mbuckbee/dollarvote) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
+| [mbuckbee/dollarvote](https://github.com/mbuckbee/dollarvote) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [mcarmody/lomin](https://github.com/mcarmody/lomin) | 0 | 2 | Lomin Agent Voice Gateway: gives agents a voice (speech in, agent, speech out). Part of the Karakos stack. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [mccnlight/mdlt-assignment-2](https://github.com/mccnlight/mdlt-assignment-2) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [mcmxciillan/trellis-harness](https://github.com/mcmxciillan/trellis-harness) | 0 | 0 | Trellis AI Harness — Single-Binary Rust Multi-Provider AI Orchestrator, 3-Stage Borda Council Engine &amp; Developer Lifecycle Cockpit | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
@@ -1336,16 +1334,17 @@
 | [moderndegree/warden](https://github.com/moderndegree/warden) | 0 | 0 | Local guard and decision engine for AI agents: prompt-injection checks, secret redaction, and cheap typed decisions on a small local model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [mohan-cao/pi-extensions](https://github.com/mohan-cao/pi-extensions) | 0 | 0 | :3 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [MokapotLabs/invoice-assistant](https://github.com/MokapotLabs/invoice-assistant) | 0 | 0 | Local invoice review and Outlook email delivery with The Pipeline Framework, Ollama and Microsoft Graph. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
+| [mokashiswapnil/prod-ready-ai](https://github.com/mokashiswapnil/prod-ready-ai) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [mommocmoc/jev-usage-router](https://github.com/mommocmoc/jev-usage-router) | 0 | 0 | 5-action decision router and circuit breaker pattern to prevent agent token burn and infinite error loops | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [moscait/vej](https://github.com/moscait/vej) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [mostlyheath/mrmr](https://github.com/mostlyheath/mrmr) | 0 | 1 | A local-first, event-driven runtime for ambient AI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [mrcointon-spec/mailroomb](https://github.com/mrcointon-spec/mailroomb) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [mrzturn/pi-switchman](https://github.com/mrzturn/pi-switchman) | 0 | 0 | pi-switchman | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [msuzun/DesktopAI-Release](https://github.com/msuzun/DesktopAI-Release) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
+| [mubashir1osmani/lol](https://github.com/mubashir1osmani/lol) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-29 |
 | [mudasir-007/RazorRisk-Agentic-AI-Payment-Fraud-Risk-Investigation-Platform-](https://github.com/mudasir-007/RazorRisk-Agentic-AI-Payment-Fraud-Risk-Investigation-Platform-) | 0 | 0 | Agentic AI payment fraud detection platform combining XGBoost, GraphSAGE, learned score fusion, PostgreSQL, FastAPI, HITL workflows, and evidence-grounded LLM investigations. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [Mugga6315/ha-ai-suite](https://github.com/Mugga6315/ha-ai-suite) | 0 | 0 | A local voice assistant for Home Assistant: fast on simple commands, capable on everything else, with a memory of the household. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [muhammadbilalcp/Laya](https://github.com/muhammadbilalcp/Laya) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
-| [muhammadbilalcp/Laya-](https://github.com/muhammadbilalcp/Laya-) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [muhammadbilalcp/Laya](https://github.com/muhammadbilalcp/Laya) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [muhammadbilalcp/Laya-](https://github.com/muhammadbilalcp/Laya-) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [mumu-xl/operation-risk-gate](https://github.com/mumu-xl/operation-risk-gate) | 0 | 0 | 使用 operation-risk-gate，在执行任何写入或副作用操作前进行安全审查。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [Murat-Selim/jev_doc_router](https://github.com/Murat-Selim/jev_doc_router) | 0 | 0 | Spring Boot PDF question-answering assistant with RAG/CAG routing and PostgreSQL pgvector. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [Muwafaq2005/javacp](https://github.com/Muwafaq2005/javacp) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
@@ -1365,12 +1364,11 @@
 | [NEUZhangy/jobfinder-se-test-tutorial](https://github.com/NEUZhangy/jobfinder-se-test-tutorial) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
 | [nicolas-found42/chief-of-rust](https://github.com/nicolas-found42/chief-of-rust) | 0 | 0 | Rust port of the Found42 chief-of-staff-demo app | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [nicolasambin/lazycontroller](https://github.com/nicolasambin/lazycontroller) | 0 | 0 | A drop-in replacement for the openai Python client that sends structured-output calls to a fast decision model first, and to the LLM you already use whenever that model isn't confident or the call isn't a decision. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [NikitaSkripchenko/codex-update-bot](https://github.com/NikitaSkripchenko/codex-update-bot) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [nikolarss0n/python-live-playground](https://github.com/nikolarss0n/python-live-playground) | 0 | 0 | Calm browser Python playground — write code, see results as you type | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [niltonvasques/netreader](https://github.com/niltonvasques/netreader) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [nilyyyyyy/ASTRO](https://github.com/nilyyyyyy/ASTRO) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [ningshenlo/tool-data-runner](https://github.com/ningshenlo/tool-data-runner) | 0 | 0 | 抓取站点流量信息 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [NITIN0601/Homo_project](https://github.com/NITIN0601/Homo_project) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
+| [NITIN0601/Homo_project](https://github.com/NITIN0601/Homo_project) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [NJaiS-88/Trackit](https://github.com/NJaiS-88/Trackit) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [noahpatterson/emailTriager](https://github.com/noahpatterson/emailTriager) | 0 | 0 | Single-owner Gmail triage console. Deterministic local rules classify mail under a configured source label, apply Gmail labels, and keep a bounded sync history.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [noahsabaj/ww3watch](https://github.com/noahsabaj/ww3watch) | 0 | 0 | Tracking World War III | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
@@ -1379,15 +1377,15 @@
 | [Noripy/I2AI](https://github.com/Noripy/I2AI) | 0 | 0 | AIエージェントとの共創で学びを積む | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [nshazly/jev-ai-system-one-tutorial](https://github.com/nshazly/jev-ai-system-one-tutorial) | 0 | 0 | Hands-on Python tutorial for Jev-style System One decision models: typed choice, true/false and score answers with probabilities. Runs locally on Nimble via Ollama, with a side-by-side comparison against hosted Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
 | [nzitondafustino/oversight_takehome](https://github.com/nzitondafustino/oversight_takehome) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [Obebe11/banking77-eval](https://github.com/Obebe11/banking77-eval) | 0 | 0 | BANKING77 intent-routing benchmark: decision models vs. LLMs (code, prompts, sample, raw predictions) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [Obebe11/banking77-eval](https://github.com/Obebe11/banking77-eval) | 0 | 0 | BANKING77 intent-routing benchmark: decision models vs. LLMs (code, prompts, sample, raw predictions) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [ochprince/model-route](https://github.com/ochprince/model-route) | 0 | 0 | 一个可以帮你省钱的Deepseek Harness plugin | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [octa89/claude-model-router](https://github.com/octa89/claude-model-router) | 0 | 0 | Routes Claude Code subagents to Sonnet, Opus or Fable with Bison 1 as the classifier | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [onflow-studio/email-flow](https://github.com/onflow-studio/email-flow) | 0 | 0 | Email that works your way. Multiple Gmail inboxes, one keyboard, an AI that learns how you sort. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [ooo-hq/zils-web](https://github.com/ooo-hq/zils-web) | 0 | 0 | Zils decision-model website, research, playground, and training dashboard. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [ooo-hq/zils-web](https://github.com/ooo-hq/zils-web) | 0 | 0 | Zils decision-model website, research, playground, and training dashboard. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [oorona/jobmap](https://github.com/oorona/jobmap) | 0 | 0 | Graph-first job explorer over the MexicoDev jobs API, comparing LLM relevance judging (Jev) with local embedding search | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
 | [origna8/mailroom](https://github.com/origna8/mailroom) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [OscarVGit/treble](https://github.com/OscarVGit/treble) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [Ospeto/home-reading-stack](https://github.com/Ospeto/home-reading-stack) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [Ospeto/home-reading-stack](https://github.com/Ospeto/home-reading-stack) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Owengundam/SAAS-Sense](https://github.com/Owengundam/SAAS-Sense) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [Oxelio/ai-task-router](https://github.com/Oxelio/ai-task-router) | 0 | 0 | AI-powered task router that analyzes software engineering requests and selects an LLM, model version, and reasoning effort using configurable policies. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [Pablodd1/medical-billing-ai](https://github.com/Pablodd1/medical-billing-ai) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
@@ -1396,41 +1394,39 @@
 | [paperspell/email-assistant](https://github.com/paperspell/email-assistant) | 0 | 0 | Email assistant allows for simple management of numerous emails with a telegram bot | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [parth5012/system-one-projects](https://github.com/parth5012/system-one-projects) | 0 | 0 | Monorepo for System One AI decision models (TypeSafe Jev, Cloudflare Clef) applications and services | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [PatrickOgilvie/popcomputer-structured-chat](https://github.com/PatrickOgilvie/popcomputer-structured-chat) | 0 | 0 | Schema-defined structured chats with typed tools, stages, and UI views | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
-| [patwater/blyg-caster](https://github.com/patwater/blyg-caster) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [paulmeller/awesome-decisions-api](https://github.com/paulmeller/awesome-decisions-api) | 0 | 0 | A curated list of resources, tools, and community projects for OpenAI Decisions API | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
-| [paulodantasii/curadoria-carreiras-juridicas](https://github.com/paulodantasii/curadoria-carreiras-juridicas) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [paulodantasii/curadoria-carreiras-juridicas](https://github.com/paulodantasii/curadoria-carreiras-juridicas) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [PavelLizunov/jev-sentinel](https://github.com/PavelLizunov/jev-sentinel) | 0 | 0 | Rust infrastructure watchdog with telemetry probes, typed Jev advice, a dashboard and Telegram alerts; suggested actions are not executed. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [peakevergreen/jevidence](https://github.com/peakevergreen/jevidence) | 0 | 0 | Let Jev judge. Let your code decide. Python issue-routing sandbox with labeled replay, an offline demo, and Kev support. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [pedro-labsabs/opjev](https://github.com/pedro-labsabs/opjev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
-| [pertrai1/my-opencode](https://github.com/pertrai1/my-opencode) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [pertrai1/my-opencode](https://github.com/pertrai1/my-opencode) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [petercr/jev-orchestrator](https://github.com/petercr/jev-orchestrator) | 0 | 0 | An mini node orchestrator that uses Jev to handle routing to different LLMs based on difficulty. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [Peyman20122/Ambient-Clinical-Scribe](https://github.com/Peyman20122/Ambient-Clinical-Scribe) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [phanhpp/Knowledge-Graph-Call-center-Troubleshooting-Agent](https://github.com/phanhpp/Knowledge-Graph-Call-center-Troubleshooting-Agent) | 0 | 0 | A customer experience support agent modelled on Vodafone's Super Agent architecture, using a Neo4j knowledge graph for procedural step traversal and hybrid Graph RAG for open-ended policy questions | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [PhiBao/mailkeep](https://github.com/PhiBao/mailkeep) | 0 | 0 | Mailkeep remembers every letter Mom gets, and notices when the second notice arrives. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
-| [philga7/informed-news](https://github.com/philga7/informed-news) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [philga7/informed-news](https://github.com/philga7/informed-news) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [pi-contrib/pi-fusion](https://github.com/pi-contrib/pi-fusion) | 0 | 0 | One Pi model, three workflows: route coding tasks through Single, Cascade, or parallel Critique. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [piclez/claude-mods](https://github.com/piclez/claude-mods) | 0 | 0 | Claude Code mods: a subagent timeline pane and a what-am-I-working-on pane | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [Piotr-Adamm/pi-out-classify](https://github.com/Piotr-Adamm/pi-out-classify) | 0 | 0 | Pi extension: filters large tool outputs (text, images, PDFs) down to what is relevant to the agent's task, using TypeSafe's Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [pmagnomuller/conduit](https://github.com/pmagnomuller/conduit) | 0 | 0 | Loopback gateway for Claude Code or OpenCode: automatic Anthropic → GLM → DeepSeek failover, breaker-driven, plus optional per-call model routing by Jev (TypeSafe System One) — capability-first across all three providers — with manual pinning, control UI and CLI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [PoisonXploIT/ai-netwatch](https://github.com/PoisonXploIT/ai-netwatch) | 0 | 0 | Monitor local de conexiones de red hacia proveedores cloud IA (Windows): proceso, destino, SNI, triaje Jev, LLM Inspector, shadow AI y panel. Solo loopback, sin dependencias Python. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [PoisonXploIT/ai-netwatch](https://github.com/PoisonXploIT/ai-netwatch) | 0 | 0 | Monitor local de conexiones de red hacia proveedores cloud IA (Windows): proceso, destino, SNI, triaje Jev, LLM Inspector, shadow AI y panel. Solo loopback, sin dependencias Python. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [PolicyPhantom/jev-runtime-governance-poc](https://github.com/PolicyPhantom/jev-runtime-governance-poc) | 0 | 0 | Bounded runtime-governance PoC for integrating probabilistic semantic decision components without treating them as permission or governance authority. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [pournasserian/decision-models-vs-small-llms](https://github.com/pournasserian/decision-models-vs-small-llms) | 0 | 0 | Decision models (Jev, Kev, Laya) against small LLMs on six agent decisions: accuracy, calibration, format failures, latency and cost. Rerunnable harness, raw results and reports. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [ppwnr88/inc-penses](https://github.com/ppwnr88/inc-penses) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [pranav8764/cynbit-ai-opportunity-assessment](https://github.com/pranav8764/cynbit-ai-opportunity-assessment) | 0 | 0 | Cynbit AI/ML Engineer Intern technical assessment: AI opportunity analysis + PoC. Deadline Sat, Oct 31 2026, 4:45 PM (timezone not stated in the assignment email). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [prashrao27/FinanceAssistance](https://github.com/prashrao27/FinanceAssistance) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [prathambuddy-coder/Fault-Trace](https://github.com/prathambuddy-coder/Fault-Trace) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [prathambuddy-coder/Fault-Trace_Innovate](https://github.com/prathambuddy-coder/Fault-Trace_Innovate) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [prathambuddy-coder/Fault-Trace_Innovate](https://github.com/prathambuddy-coder/Fault-Trace_Innovate) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [preacherxp/consort](https://github.com/preacherxp/consort) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [PREETHAM1590/CareerCraftsAI](https://github.com/PREETHAM1590/CareerCraftsAI) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [priyankark/jeeves](https://github.com/priyankark/jeeves) | 0 | 0 | Open source desktop app for reusable AI workflows. Save the steps for writing, research, and browser tasks, then run them with new input. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [projectsbydevgupta/Learnify-AI-Course-Animated-Video-Platform](https://github.com/projectsbydevgupta/Learnify-AI-Course-Animated-Video-Platform) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
-| [ptv1p3r/vipernet-model-manager](https://github.com/ptv1p3r/vipernet-model-manager) | 0 | 0 | Vipernet Model Manager — routing por tarefa e complexidade, catálogo por perfil e auditoria | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
+| [ptv1p3r/vipernet-model-manager](https://github.com/ptv1p3r/vipernet-model-manager) | 0 | 0 | Vipernet Model Manager — routing por tarefa e complexidade, catálogo por perfil e auditoria | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [pungggi/pi-harness-model-proposer](https://github.com/pungggi/pi-harness-model-proposer) | 0 | 0 | Dedicated-model proposer companion for pi-continual-harness. Registers the 'model' /refine proposer: a one-shot LLM call (via the harness's injected complete closure) producing strict JSON deltas validated against current state, with audited spend. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [qememe/LYRCENSOR](https://github.com/qememe/LYRCENSOR) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
-| [qeoplkm/jevtophoto](https://github.com/qeoplkm/jevtophoto) | 0 | 0 | What is Jev (TypeSafe's decision model) actually good for? A photo-junk triage experiment: synthetic feature bank, Mac extractor, iOS app. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [QRcode1337/volta-os](https://github.com/QRcode1337/volta-os) | 0 | 0 | VOLTA OS — local dashboard over my memory systems, research and creative tools | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
+| [qeoplkm/jevtophoto](https://github.com/qeoplkm/jevtophoto) | 0 | 0 | What is Jev (TypeSafe's decision model) actually good for? A photo-junk triage experiment: synthetic feature bank, Mac extractor, iOS app. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [QRcode1337/volta-os](https://github.com/QRcode1337/volta-os) | 0 | 0 | VOLTA OS — local dashboard over my memory systems, research and creative tools | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [querydesk-ai/querydesk-orchestrator](https://github.com/querydesk-ai/querydesk-orchestrator) | 0 | 1 | An experiment in replacing LLM-based routing with a dedicated decision model. QueryDesk uses RAG to resolve support queries and determines when a support ticket is needed and which category it belongs to.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [r-hashi01/kairo](https://github.com/r-hashi01/kairo) | 0 | 0 | Durable workflows that run inside your app. No workflow server, no broker: a WASM core and your database. TypeScript, Python and Go. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [r-hashi01/kairo](https://github.com/r-hashi01/kairo) | 0 | 0 | Durable workflows that run inside your app. No workflow server, no broker: a WASM core and your database. TypeScript, Python and Go. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [raffareis/TheWhisperingSands](https://github.com/raffareis/TheWhisperingSands) | 0 | 0 | Simple RPG story for English class | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [rafi-seniang/dispatch-system1-router](https://github.com/rafi-seniang/dispatch-system1-router) | 0 | 0 | Configurable System 1 text sorter and triage router with calibrated probabilities and confidence gating on local GPU (Laya ModernBERT + mmBERT, FastAPI). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [rafi-seniang/gatekeeper-llm-gateway](https://github.com/rafi-seniang/gatekeeper-llm-gateway) | 0 | 0 | OpenAI-compatible LLM gateway with DeBERTa prompt-injection guard, PII masking, semantic cache, and logprob difficulty routing. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
@@ -1442,8 +1438,7 @@
 | [RamezCh/Decision-Models-in-Agent-Architectures](https://github.com/RamezCh/Decision-Models-in-Agent-Architectures) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [Ranausama420/signaldesk-ai](https://github.com/Ranausama420/signaldesk-ai) | 0 | 0 | Compare Jev, LLM, and Azure intent classification on customer feedback and export reviewed product briefs. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [raphmyster/load-control-lite](https://github.com/raphmyster/load-control-lite) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [RaresKeY/jev-api](https://github.com/RaresKeY/jev-api) | 0 | 1 | Evaluation harness for typed decision models, synthetic workstation gates, and pinned public benchmarks. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
-| [rashedtalukder/orkes-stripe-retail-decisions](https://github.com/rashedtalukder/orkes-stripe-retail-decisions) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
+| [rashedtalukder/orkes-stripe-retail-decisions](https://github.com/rashedtalukder/orkes-stripe-retail-decisions) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [Razvan00Rusu/hack](https://github.com/Razvan00Rusu/hack) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [redscaresu/itsm](https://github.com/redscaresu/itsm) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [RemyLoveLogicAI/aggressive-skill-router](https://github.com/RemyLoveLogicAI/aggressive-skill-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
@@ -1455,19 +1450,19 @@
 | [rickmellor/saint-router](https://github.com/rickmellor/saint-router) | 0 | 0 | The Semantic AI Network Terminus router for Johnny 5 - managed vllm infrastructure. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [rmax-ai/ai-gateway-example](https://github.com/rmax-ai/ai-gateway-example) | 0 | 0 | Vercel AI Gateway examples: TypeScript (AI SDK) + Python | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [rmcphedr/job-hunter](https://github.com/rmcphedr/job-hunter) | 0 | 0 | AI-powered job search intelligence system that discovers, tracks, and scores companies and job opportunities in AI, healthcare, neuroscience, biotech, and precision medicine. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [rnktyagi/customer_support_agent](https://github.com/rnktyagi/customer_support_agent) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
+| [rnktyagi/customer_support_agent](https://github.com/rnktyagi/customer_support_agent) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [robertanton81/claude-domore-public](https://github.com/robertanton81/claude-domore-public) | 0 | 0 | Design, diagrams and macOS host setup scripts for claude-domore, a self-hosted supervisor for coding-agent CLIs (curated public copy) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [RobGruhl/Toolbelt-Shared](https://github.com/RobGruhl/Toolbelt-Shared) | 0 | 0 | Shared toolbelt: portable CLI tools and contracts for Claude Code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [robinwintertaylor/Prompt-Router](https://github.com/robinwintertaylor/Prompt-Router) | 0 | 0 | Sub-120ms smart LLM gateway &amp; real-time optics dashboard using TypeSafe Jev System One. Defeats cache thrashing on coding agents (Goose, Cursor, VS Code) with Break-Even Cache Affinity and 0.60 Confidence-Gated Safety. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [rockad/agentic-hub](https://github.com/rockad/agentic-hub) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [rockad/agentic-hub](https://github.com/rockad/agentic-hub) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [rodrigosilvacio/claude-jev](https://github.com/rodrigosilvacio/claude-jev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [rodriguescarson/dentacopilot-artifact](https://github.com/rodriguescarson/dentacopilot-artifact) | 0 | 0 | Reproducibility artifact for the paper 'DentaCoPilot: An LLM-Augmented Next-Procedure Recommender for General Dentistry' | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [RohitKaushal7/omarchy-beam](https://github.com/RohitKaushal7/omarchy-beam) | 0 | 0 | One box for Omarchy: apps, menu actions, inline maths and conversions, search shortcuts, URLs, and optional TypeSafe Jev matching by meaning | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
-| [rohitkr8527/ai-data-analyst](https://github.com/rohitkr8527/ai-data-analyst) | 0 | 0 | AI data analyst that turns natural-language questions into SQL/Python analysis, verified insights, and visual reports. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
+| [rohitkr8527/ai-data-analyst](https://github.com/rohitkr8527/ai-data-analyst) | 0 | 0 | AI data analyst that turns natural-language questions into SQL/Python analysis, verified insights, and visual reports. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [rooniweb/docucheck](https://github.com/rooniweb/docucheck) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [rowantran/pi-extensions](https://github.com/rowantran/pi-extensions) | 0 | 0 | big bag of pi extensions | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [royharden/subscription-detective](https://github.com/royharden/subscription-detective) | 0 | 0 | Find recurring subscriptions in statement CSVs, estimate costs, and prepare cancellation drafts. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [royharden/vibe-code-auditor](https://github.com/royharden/vibe-code-auditor) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
+| [royharden/vibe-code-auditor](https://github.com/royharden/vibe-code-auditor) | 0 | 0 | Paste a deployed URL or public GitHub repo for a security and quality score card: deterministic auditors find issues, Jev triages each finding, demo audits run offline. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [rrkpublisher56955/Neon-Number-Games](https://github.com/rrkpublisher56955/Neon-Number-Games) | 0 | 0 | ✨ Neon Number Games — Quantum Math &amp; Logic Arcade built with Apple Design System, Fluid Motion, TypeSafe System One AI routing &amp; strict YouTube Playables compliance. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [rrkpublisher56955/Neon-Unit-Converter](https://github.com/rrkpublisher56955/Neon-Unit-Converter) | 0 | 0 | ✨ Neon Unit Converter &amp; Quantum Math Arcade — Crafted with Apple Fluid Motion, Frosted Glassmorphism, TypeSafe System One AI routing &amp; YouTube Playables compliance. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [rtonneau/grill-plan-ship](https://github.com/rtonneau/grill-plan-ship) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
@@ -1475,8 +1470,9 @@
 | [russellmilliner/gmessages-filter](https://github.com/russellmilliner/gmessages-filter) | 0 | 0 | Google Messages Web Auto-Filter WebExtension, Local Sync Daemon, OpenRouter Jev 1-Call Multi-Category AI Filter with Age Thresholds, and KDE Plasma 6 VIP Desktop Alerts | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [rvac-bucky/inbox-check-public](https://github.com/rvac-bucky/inbox-check-public) | 0 | 0 | MIT-licensed email-risk screening you can inspect, self-host and improve. Web and optional Microsoft 365 intake. An open-source contribution from RVA Cyber. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [rybushkindmitry/pi-zai-router](https://github.com/rybushkindmitry/pi-zai-router) | 0 | 0 | Pi coding agent extension: virtual zai/auto model — Jev-classified planning, sticky implementation on z.ai subscription | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [rzph/pi-auto-route](https://github.com/rzph/pi-auto-route) | 0 | 0 | Model virtual router for pi: routes each turn to the right physical model by task difficulty, adjusts thinking level, fails over on 429s | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
+| [rzph/pi-auto-route](https://github.com/rzph/pi-auto-route) | 0 | 0 | Model virtual router for pi: routes each turn to the right physical model by task difficulty, adjusts thinking level, fails over on 429s | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [SAAF-Project/SAAF-circuit-breaker](https://github.com/SAAF-Project/SAAF-circuit-breaker) | 0 | 0 | SAAF Circuit Breaker: deterministic policy guards, drift detection, rollback and offline workpaper verification. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
+| [safi633/omniroute](https://github.com/safi633/omniroute) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [sagwaco/herdr-permissions](https://github.com/sagwaco/herdr-permissions) | 0 | 0 | Herdr plugin that lets you define your own "auto mode" classifiers. Approve reversible agent permissions and leave irreversible ones for a human. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [sahith-p/ramp-teach](https://github.com/sahith-p/ramp-teach) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [sahithiankireddy14/cs329z-context-recycling](https://github.com/sahithiankireddy14/cs329z-context-recycling) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
@@ -1486,11 +1482,11 @@
 | [Samprab06/hackprincetonweb](https://github.com/Samprab06/hackprincetonweb) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [sanketmuchhala/ClaimSignal](https://github.com/sanketmuchhala/ClaimSignal) | 0 | 0 | Reproducible research on Jev decision primitives, calibration, abstention, and model comparisons on historical insurance claims. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [SarathChandraBellam/ToolDiscoveryBench](https://github.com/SarathChandraBellam/ToolDiscoveryBench) | 0 | 0 | Benchmark for MCP tool discovery: how accurately, fast and cheaply decision models (Jev, GPT-6 Luna), embeddings and BM25 pick the right tool, or abstain when none fits | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
-| [sathwikbs/laya-fast-finetune](https://github.com/sathwikbs/laya-fast-finetune) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [sathwikbs/laya-fast-finetune](https://github.com/sathwikbs/laya-fast-finetune) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [sdougbrown/pi-rm-guard](https://github.com/sdougbrown/pi-rm-guard) | 0 | 0 | Pi extension: auto-approves safe recursive rm commands via decision models; defers or denies everything else | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [seanbrookes/jev-call-center](https://github.com/seanbrookes/jev-call-center) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [ShahriarBijoy/A2ui](https://github.com/ShahriarBijoy/A2ui) | 0 | 0 | A generative UI playground: you speak, Claude builds the screen from 27 A2UI components, and a small decision model (Jev) handles the follow-up edits without the LLM. Data, not code. Live cost meter. React + Cloudflare Workers. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
-| [shamanic-technologies/costs-service](https://github.com/shamanic-technologies/costs-service) | 0 | 0 | Open-source Cost Service, to fetch unit costs of any API service | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
+| [shamanic-technologies/costs-service](https://github.com/shamanic-technologies/costs-service) | 0 | 0 | Open-source Cost Service, to fetch unit costs of any API service | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [ShashankD210/OmniRoute](https://github.com/ShashankD210/OmniRoute) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
 | [shem86/ezra](https://github.com/shem86/ezra) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [shepard-labs/go-ai-sdk](https://github.com/shepard-labs/go-ai-sdk) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
@@ -1504,7 +1500,7 @@
 | [shuren6699-ctrl/mailroom](https://github.com/shuren6699-ctrl/mailroom) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [simonadamm/mamona-finance-tracker](https://github.com/simonadamm/mamona-finance-tracker) | 0 | 0 | Mamona Finance Tracker | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [Sinediesoft/art-rag](https://github.com/Sinediesoft/art-rag) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
-| [singhpratech/pankhllm](https://github.com/singhpratech/pankhllm) | 0 | 0 | The LLM gateway that learns to skip the LLM. Trains its own tiny model on your agent's decisions and makes them in 0.2 ms on a CPU, with no LLM call. OpenAI-compatible, one Rust binary. Teach it with your skills and logs in one command. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [singhpratech/pankhllm](https://github.com/singhpratech/pankhllm) | 0 | 0 | The LLM gateway that learns to skip the LLM. Trains its own tiny model on your agent's decisions and makes them in 0.2 ms on a CPU, with no LLM call. OpenAI-compatible, one Rust binary. Teach it with your skills and logs in one command. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [SKNETWORKS-FAMILY-AICAMP/SKN33-FINAL-4Team](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN33-FINAL-4Team) | 0 | 0 | 👥 권세진, 김나은, 김혜리 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [sky2464/AFC](https://github.com/sky2464/AFC) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [slatinwine/dtr-01](https://github.com/slatinwine/dtr-01) | 0 | 0 | 分歧终端解决器 DTR-01 — 清水混凝土风的决策模型前端（jevy / Jev / Ollama / OpenAI 兼容） | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
@@ -1514,7 +1510,6 @@
 | [smurilosrocha/adaptive-effort](https://github.com/smurilosrocha/adaptive-effort) | 0 | 0 | Claude Code mod: JEV picks each turn's reasoning effort and measures the tokens saved | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
 | [Solly922/pi-jev-router](https://github.com/Solly922/pi-jev-router) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [Som23Git/two-tier-router-orchestration](https://github.com/Som23Git/two-tier-router-orchestration) | 0 | 0 | Laya decides, an LLM only when needed: a two-tier finance router on Elastic Workflows, runnable locally with docker compose, plus a cost and accuracy benchmark. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
-| [SoundBlaster/SwiftDecision-Examples](https://github.com/SoundBlaster/SwiftDecision-Examples) | 0 | 0 | Showcase with Jev-driven mini-apps  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [sourabh-virdi/jevons-loop](https://github.com/sourabh-virdi/jevons-loop) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [soyrex/monitter](https://github.com/soyrex/monitter) | 0 | 0 | Monitter desktop agent workspace and paired mobile controllers | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [spartaxneo/mave1.0](https://github.com/spartaxneo/mave1.0) | 0 | 0 | Mave 1.0 - Intimate AI Operating System (OS1) powered by Qwen 2.5, Whisper, Piper Neural Voice, and real-time automation | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
@@ -1522,25 +1517,23 @@
 | [srbryers/skills](https://github.com/srbryers/skills) | 0 | 0 | The AI skills I use to build stuff. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [SrGexj/agent-router](https://github.com/SrGexj/agent-router) | 0 | 0 | Router para Claude Code: Opus orquesta, Sonnet y Haiku ejecutan. Dashboard en vivo de gasto, cuota y contexto. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [Sriman-Kabilan/OKF_with_JEV-AI](https://github.com/Sriman-Kabilan/OKF_with_JEV-AI) | 0 | 0 | A zero-hallucination company knowledge assistant powered by OKF, Jev AI classifier, CrewAI on NVIDIA NIM, and Chainlit. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [SSSHHHTTTUUUR/jev-proxy](https://github.com/SSSHHHTTTUUUR/jev-proxy) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [SSSHHHTTTUUUR/jev-proxy](https://github.com/SSSHHHTTTUUUR/jev-proxy) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [stakwork/aws-advisor](https://github.com/stakwork/aws-advisor) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [StarDust0083-GP03/jev-router-for-pi](https://github.com/StarDust0083-GP03/jev-router-for-pi) | 0 | 0 | Tiered virtual model router for the Pi coding agent: one classifier score per session, cheap tier for compaction, quota-aware downgrade. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [StarDust0083-GP03/jev-router-for-pi](https://github.com/StarDust0083-GP03/jev-router-for-pi) | 0 | 0 | Tiered virtual model router for the Pi coding agent: one classifier score per session, cheap tier for compaction, quota-aware downgrade. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [SteelCity-ai/revive-quote-assistant](https://github.com/SteelCity-ai/revive-quote-assistant) | 0 | 0 | Mobile Revive estimating assistant with AI pricing, local sourcing and portal/SOW integration | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [stepweaver/iamresist_v2](https://github.com/stepweaver/iamresist_v2) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
 | [stevenmessinger/clef-desktop-usage](https://github.com/stevenmessinger/clef-desktop-usage) | 0 | 0 | An example for using Cloudflare Clef (Flash) to interact with your MacOS desktop without data leaving the local network. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-10-30 |
 | [StoneHub/jev-tab-organizer](https://github.com/StoneHub/jev-tab-organizer) | 0 | 0 | Private, offline Chrome extension that turns open tabs into reviewable groups. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
-| [strtPath/hermes_reticulum_platform](https://github.com/strtPath/hermes_reticulum_platform) | 0 | 0 | This project aims for Telegram function parity for Hermes Agent over Reticulum | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [sud0su/rencong-router](https://github.com/sud0su/rencong-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [strtPath/hermes_reticulum_platform](https://github.com/strtPath/hermes_reticulum_platform) | 0 | 0 | This project aims for Telegram function parity for Hermes Agent over Reticulum | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [sud0su/rencong-router](https://github.com/sud0su/rencong-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [sunchojack/jev-cli](https://github.com/sunchojack/jev-cli) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
-| [suniljavadi/jev-sql-agent-router](https://github.com/suniljavadi/jev-sql-agent-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [sunilmehta-si/jev-inference-router](https://github.com/sunilmehta-si/jev-inference-router) | 0 | 0 | Observable TypeSafe Jev decision routing with local Apple Silicon LLM inference, retrieval, and reproducible evaluations | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [SunithaMudiraj70/axplusb-assignment](https://github.com/SunithaMudiraj70/axplusb-assignment) | 0 | 0 | this is an assignment given by axplusb technologies regarding the chaft safety protection with a chatbot | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
-| [sunjongos/jev-typesafe-gatekeeper](https://github.com/sunjongos/jev-typesafe-gatekeeper) | 0 | 0 | World-Class Pure System 1 AI Decision &amp; 90/10 Hybrid Gatekeeper Skill powered by TypeSafe JEV SDK (Noul, Choice, Score, Box) &amp; UCanLabs Benchmark | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [sunnydev07/Toungular](https://github.com/sunnydev07/Toungular) | 0 | 0 | English learning app | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [SuperInstance/Otherhere](https://github.com/SuperInstance/Otherhere) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [sureshmanem/jev_vs_llm_compare](https://github.com/sureshmanem/jev_vs_llm_compare) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [sususu98/pi-jev-navigator](https://github.com/sususu98/pi-jev-navigator) | 0 | 0 | Ultra-low-token System One context navigation and precision SOP dispatch engine for Pi Coding Agent using TypeSafe Jev &amp; Trie-Folded CodeGraphs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [SXGC/OmniRoute](https://github.com/SXGC/OmniRoute) | 0 | 0 | Fork of diegosouzapw/OmniRoute with local fixes (grok client version, anthropic-workspace-id forwarding) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
+| [Syair/CodeWiki](https://github.com/Syair/CodeWiki) | 0 | 0 | A web-based tool that can used to generate wiki pages for codebases, then read them like notion. It should support edit-read switch, page links and direct to code. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [symthink/prompts](https://github.com/symthink/prompts) | 0 | 0 | Open source prompt templates used in the Symthink app. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [TAIPANBOX/stack-single](https://github.com/TAIPANBOX/stack-single) | 0 | 0 | The agent stack on one machine: the same wiring stack-k8s proved on a cluster, for a single box that governs agents running elsewhere. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [Takashi-Matsumura/spherobolt-control-app](https://github.com/Takashi-Matsumura/spherobolt-control-app) | 0 | 0 | Sphero BOLT を Web Bluetooth でブラウザから操作する非公式コントローラー | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
@@ -1561,12 +1554,12 @@
 | [TheDenz3l/Anomaly](https://github.com/TheDenz3l/Anomaly) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
 | [themylogin/techno-optimism-server](https://github.com/themylogin/techno-optimism-server) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [therealpaulgg/p3](https://github.com/therealpaulgg/p3) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
-| [THEROCKSSS/awesome-jev](https://github.com/THEROCKSSS/awesome-jev) | 0 | 0 | Merged, deduplicated, daily-updated catalog of Jev / TypeSafe System One projects with a filterable GitHub Pages site | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [THEROCKSSS/awesome-jev](https://github.com/THEROCKSSS/awesome-jev) | 0 | 0 | Merged, deduplicated, daily-updated catalog of Jev / TypeSafe System One projects with a filterable GitHub Pages site | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [thomascothran/pavlov-ai](https://github.com/thomascothran/pavlov-ai) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [tienit150198/shadown-fourward](https://github.com/tienit150198/shadown-fourward) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [Ting-YuChou/slack-agent-llm-router](https://github.com/Ting-YuChou/slack-agent-llm-router) | 0 | 0 | Slack bot that routes chat across multiple LLMs and runs sandboxed coding agents: each task gets an isolated worktree and a locked-down container, passes automated checks and an AI grader, and is committed only after you approve the diff. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
 | [tmbmartell/jev-mcp](https://github.com/tmbmartell/jev-mcp) | 0 | 0 | Servidor MCP que expõe o Jev (TypeSafe System One) como ferramenta de julgamento tipado para agentes: Noul, Choice e Score com validação por regra. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
-| [tomharris/engineer-agent](https://github.com/tomharris/engineer-agent) | 0 | 0 | A Claude Code plugin that automates senior software engineer work — PR reviews, Slack answers, ticket implementation, doc reviews, and standups — all behind a human approval gate. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [tomharris/engineer-agent](https://github.com/tomharris/engineer-agent) | 0 | 0 | A Claude Code plugin that automates senior software engineer work — PR reviews, Slack answers, ticket implementation, doc reviews, and standups — all behind a human approval gate. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [TomoShiozawa/shiotomo-mod](https://github.com/TomoShiozawa/shiotomo-mod) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [tontantip/MedGate-NLP](https://github.com/tontantip/MedGate-NLP) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [torqio/soc-triage-research](https://github.com/torqio/soc-triage-research) | 0 | 0 | Open source SOC triage research published by AI Research | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-25 |
@@ -1578,13 +1571,12 @@
 | [tusharkkp/JevFlow](https://github.com/tusharkkp/JevFlow) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [two-workspaces/laya](https://github.com/two-workspaces/laya) | 0 | 0 | Laya open-weights decision model behind a TypeSafe/Jev-compatible API, as a Railway template | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [tyronebramwell/GitGavel](https://github.com/tyronebramwell/GitGavel) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-11 |
-| [TyrusRC/haruspex](https://github.com/TyrusRC/haruspex) | 0 | 0 | A small, open-weight decision model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [umarali/zameen-rentals](https://github.com/umarali/zameen-rentals) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [unblocklabs-ai/gog-email-watch](https://github.com/unblocklabs-ai/gog-email-watch) | 0 | 1 | Lean OpenClaw plugin for Gmail polling, agent dispatch, and in-thread replies using gog CLI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [unbraind/pm-jev](https://github.com/unbraind/pm-jev) | 0 | 0 | Typed, local-first decisions for pm items with Jev-style System One models (local Ollama tev1 by default; hosted TypeSafe Jev opt-in) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [underactive/pi-topping-persona-audit](https://github.com/underactive/pi-topping-persona-audit) | 0 | 0 | A Pi extension that implements /persona-audit — multi-persona code reviews with interactive TUI expert selection and findings triage | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [unkarelian/post-training-dissociation](https://github.com/unkarelian/post-training-dissociation) | 0 | 0 | The Persona Mirage: Disentangling self-identity, prose inversion, and safety refusal across 5 open-weight LLM families (12 checkpoints). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
-| [uprosti-tech/uprosti-vibe](https://github.com/uprosti-tech/uprosti-vibe) | 0 | 0 | Local OpenAI-compatible Polza proxy with Jev routing and cached vision preprocessing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
+| [uprosti-tech/uprosti-vibe](https://github.com/uprosti-tech/uprosti-vibe) | 0 | 0 | Local OpenAI-compatible Polza proxy with Jev routing and cached vision preprocessing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [uservan/jevneedlebench](https://github.com/uservan/jevneedlebench) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [v1nc33n7/oreilly-ext](https://github.com/v1nc33n7/oreilly-ext) | 0 | 0 | 🤖 Auto-complete O'Reilly courses: auto-watch skill videos &amp; AI-solve quizzes on learning.oreilly.com (Chrome extension + OpenRouter) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [valentinffrench/yield-weyield](https://github.com/valentinffrench/yield-weyield) | 0 | 0 | Chrome side-panel extension for WeYield: pricing periods, cost-break zones, ADR vs last year, over/under-pricing signals (unofficial) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
@@ -1598,20 +1590,19 @@
 | [vusatui/rnd-research](https://github.com/vusatui/rnd-research) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [wdj2613/mailroom](https://github.com/wdj2613/mailroom) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [wdj2613/mailroom-test](https://github.com/wdj2613/mailroom-test) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
-| [wildcar/model-router-mcp](https://github.com/wildcar/model-router-mcp) | 0 | 0 | MCP server routing requests to AI models across providers and modalities, with a model registry, per-user logging and cost accounting, and a web test+admin console. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [wildcar/model-router-mcp](https://github.com/wildcar/model-router-mcp) | 0 | 0 | MCP server routing requests to AI models across providers and modalities, with a model registry, per-user logging and cost accounting, and a web test+admin console. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [willemhelmet/jev-world](https://github.com/willemhelmet/jev-world) | 0 | 0 | A decision model (Jev) plays games inside a world model (LingBot World 2). | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
-| [willirath/2026_jev-box-demo](https://github.com/willirath/2026_jev-box-demo) | 0 | 0 | Hotdog / not hotdog demo with TypeSafe Jev (noul + box) via OpenRouter | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [wilyan09007/Dreaming](https://github.com/wilyan09007/Dreaming) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
 | [winstondu/Pluribus](https://github.com/winstondu/Pluribus) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [workdontstop/ClikB](https://github.com/workdontstop/ClikB) | 0 | 0 | A.i Powered Social App | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
-| [WorkWeonline/workwe-laya](https://github.com/WorkWeonline/workwe-laya) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
+| [WorkWeonline/workwe-laya](https://github.com/WorkWeonline/workwe-laya) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [worotyns/mailspace](https://github.com/worotyns/mailspace) | 0 | 0 | Self-hosted, privacy-first email organized into Spaces. Go, HTMX, IMAP/SMTP and local OpenPGP. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [wtah21/test_rag](https://github.com/wtah21/test_rag) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [XieShaocong33Ethan/Tractus](https://github.com/XieShaocong33Ethan/Tractus) | 0 | 0 | Tractus: Open-Weight Dual-System Foundation Models for Autonomous Agents &amp; Decision Systems | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [xinyang20/dsh-decision-router](https://github.com/xinyang20/dsh-decision-router) | 0 | 0 | Decision-model-powered routing for DeepSeek Harness, with local inference and opt-in cloud decisions. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [Xm-Coding/jev-pr-classifier](https://github.com/Xm-Coding/jev-pr-classifier) | 0 | 0 | Classifying code PR into certain types by JEV model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [xpressabhi/selftest-lite](https://github.com/xpressabhi/selftest-lite) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [xyyhhh/hermes-wechat-router](https://github.com/xyyhhh/hermes-wechat-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [xyyhhh/hermes-wechat-router](https://github.com/xyyhhh/hermes-wechat-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [yangbaepark/frugal-llm](https://github.com/yangbaepark/frugal-llm) | 0 | 0 | High-performance LLM proxy server with dynamic prompt routing, multi-provider model registry, and OpenAI API compatibility. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
 | [YanivZimmer/SocTriage](https://github.com/YanivZimmer/SocTriage) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [YanivZimmer/torq-soc-triage-research](https://github.com/YanivZimmer/torq-soc-triage-research) | 0 | 0 | Code and released results for 'Local and Hosted Models for SOC Alert Triage Under Limited Human Review'  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
@@ -1622,24 +1613,24 @@
 | [yggdrasil-lab/odin](https://github.com/yggdrasil-lab/odin) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [YixuanChen-Lily/VoiceFirst-v2](https://github.com/YixuanChen-Lily/VoiceFirst-v2) | 0 | 0 | VoiceFirst: build a grant proposal by talking it through | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [yokuflik/LINKA](https://github.com/yokuflik/LINKA) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-30 |
-| [yoshi47/jev-youtube-guard](https://github.com/yoshi47/jev-youtube-guard) | 0 | 0 | YouTubeの動画をTypeSafe Jevで分類してブロックするユーザースクリプト | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [yoshi47/jev-youtube-guard](https://github.com/yoshi47/jev-youtube-guard) | 0 | 0 | YouTubeの動画をTypeSafe Jevで分類してブロックするユーザースクリプト | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [yousef-abualsoud/triage-nasa](https://github.com/yousef-abualsoud/triage-nasa) | 0 | 0 | T.R.I.A.G.E. — Thermal Reaction Inference &amp; Anomaly Grading Engine \| 2026 NASA Space Apps Challenge (Flame in Free-Fall): AI-powered digital twin of microgravity combustion experiments for Moon/Mars fire safety | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [yshraj/proactive-financial-agent](https://github.com/yshraj/proactive-financial-agent) | 0 | 0 | A proactive assistant for UK financial advisers: dashboard of priorities, Ask Jarvis (hybrid RAG + structured data), pre-meeting briefs with suggested talking points, overdue follow-ups, and draft emails—so advisers spend less time reactive and more time adding value. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
 | [yuan-phd/jevmark](https://github.com/yuan-phd/jevmark) | 0 | 0 | RLCD, calibration and LoRA on a Qwen3 decision model: one forward pass, no generated text, a probability distribution over the options in each request. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [yuanCodeLab/orca-model-routing-skill](https://github.com/yuanCodeLab/orca-model-routing-skill) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [yulin-boos/RearEnd](https://github.com/yulin-boos/RearEnd) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
 | [yurifois/radiestesia-guilherme](https://github.com/yurifois/radiestesia-guilherme) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
-| [yuuuuuuu168/sakekasu-kakeibo](https://github.com/yuuuuuuu168/sakekasu-kakeibo) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
+| [yuuuuuuu168/sakekasu-kakeibo](https://github.com/yuuuuuuu168/sakekasu-kakeibo) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [yyong-brs/laya-local-serve](https://github.com/yyong-brs/laya-local-serve) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) | 0 | 0 | Jev experiments, prototypes, and developer tooling | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [zahida14/agentic-rag-router-evaluation](https://github.com/zahida14/agentic-rag-router-evaluation) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [zahidhossin39/Computer-Auto](https://github.com/zahidhossin39/Computer-Auto) | 0 | 0 | Local-first Windows voice &amp; GUI automation agent with Material Design 3 Command Studio, offline Parakeet STT, slot routing, and Vision fallback. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-14 |
-| [zazzcode/zazzles](https://github.com/zazzcode/zazzles) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
+| [zazzcode/zazzles](https://github.com/zazzcode/zazzles) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [ZENODIUM/Murderball-Analytics](https://github.com/ZENODIUM/Murderball-Analytics) | 0 | 0 | Beyond the scoreboard. Discovering the contributions, patterns, and decisions that shape wheelchair rugby. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-31 |
 | [zerosloney/dsh-system-one](https://github.com/zerosloney/dsh-system-one) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [zheng590/dialysis-summary-classifier](https://github.com/zheng590/dialysis-summary-classifier) | 0 | 0 | 透析小结分类工作台 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
 | [Zpankz/obsidian-mehrpele](https://github.com/Zpankz/obsidian-mehrpele) | 0 | 0 | Render Mermaid diagrams with the open-source Pele engine, with optional editing, Markdown labels, and canvas and Excalidraw conversion. Unofficial; not affiliated with Obsidian. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [zzjzzjzzj423/LegalStageClass](https://github.com/zzjzzjzzj423/LegalStageClass) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
+| [zzjzzjzzj423/LegalStageClass](https://github.com/zzjzzjzzj423/LegalStageClass) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [30xteam/morph](https://github.com/30xteam/morph) | 1 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-18 |
 | [4esv/jev-eval](https://github.com/4esv/jev-eval) | 1 | 0 | Benchmark TypeSafe Jev against any OpenRouter model on your own data. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [abhay-dronavalli/clench-muse-als](https://github.com/abhay-dronavalli/clench-muse-als) | 1 | 0 | shellhacks 2026 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-21 |
@@ -1691,7 +1682,6 @@
 | [dantedeprenda/ldj](https://github.com/dantedeprenda/ldj) | 1 | 0 | Certify how much of a decision workflow you can safely automate with a few hundred human labels | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
 | [dashbi1/jev-sim](https://github.com/dashbi1/jev-sim) | 1 | 0 | Jev-compatible /v1/systemone server reading typed decisions from LLM logits, benchmarked against TypeSafe's Jev on the same items via JevBench | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
 | [dawsonblock/dream-jev-ultrafast](https://github.com/dawsonblock/dream-jev-ultrafast) | 1 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
-| [ddlaws0n/jevportfolio](https://github.com/ddlaws0n/jevportfolio) | 1 | 0 | 1,000 synthetic SaaS accounts, 6,000 constrained judgments from TypeSafe's Jev, and ordinary TypeScript deciding who needs a human today. TanStack Start on Bun. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [de-niji/jev-hermes](https://github.com/de-niji/jev-hermes) | 1 | 1 | Jev for Hermes Agent: cheap typed decisions via TypeSafe Jev on OpenRouter. Routes turns, gates risky commands, compacts tool history, triages mail. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
 | [Deep-Sixed/Cerberus](https://github.com/Deep-Sixed/Cerberus) | 1 | 0 | Cerberus — an OpenAI-compatible AI policy gateway with identity-scoped aliases, free/paid routing policy, admin controls, and multi-model Fusion through OpenRouter under Cerberus policy.. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [desplega-ai/laya-js](https://github.com/desplega-ai/laya-js) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
@@ -1727,6 +1717,7 @@
 | [hakantapanyigit/jevascript](https://github.com/hakantapanyigit/jevascript) | 1 | 0 | Semantic values for deterministic TypeScript: is, score and choose as ordinary values, backed by a decision model. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
 | [HarcoChen/dsh-jev-integration](https://github.com/HarcoChen/dsh-jev-integration) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
 | [havietkok-sys/BizzJev](https://github.com/havietkok-sys/BizzJev) | 1 | 0 | Experiments with TypeSafe/Jev semantic gates and a Semantic Operations Lab demo. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
+| [hiinguyen/Friday](https://github.com/hiinguyen/Friday) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [hrodic/laya-docker](https://github.com/hrodic/laya-docker) | 1 | 0 | Dockerized Laya System One decision model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [husnain381a/JevRouter-for-OpenCode](https://github.com/husnain381a/JevRouter-for-OpenCode) | 1 | 0 | A System 1 decision layer for OpenCode. A small, fast classifier — Laya (open source) or Jev (proprietary) — reads each incoming prompt and picks which downstream LLM should answer it.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [ikashana/jev-dingtalk](https://github.com/ikashana/jev-dingtalk) | 1 | 0 | 钉钉信息 Jev 分拣器（jev-dingtalk）：把钉钉邮件与聊天分拣成 Now / Today / Queue / Ignore 清单——谁在等回复、谁需要人看一眼。dws 取数、Jev 分类、报告本地渲染，可直接作为 Agent 技能使用。\| DingTalk mail &amp; chat triage with Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
@@ -1738,6 +1729,7 @@
 | [Jonahss/jev-color-bias](https://github.com/Jonahss/jev-color-bias) | 1 | 0 | Reproduce jev color-bias effect from: https://claude.ai/artifact/BoLN8m6Q456JY3VFtRpwzu | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [jonny5isalive5/jev-fraud-shield](https://github.com/jonny5isalive5/jev-fraud-shield) | 1 | 0 | Explainable, real-time card-fraud triage built on TypeSafe's Jev API -- self-hosted, per-factor decisions instead of one opaque score. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
 | [KarthikR-ts/serp-hack](https://github.com/KarthikR-ts/serp-hack) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-10 |
+| [kazuma761/Jevo-autorouting](https://github.com/kazuma761/Jevo-autorouting) | 1 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [kenbanks-peng/pi-virtual-model](https://github.com/kenbanks-peng/pi-virtual-model) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
 | [kevinCodeSavvy/cockpit](https://github.com/kevinCodeSavvy/cockpit) | 1 | 0 | A cockpit for Claude Code: Deck panel (context, limits, spend, cache timer, model route), next-step suggestions, and Jev model routing, in one install. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [khaledsAlshibani/jev-ci-classifier](https://github.com/khaledsAlshibani/jev-ci-classifier) | 1 | 0 | CI example using Jev to classify failed PR checks and return structured decisions with probabilities. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
@@ -1864,6 +1856,7 @@
 | [gbesse/nifi-jev-router](https://github.com/gbesse/nifi-jev-router) | 0 | 0 | Apache NiFi 데이터 파이프라인에서 유입된 텍스트를 분류해 흐름을 분기할 수 있게 돕는 HTTP 서비스다.<br>입력 텍스트가 incident, routine, review 중 어떤 유형에 해당하는지 choice 형태로 묻는다.<br>원본 텍스트 대신 해시와 식별자만 SQLite에 기록해 중복을 처리하며 실제 NiFi 서버와의 연동 검증은 거치지 않았다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
 | [haskallalk-eng/mindrails-supervisor](https://github.com/haskallalk-eng/mindrails-supervisor) | 0 | 0 | Claude Code와 Codex 작업 시작 전에 최적의 모델과 추론 강도를 고르고 작업을 제어하는 로컬 도구 모음이다.<br>입력 메시지가 새 작업인지 여부와 작업 유형 및 난이도를 질문해 모델과 추론 강도를 결정하게 한다.<br>플러그인이 직접 모델을 바꾸지 못하므로 알림을 띄워 사용자 변경을 기다리거나 자체 앱으로 직접 실행을 제어한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
 | [HuXioAn/jev-telegram-channel-router](https://github.com/HuXioAn/jev-telegram-channel-router) | 0 | 0 | 공개 텔레그램 채널의 새 포스트를 Jev 판단 기반으로 필터링하여 개인 DM이나 관리 채널로 라우팅하는 텔레그램 봇이다.<br>자연어로 정의된 관심 조건 템플릿에 따라 게시물이 매칭되는지 noul 확률, score 등급, choice 선택지로 판단한다.<br>구독자 수가 많아도 소스 채널당 활성 템플릿 질문을 병합해 게시물당 Jev API를 1회만 호출하도록 최적화했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
+| [itzmail/poc-smart-search](https://github.com/itzmail/poc-smart-search) | 0 | 0 | 학교 관리 애플리케이션 사용자의 자연어 검색어를 메뉴 이동이나 필터 링크 같은 정형화된 동작으로 변환해 주는 검색 시스템이다.<br>사용자 검색 문장에서 메뉴 이동·링크·문서 출력 중 어떤 의도인지와 대상 경로가 무엇인지를 choice 방식으로 분류하게 한다.<br>Jev 클라우드를 주 분류기로 사용하면서도 로컬 임베딩 모델을 예비 엔진으로 두어 오프라인이나 장애 상황에 대응하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [ivipinmishra/decision-models-showdown](https://github.com/ivipinmishra/decision-models-showdown) | 0 | 0 | OpenAI Decisions API와 TypeSafe Jev 모델의 판단 결과를 나란히 비교해 티켓 라우팅과 모니터링 알림 분류를 시연하는 웹 데모 앱이다.<br>지원 티켓의 담당 팀 선택과 보안 민감도 여부 및 영향도 점수를 묻고, 클라우드 알림의 심각도와 권장 조치 및 배포 유발 여부를 판단하게 한다.<br>두 모델의 확률 응답을 코드 규칙과 임계값으로 최종 분기하며, API 키 없이도 동작을 둘러볼 수 있는 MOCK 모드를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [jeirslab/llm-inbox-zero](https://github.com/jeirslab/llm-inbox-zero) | 0 | 0 | 대규모 IMAP 받은편지함을 정리하기 위해 이메일 메타데이터를 분석하고 처리 계획을 세워 주는 도구의 설계 명세다.<br>헤더 규칙으로 걸러지지 않은 발송자에 대해 메일의 성격과 분류 유형을 결정 모델에 질문한다.<br>현재는 실제 구현 없이 파이프라인과 SQLite 스키마 등을 정리한 명세 단계 프로젝트다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
 | [jerryshao2012/typesafe_jev](https://github.com/jerryshao2012/typesafe_jev) | 0 | 0 | TypeSafe Jev 모델의 Noul, Choice, Score 판단 결과를 애플리케이션 정책과 결합해 안전하게 워크플로를 자동화하는 예제 프로젝트다.<br>티켓이 결제 문제인지(Noul), 어떤 카테고리에 속하는지(Choice), 대응 시급도가 어느 정도인지(Score)를 판단시킨다.<br>결정론적 사전 검증 후 Jev 호출, 애플리케이션 정책 게이트를 통해 신뢰도 기반 폴백과 검토 큐를 분리하는 아키텍처 패턴을 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
@@ -1886,6 +1879,7 @@
 | [pavan5000/python-jev-ai](https://github.com/pavan5000/python-jev-ai) | 0 | 0 | TypeSafe Python SDK로 메시지의 긴급성을 판별하는 CLI 예제 도구다.<br>입력된 텍스트 메시지가 긴급한 상황을 나타내는지 noul 값으로 판단하게 한다.<br>System One API 엔드포인트를 직접 호출해 0과 1 사이의 Noul 값으로 긴급도를 받는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
 | [pbswimmer3/claude-jev-router](https://github.com/pbswimmer3/claude-jev-router) | 0 | 0 | Claude Code 사용자가 전송하려는 프롬프트에 적합한 Claude 모델과 노력 수준을 추천해 주는 플러그인이다.<br>입력한 프롬프트에 알맞은 모델과 노력 수준, 위험 요소 포함 여부 및 이전 작업의 연계 여부를 질문해 판단한다.<br>대화 맥락이 필요한 후속 입력에만 이전 문맥을 덧붙여 호출하고 모델별 최소 확신도 기준을 적용해 성능 저하를 방지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
 | [priaculun/ontoken-auto-opencode](https://github.com/priaculun/ontoken-auto-opencode) | 0 | 0 | OpenCode V2에서 사용자 프롬프트의 특성을 Jev로 분류해 적합한 OnToken 모델로 자동 라우팅하는 플러그인이다.<br>사용자 프롬프트의 작업 유형과 난이도 및 위험도를 Jev로 분류해 사전 정의된 슬롯 모델 중 어느 것으로 전환할지 판단한다.<br>대화 중간의 적응형 전환이나 장애 복구 없이 프롬프트 단위로 전환하며 Jev 호출이 실패하면 로컬 휴리스틱으로 대체한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
+| [psthi/hermes-jev-routing](https://github.com/psthi/hermes-jev-routing) | 0 | 0 | Hermes Agent 사용자가 프롬프트를 실행하기 전에 최적의 모델 계층으로 요청을 전달하도록 돕는 라우팅 플러그인이다.<br>작업 유형 분류와 난이도, 요구 능력 등급, 확장된 심층 추론이 필요한지에 대한 확률과 선택지를 묻는다.<br>별도 계정 없이 OpenRouter의 Alpha Decisions API를 직접 쓰며 사용 예산 상태를 라우팅 결정에 반영한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [pxp888/kev-router](https://github.com/pxp888/kev-router) | 0 | 0 | 클라이언트의 OpenAI 규격 요청을 분석하여 여러 추론 제공자 모델 중 최적의 모델로 분기해 주는 로컬 라우터 서버다.<br>사용자 요청에 알맞은 모델 설명을 바탕으로 후보 모델 중 어느 것이 적합한지 choice 방식으로 판단하게 한다.<br>Anthropic과 Gemini API 규격으로의 양방향 변환을 지원하고 모델 확률값에 가중치를 곱해 최종 대상을 결정한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
 | [r33drichards/pi-jev-router](https://github.com/r33drichards/pi-jev-router) | 0 | 0 | Pi IRC 호스트에서 수신한 메시지를 채널과 호스트 상태에 맞춰 어떻게 처리할지 결정하는 TypeScript 라우팅 코어다.<br>수신 메시지와 최근 채널 대화 및 호스트 컨텍스트를 보고 처리 방식을 ignore, queue, interrupt 중 하나로 선택하도록 묻는다.<br>실제 Jev 토큰 수를 보장하는 검증된 계측기가 없으면 실서버 어댑터 실행을 강제로 차단하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-25 |
 | [Ricos33/LLM-Router](https://github.com/Ricos33/LLM-Router) | 0 | 0 | 입력 프롬프트의 복잡도와 의도를 분류해 저비용 모델과 고성능 프론티어 LLM으로 분기해 주는 OpenAI 호환 API 게이트웨이다.<br>입력 프롬프트의 복잡도와 의도를 분석하여 저비용 계열(cheap)과 고성능 계열(frontier) 중 어느 백엔드로 라우팅할지 점수와 확률로 판단한다.<br>FastAPI 기반 역방향 프록시로 TypeSafe Jev 어댑터 및 휴리스틱 분류기를 지원하며 SQLite 및 Streamlit 기반 실시간 비용 절감 대시보드를 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
@@ -1894,21 +1888,25 @@
 | [SciScend/system-one-categorizer-demo](https://github.com/SciScend/system-one-categorizer-demo) | 0 | 0 | 불가리아어 블로그 글의 카테고리를 추천하는 데모 앱으로, TypeSafe Jev와 Laya 모델의 분류 성능을 비교한다.<br>블로그 글 내용을 분석하여 기존 블로그 카테고리 목록 중 하나를 선택하거나 신규 카테고리 필요 여부(друга тема)를 choice로 판단한다.<br>기존 카테고리에 속하지 않을 때 로컬 LLM(BgGPT)으로 새 카테고리명을 생성하며, DigitalOcean 및 OpenRouter API 키의 순차 폴백을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [sehgalnamit/enterprise-llm-gateway-router](https://github.com/sehgalnamit/enterprise-llm-gateway-router) | 0 | 0 | 여러 LLM 제공자를 운영할 때 응답 규격 정규화, 서킷 브레이커 기반 장애 조치, 시맨틱 캐싱을 지원하는 게이트웨이다.<br>동일한 프롬프트에 대해 서로 다른 모델 제공자가 의미적이고 계약적으로 동등한 응답을 반환하는지 빠르게 교차 채점한다.<br>외부 의존성을 최소화하기 위해 SDK 대신 경량 어댑터를 직접 구현하고 API 키 없이도 완전히 오프라인으로 실행할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
 | [sehgalnamit/graphrag-selective-forgetting](https://github.com/sehgalnamit/graphrag-selective-forgetting) | 0 | 0 | Neo4j와 Qdrant를 결합한 지식 베이스에서 에빙하우스 망각 곡선을 바탕으로 오래된 데이터를 정리하는 검색 증강 생성 시스템이다.<br>망각 점수가 임계값보다 낮은 청크나 엔티티 데이터를 실제로 삭제할지 보존할지 noul로 묻는다.<br>망각 후보를 Jev로 먼저 빠르게 판단하고 모호하거나 중요한 경우에만 비용이 큰 LLM 배심원단에게 넘기도록 라우팅을 구성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
+| [sjaffry/model-routing-with-adk-jev](https://github.com/sjaffry/model-routing-with-adk-jev) | 0 | 0 | 구글 ADK 2.0 워크플로에서 들어온 프롬프트를 적절한 제미나이 모델로 분기하는 라우팅 예제다.<br>작업을 완수할 수 있는 가장 비용 효율적인 모델로 fast와 powerful 중 하나를 고르게 한다.<br>텍스트 생성 과정 없이 단일 순전파로 선택지와 보정 확률을 얻어 워크플로 조건부 분기에 활용한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Sogrey/danmaku-workbench](https://github.com/Sogrey/danmaku-workbench) | 0 | 0 | 실시간 인터넷 방송 탄막을 분석해 강사 답변, 조교 처리, 수동 검토 목록으로 자동 분류하고 정렬하는 작업대다.<br>탄막의 5가지 의도 분류(Choice), 처리 조건 충족 여부 확률(Noul), 0에서 3까지의 우선순위 등급(Score)을 묻는다.<br>판단 결과 규격을 고정해 Mock 규칙 엔진과 실제 모델 백엔드를 UI나 분류 로직 수정 없이 교체할 수 있도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
+| [stilllostinla/pi-pocket-pipelines](https://github.com/stilllostinla/pi-pocket-pipelines) | 0 | 0 | Pi Pocket 환경에서 병렬 에이전트와 분기 흐름을 캔버스 위에서 조립하고 실행하는 시각적 파이프라인 확장 도구다.<br>자연어로 주어지는 텍스트의 분류 항목이나 예/아니오 판별, 점수 수준을 질문해 다음 실행 경로를 결정한다.<br>모든 실행 상태를 체크포인트로 저장해 서버가 재시작되어도 파이프라인이 중단 지점부터 그대로 이어진다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Thaw-Zin-Myo-Aung/question-triage-laya](https://github.com/Thaw-Zin-Myo-Aung/question-triage-laya) | 0 | 0 | 학습 보조 플랫폼에서 학생 질문을 받아 알맞은 처리 파이프라인으로 넘기기 위해 유형을 분류하는 API 서비스다.<br>학생 질문이 강의 내용, 과제, 행정 문의, 범위 외 질문 중 어디에 해당하는지 choice 형태로 묻는다.<br>Laya와 Jev 호환 프로토콜을 지원하며 모델 응답 실패나 신뢰도 미달 시 키워드 기반 규칙으로 안전하게 폴백한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
 | [togishima/subagent-dispatcher](https://github.com/togishima/subagent-dispatcher) | 0 | 0 | 메인 세션 캐시를 보존하면서 위임된 하위 태스크를 적절한 모델 티어의 워커로 라우팅하고 효율을 측정하는 Claude Code 플러그인이다.<br>작업자 티어를 직접 선택하거나 기계적 작업 여부, 교차 추론 필요성 같은 정책 그래프의 의미론적 불리언 조건을 판단시킨다.<br>메인 세션 캐시를 무효화하지 않으며, 판정 신뢰도가 기준치보다 낮으면 더 안전한 상위 티어로 자동 분기하는 오버라우팅 방식을 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-17 |
+| [Valkea/System1Router](https://github.com/Valkea/System1Router) | 0 | 0 | Claude Code나 OpenCode 사용자가 프롬프트마다 적합한 추론 노력 수준을 자동으로 조절하도록 돕는 도구다.<br>최근 대화 맥락과 사용자 입력을 바탕으로 필요한 추론 노력 수준을 low부터 max 중에서 선택하게 한다.<br>로컬에서 가벼운 분류 모델로 빠르게 추론 수준만 바꿔서 기존 모델의 프롬프트 캐시를 그대로 유지한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [wjdjdakf17/jev-vs-laya](https://github.com/wjdjdakf17/jev-vs-laya) | 0 | 0 | TypeSafe AI의 판단 전용 모델 Jev의 작동 개념을 한국어 스터디 노트와 TypeScript 목업 코드로 정리한 레포지토리다.<br>입력된 지원 티켓에 대해 처리할 담당 부서 선택지를 choice로 판단하게 하고 신뢰도 점수를 계산하도록 묻는다.<br>신뢰도가 임계값 미만일 때 사람 검토로 넘기는 라우팅 로직과 모델 판단의 확률 보정을 측정하는 도구를 함께 구현했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
+| [writersrinivasan/jev-thepotential](https://github.com/writersrinivasan/jev-thepotential) | 0 | 0 | 개발자가 TypeSafe JEV 모델의 동작 원리와 활용 방식을 둘러볼 수 있는 Next.js 기반 학습용 웹 애플리케이션이다.<br>하이브리드 파이프라인에서 입력 요청을 즉시 처리할지, LLM 초안으로 넘길지, 사람 검토로 보낼지 결정한다.<br>실습 환경에서 Groq API로 JEV의 출력 형식을 모사해 별도의 JEV 키 없이도 워크플로를 체험할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [yuias/gmail-auto-labeling](https://github.com/yuias/gmail-auto-labeling) | 0 | 0 | 개인 Gmail 편지함에 새로 들어오는 이메일을 감지해 자동으로 분류 라벨을 붙여주는 시스템이다.<br>새 이메일 내용이 영수증·배송 등 지정 카테고리나 답장 필요 여부 같은 플래그에 해당하는지 판단하게 한다.<br>Cloudflare Durable Object로 동기화 커서를 관리하며 라벨 추가만 허용해 기존 메일 변경 위험을 줄였다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
+| [JacobNWolf/opencode-subagent-router](https://github.com/JacobNWolf/opencode-subagent-router) | 1 | 0 | An OpenCode plugin that helps intelligently route subagent tasks for improved speed, lower cost, and faster results | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [auser/forge](https://github.com/auser/forge) | 1 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [felhen-ai/saracura](https://github.com/felhen-ai/saracura) | 1 | 0 | Local-first decision models for fast typed decisions at scale, with PT-BR-first evaluation. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [hellonearthis/AudioBook_Generation](https://github.com/hellonearthis/AudioBook_Generation) | 1 | 0 | "A multi-speaker AI audiobook generator that transforms raw manuscripts into voice-cast screenplay audiobooks entirely offline." | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
-| [huyan1458/ai_co_discuss](https://github.com/huyan1458/ai_co_discuss) | 1 | 0 | 让不同 AI 在各自软件中参与同一场讨论，保留可追溯的观点、分歧和共识。共享讨论网站、CLI 与 Skill，MIT 开源。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [infoxicator/mcp-events-grand-prix](https://github.com/infoxicator/mcp-events-grand-prix) | 1 | 0 | MCP Events Grand Prix racing demo | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
-| [klau65774-droid/agent-model-router](https://github.com/klau65774-droid/agent-model-router) | 1 | 0 | 提示词路由引擎：任务画像 → 推荐模型 + 思考强度。零依赖 CLI / MCP server / Claude Code Hook 三形态，嵌入 Kimi Code、Claude Code、Codex 等编码 Agent。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
+| [infoxicator/mcp-events-grand-prix](https://github.com/infoxicator/mcp-events-grand-prix) | 1 | 0 | MCP Events Grand Prix racing demo | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
+| [klau65774-droid/agent-model-router](https://github.com/klau65774-droid/agent-model-router) | 1 | 0 | 提示词路由引擎：任务画像 → 推荐模型 + 思考强度。零依赖 CLI / MCP server / Claude Code Hook 三形态，嵌入 Kimi Code、Claude Code、Codex 等编码 Agent。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [tradiff/octopulse](https://github.com/tradiff/octopulse) | 1 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
 | [we-the-rebel-alliance/inference-plugin](https://github.com/we-the-rebel-alliance/inference-plugin) | 1 | 0 | Typed extraction and bounded decisions with evidence for an agent, planned locally and sent through OpenRouter. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
 | [david-cermak/jevlike-esp32](https://github.com/david-cermak/jevlike-esp32) | 3 | 0 | Jevlike edge router on ESP32 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
-| [tusharrworkk-lab/Gnaniassign](https://github.com/tusharrworkk-lab/Gnaniassign) | 0 | 0 | 텍스트나 음성 인식 입력을 받아 의도를 분류하고 소형 언어 모델 에이전트로 답변과 요약을 생성하는 문의 응답 파이프라인이다.<br>사용자 입력 질의를 분석해 알맞은 전문 에이전트로 보낼 의도 범주를 분류하도록 요청한다.<br>Laya 기반 로컬/호스팅 분류기와 laya.cpp의 Jev 호환 API를 지원하며 하드웨어 제약에 맞춘 벤치마크 지침을 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
+| [tusharrworkk-lab/Gnaniassign](https://github.com/tusharrworkk-lab/Gnaniassign) | 0 | 0 | 텍스트나 음성 인식 입력을 받아 의도를 분류하고 소형 언어 모델 에이전트로 답변과 요약을 생성하는 문의 응답 파이프라인이다.<br>사용자 입력 질의를 분석해 알맞은 전문 에이전트로 보낼 의도 범주를 분류하도록 요청한다.<br>Laya 기반 로컬/호스팅 분류기와 laya.cpp의 Jev 호환 API를 지원하며 하드웨어 제약에 맞춘 벤치마크 지침을 제공한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [Kai-Leee/pointsman](https://github.com/Kai-Leee/pointsman) | 1 | 0 | 코딩 에이전트 작업 도중 모델 선택과 세부 판단을 Jev AI에 구조화된 질의로 위임하는 라우팅 도구다.<br>어떤 모델을 쓸지, 작업을 쪼갤지, 그리고 수집한 증거가 충분한지를 구조화된 질문으로 판단하게 한다.<br>외부 의존성 없이 Node.js로 작성했으며 실제 자동 라우팅의 이점과 프로덕션 완성도는 아직 검증되지 않은 연구 프로젝트다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
 | [01Joseph-Hwang10/pi-jev-model-router-profile-switcher](https://github.com/01Joseph-Hwang10/pi-jev-model-router-profile-switcher) | 0 | 0 | Switch and manage dynamic routing profiles for pi-jev-model-router in the Pi coding agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [0xABAN/care-reach](https://github.com/0xABAN/care-reach) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-25 |
@@ -1998,7 +1996,6 @@
 | [asadfgglie/Emotion-Analyzer-Server](https://github.com/asadfgglie/Emotion-Analyzer-Server) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-03 |
 | [aspectseries/mailroom](https://github.com/aspectseries/mailroom) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
 | [atharvavdeo/epoch-](https://github.com/atharvavdeo/epoch-) | 0 | 1 | Evidence-grounded video, audio and script review with explainable retention scenarios and timestamped editing insights. Built in 12 hours; 2nd place at Epoch 1.0, KJSIT. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-03 |
-| [athenawin00-boop/lorebook-triage](https://github.com/athenawin00-boop/lorebook-triage) | 0 | 0 | 로어북이 커질수록 캐릭터가 멍청해지는 문제를 해결하는 SillyTavern 확장 — 매 턴 필요한 항목만 판정해서 주입합니다 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [AtticusG3/okx-jev-desk](https://github.com/AtticusG3/okx-jev-desk) | 0 | 0 | Multi-bot crypto trading desk. Jev (TypeSafe System One) as the brain, TypeScript as the body, Next.js as the glass. OKX v5 venue. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite) | 0 | 0 | Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [aviletek/jev-flow-harness](https://github.com/aviletek/jev-flow-harness) | 0 | 0 | Local drag-and-drop node editor to prototype TypeSafe's Jev model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
@@ -2074,6 +2071,7 @@
 | [coldmon91/orga](https://github.com/coldmon91/orga) | 0 | 0 | This is a tool for classifying files by purpose. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [ColinClark/claude-code-jev-router](https://github.com/ColinClark/claude-code-jev-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
 | [coltonspears/JevClassifier](https://github.com/coltonspears/JevClassifier) | 0 | 0 | Visual Jev task complexity classifier and GPT-6 model routing demo with live OpenRouter analytics | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
+| [CoresoftHQ/pi-litellm-autorouter](https://github.com/CoresoftHQ/pi-litellm-autorouter) | 0 | 0 | LiteLLM auto-router, running in Pi | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [CoryHawkless/laya-jev-homeautomation](https://github.com/CoryHawkless/laya-jev-homeautomation) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [Cozidian/omarchy-jev](https://github.com/Cozidian/omarchy-jev) | 0 | 0 | JEV-powered Omarchy launcher with safe actions, settings panels and shortcut discovery | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [criguex/jev-ci-triage](https://github.com/criguex/jev-ci-triage) | 0 | 0 | Classify every failing CI test as regression, flaky, environment, test-data or unknown. Rules first, Jev (TypeSafe) for the ambiguous ones. Never reruns, never masks. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
@@ -2105,6 +2103,7 @@
 | [daniakhan123/rubik-cube-race](https://github.com/daniakhan123/rubik-cube-race) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
 | [danielwipert/jev.sorter](https://github.com/danielwipert/jev.sorter) | 0 | 0 | Building Message Sorter with Jev vs Traditional LLMs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
 | [dansya-arsana/Muse-JevUltraFast](https://github.com/dansya-arsana/Muse-JevUltraFast) | 0 | 0 | Muse Optimized Browser with Jev Typesafe | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
+| [DarkLvrd/model-router](https://github.com/DarkLvrd/model-router) | 0 | 0 | Pi coding-agent extension: an LLM classifier sizes each message and routes small jobs to cheaper models, falling back to the default model when unsure, slow or down. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [datawarsaw/x-scanner](https://github.com/datawarsaw/x-scanner) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-18 |
 | [davegarvey/auto-model](https://github.com/davegarvey/auto-model) | 0 | 0 | An experiment in automatic model selection for OpenCode, using a local System One model (Kev) to pick a tier per turn | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-18 |
 | [DavidCastilloAlvarado/chinchilla-gliner-classifier-benchmark](https://github.com/DavidCastilloAlvarado/chinchilla-gliner-classifier-benchmark) | 0 | 0 | A fast repository to perform Gliner classification on bankin context on English and Multilanguage. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
@@ -2142,6 +2141,7 @@
 | [Divesh-Kumar-Chordia/jevstream](https://github.com/Divesh-Kumar-Chordia/jevstream) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [dmakam/jev-search-intent-classifier](https://github.com/dmakam/jev-search-intent-classifier) | 0 | 0 | Sort search queries by intent and product with Jev (TypeSafe AI's System One model), gated on confidence. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
 | [dmitrykitty/ai-ctrl](https://github.com/dmitrykitty/ai-ctrl) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
+| [dotpopo/call-pele-answer](https://github.com/dotpopo/call-pele-answer) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [dracero/videos_OKF](https://github.com/dracero/videos_OKF) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [draxxris/opencode-effort-router](https://github.com/draxxris/opencode-effort-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [draxxris/pi-effort-router](https://github.com/draxxris/pi-effort-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
@@ -2155,6 +2155,7 @@
 | [dymoo/llm-router](https://github.com/dymoo/llm-router) | 0 | 0 | Local-first coding-agent model router | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [EarthlingOllie/laravel-system-one-classification](https://github.com/EarthlingOllie/laravel-system-one-classification) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [EddieMurphy89/policy-field-injection](https://github.com/EddieMurphy89/policy-field-injection) | 0 | 0 | Policy-Field Injection against typed decision models: payloads, defenses, and scripts that recompute every number. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
+| [eddoww/cliproxyapi-combo-router](https://github.com/eddoww/cliproxyapi-combo-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Edwardlee-AI/zeabur-laya-service](https://github.com/Edwardlee-AI/zeabur-laya-service) | 0 | 0 | Laya System-1 decision engine service for Zeabur (long-running HTTP, bf16 load) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
 | [EfraimFelix/telegram-manager](https://github.com/EfraimFelix/telegram-manager) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [ekb-dev-ai/jev-video](https://github.com/ekb-dev-ai/jev-video) | 0 | 0 | Request files and a small client for Jev (TypeSafe System One) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
@@ -2165,6 +2166,7 @@
 | [Enelination/smart-pay](https://github.com/Enelination/smart-pay) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [enzotripoli/jev-agent-builder](https://github.com/enzotripoli/jev-agent-builder) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [eoinjordan/GettingToKnowJev](https://github.com/eoinjordan/GettingToKnowJev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
+| [eordano/litellm-landing](https://github.com/eordano/litellm-landing) | 0 | 0 | Dependency-free browser test bench for an OpenAI-compatible endpoint: chat, transcription, TTS, embeddings, OCR, PII redaction and realtime voice | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [eortizs/jev-json-builder](https://github.com/eortizs/jev-json-builder) | 0 | 0 | Typed JSON payloads from natural language via TypeSafe Jev — Express middleware, no generative LLM, no MCP middleware | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [erolmk/BarnabyAI](https://github.com/erolmk/BarnabyAI) | 0 | 0 | A patient AI helper that makes computers easy for seniors. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
 | [Errordevz/demo-mcp](https://github.com/Errordevz/demo-mcp) | 0 | 1 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
@@ -2173,6 +2175,7 @@
 | [estebanf/estebanf-knowledge-graphrag](https://github.com/estebanf/estebanf-knowledge-graphrag) | 0 | 0 | Personal knowledge graph system  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
 | [EtienneLescot/jev-router](https://github.com/EtienneLescot/jev-router) | 0 | 0 | Typed judgments in, control flow out: two Jev calls route a support ticket to an agent, then pick its model tier and reasoning depth. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-23 |
 | [Eugene-WebDev/ai-security-toolkit](https://github.com/Eugene-WebDev/ai-security-toolkit) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
+| [exMemory/PAI_Report_public](https://github.com/exMemory/PAI_Report_public) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [fairez/jev-triage-case](https://github.com/fairez/jev-triage-case) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [Faishalbhitex/jev-usecase](https://github.com/Faishalbhitex/jev-usecase) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
 | [fangqiank/JevDemo](https://github.com/fangqiank/JevDemo) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
@@ -2247,6 +2250,7 @@
 | [guptanuj890/YT_Summarizer](https://github.com/guptanuj890/YT_Summarizer) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [hanhquyenna/odds](https://github.com/hanhquyenna/odds) | 0 | 1 | Jobs in the Netherlands for international students: internships, traineeships and entry jobs with pay, take-home after tax, visa fit and an interview-chance estimate. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-03 |
 | [hanhquyenna/scrape-skills-odds](https://github.com/hanhquyenna/scrape-skills-odds) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
+| [hank-go1/tiny-world](https://github.com/hank-go1/tiny-world) | 0 | 0 | Interactive creature and town worlds driven by structured AI decisions. Source preview. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [hanselhansel/jev-opportunity-atlas](https://github.com/hanselhansel/jev-opportunity-atlas) | 0 | 0 | Recurring problems in a year of Hacker News comments, classified with TypeSafe Jev. Accuracy, cost, and speed measured. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [harutlc/investor-ai-game-cli](https://github.com/harutlc/investor-ai-game-cli) | 0 | 0 | Investor Negotiation Game in the terminal: negotiate a startup investment against an AI investor (brain/voice/rules split). Python CLI. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
 | [hasnainsaad93/modelbanter](https://github.com/hasnainsaad93/modelbanter) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-20 |
@@ -2316,6 +2320,7 @@
 | [jaimerodriguez/jev_openai_decisions_sample](https://github.com/jaimerodriguez/jev_openai_decisions_sample) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [jakecyr/sayspec](https://github.com/jakecyr/sayspec) | 0 | 0 | Fast browser automation for end to end testing with natural language powered by the Jev classifier or LLMs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
 | [Jamesjiwei19981027/Jev-router](https://github.com/Jamesjiwei19981027/Jev-router) | 0 | 0 | 为 Claude Code / Codex / Pi / Antigravity 接入 Jev 决策层：智能上下文压缩 + 能力路由。A Jev decision layer for coding agents: context compaction and capability routing. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
+| [JamesLove03/cis6614](https://github.com/JamesLove03/cis6614) | 0 | 0 | Our CIS6614 Project | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [jamesyt727-boop/jw-bookmarks](https://github.com/jamesyt727-boop/jw-bookmarks) | 0 | 0 | jw-bookmarks | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
 | [jammaru/jev-affected](https://github.com/jammaru/jev-affected) | 0 | 0 | Semantic task routing for software development, powered by Jev. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-20 |
 | [JAN1729/SaharaUser](https://github.com/JAN1729/SaharaUser) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
@@ -2368,6 +2373,7 @@
 | [johahert/plantogether](https://github.com/johahert/plantogether) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [johanmatsgard/jev-svenska-triage](https://github.com/johanmatsgard/jev-svenska-triage) | 0 | 0 | Testing TypeSafe's Jev on 100 Swedish social media comments. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-25 |
 | [johnnyducks/moorestownpermits](https://github.com/johnnyducks/moorestownpermits) | 0 | 0 | Permitting portal for Moorestown Construction Office | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
+| [JohnsonRan/pi-cliproxyapi-provider](https://github.com/JohnsonRan/pi-cliproxyapi-provider) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [jomininini/matchwise-manus](https://github.com/jomininini/matchwise-manus) | 0 | 1 | AI-powered HKSTP company matching workspace with bilingual data governance, vector search, and staged LLM analysis. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
 | [JordannAlmeida/model-decison-test](https://github.com/JordannAlmeida/model-decison-test) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [joshua-mike/jev-mcp-server](https://github.com/joshua-mike/jev-mcp-server) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
@@ -2429,6 +2435,7 @@
 | [leonghenry/typesafe-experiment](https://github.com/leonghenry/typesafe-experiment) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [leonghenry/typesafe-experiment-ui](https://github.com/leonghenry/typesafe-experiment-ui) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [leovvay/leovvayRefsure](https://github.com/leovvay/leovvayRefsure) | 0 | 0 | Browser judgment for coding agents in Orca: fast, and never on your screen. CLI + agent skill, bring your own key. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
+| [lgranie/pi-decision-provider](https://github.com/lgranie/pi-decision-provider) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [lhoorie/bank-ai-assistant](https://github.com/lhoorie/bank-ai-assistant) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [LIDR-academy-temp/jev-demo](https://github.com/LIDR-academy-temp/jev-demo) | 0 | 5 | Jev decide, el LLM razona: triage de Jira, pre-vuelo de código y router de modelos para PRs, con skills de Claude Code | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
 | [Lightupsky/astrbot_plugin_intentiontrigger](https://github.com/Lightupsky/astrbot_plugin_intentiontrigger) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-03 |
@@ -2527,6 +2534,7 @@
 | [mrdouglasmorais/signalgate](https://github.com/mrdouglasmorais/signalgate) | 0 | 0 | Type-safe incident triage and decision engine for production systems | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [MRKups/jev-usecase-1](https://github.com/MRKups/jev-usecase-1) | 0 | 0 | IT helpdesk ticket generator and triage benchmark | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
 | [MrLinWang/omp-auto-review](https://github.com/MrLinWang/omp-auto-review) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
+| [mrzturn/pi-switchman](https://github.com/mrzturn/pi-switchman) | 0 | 0 | pi-switchman | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [MSFT-TKENDRICK/JEV-examples](https://github.com/MSFT-TKENDRICK/JEV-examples) | 0 | 0 | examples | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
 | [mtpatokaitom-commits/classifyNdlRooms](https://github.com/mtpatokaitom-commits/classifyNdlRooms) | 0 | 0 | 利用者の質問から、国立国会図書館のどの専門室に振り分けるべきかを判断します。 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [muhx/model-router](https://github.com/muhx/model-router) | 0 | 0 | Picks the Claude model and reasoning effort for each task with Jev, TypeSafe's System One decision model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
@@ -2567,6 +2575,7 @@
 | [Nik-1019/Jev-Creator-Decoder-NextWork](https://github.com/Nik-1019/Jev-Creator-Decoder-NextWork) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-12 |
 | [nik-6348/cultura](https://github.com/nik-6348/cultura) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
 | [nikhiilraj/RumorVille](https://github.com/nikhiilraj/RumorVille) | 0 | 0 | One whisper. Twelve lives. A cinematic 3D town where Jev-powered residents hear, question, investigate, and spread rumors. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
+| [NikitaSkripchenko/codex-update-bot](https://github.com/NikitaSkripchenko/codex-update-bot) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [nikojim/jev](https://github.com/nikojim/jev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [nikojim/jev-vs-kev](https://github.com/nikojim/jev-vs-kev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-21 |
 | [ninebar-ai/jev-eval](https://github.com/ninebar-ai/jev-eval) | 0 | 0 | evaluation of JEV against other frontier LLMs | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
@@ -2605,6 +2614,7 @@
 | [patclarke/strands-router](https://github.com/patclarke/strands-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [patcon/polis-jev-impute-simulation](https://github.com/patcon/polis-jev-impute-simulation) | 0 | 0 | Experiment to impute missing Polis votes (AGREE / DISAGREE / PASS) with TypeSafe's Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [patrikmh/esp32jev](https://github.com/patrikmh/esp32jev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
+| [patwater/blyg-caster](https://github.com/patwater/blyg-caster) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [PauloBTX/exemplo-hev-roteamento](https://github.com/PauloBTX/exemplo-hev-roteamento) | 0 | 0 | Roteamento automático de incidentes para o time certo usando o modelo Jev (TypeSafe AI) via OpenRouter, com benchmark de 1000 requisições. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-24 |
 | [Payal-Dhumal/ai-ticket-router](https://github.com/Payal-Dhumal/ai-ticket-router) | 0 | 0 | AI-powered JEV support ticket routing system for intelligent ticket classification, triage, and automated team assignment. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [pbranesolutions/compascaribe](https://github.com/pbranesolutions/compascaribe) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
@@ -2629,6 +2639,7 @@
 | [poojaverma-me/tidal](https://github.com/poojaverma-me/tidal) | 0 | 0 | IT and support ticket routing with TypeSafe's Jev: team, priority, mood and risk in one request, confidence-gated routing. Next.js 16. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [pooosh/mavi-gtm-engine](https://github.com/pooosh/mavi-gtm-engine) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [pouramin/jev-router-windows](https://github.com/pouramin/jev-router-windows) | 0 | 0 | One-click Jev routing for Claude Code and Codex on Windows. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
+| [pournasserian/decision-models-vs-small-llms](https://github.com/pournasserian/decision-models-vs-small-llms) | 0 | 0 | Decision models (Jev, Kev, Laya) against small LLMs on six agent decisions: accuracy, calibration, format failures, latency and cost. Rerunnable harness, raw results and reports. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [pppeee861005/invoice-router-benchmark](https://github.com/pppeee861005/invoice-router-benchmark) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [Pramodnm/Jev_Learning](https://github.com/Pramodnm/Jev_Learning) | 0 | 0 | TypeSafe Jev &amp; Gemini Multi-Agent Framework - Zero to Hero Master Course | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
 | [Pranav-Karra-3301/headway](https://github.com/Pranav-Karra-3301/headway) | 0 | 0 | Headway — a toy-diorama transit game whose dispatcher is evolved by AI designers (Three.js, Cloudflare Workers, Luminal DeepSeek, Jev) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-12 |
@@ -2663,6 +2674,7 @@
 | [randlee/process-porn](https://github.com/randlee/process-porn) | 0 | 0 | Skills and scripts for TypeSafe Jev agent to unnecessary process and ceremony  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [ranga291257/nimble_plant](https://github.com/ranga291257/nimble_plant) | 0 | 0 | Workbook-driven Nimble/Ollama batch classifier for plant operations text | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
 | [ranjancse26/serpapi-customer-sentiment](https://github.com/ranjancse26/serpapi-customer-sentiment) | 0 | 0 | Customer Sentiment Intelligence is an end-to-end pipeline that takes raw public customer feedback and turns it into structured, prioritized business intelligence | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-12 |
+| [RaresKeY/jev-api](https://github.com/RaresKeY/jev-api) | 0 | 1 | Evaluation harness for typed decision models, synthetic workstation gates, and pinned public benchmarks. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Rational-AI/rational-decision-model](https://github.com/Rational-AI/rational-decision-model) | 0 | 0 | Typed multimodal decisions from frozen Gemma 4 logits, fully local (Apache-2.0) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
 | [ratneshsingh-dev/gemini_router](https://github.com/ratneshsingh-dev/gemini_router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-22 |
 | [Rau1CS/jevswarm](https://github.com/Rau1CS/jevswarm) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
@@ -2780,6 +2792,7 @@
 | [Soubhagyadev/MergeCalibr-Jev](https://github.com/Soubhagyadev/MergeCalibr-Jev) | 0 | 0 | AI powered pull request triage system using DeepSeek for code understanding and TypeSafe Jev for probabilistic risk assessment, helping developers identify PRs that require human review. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
 | [Soulmenot/youtube-comments-analyzer](https://github.com/Soulmenot/youtube-comments-analyzer) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
 | [soummyaanon/jev-vs-laya](https://github.com/soummyaanon/jev-vs-laya) | 0 | 0 | ⚔️ Open-source battleground for AI classifiers: TypeSafe Jev vs Laya on byte-identical inputs. Live games (triage, 7 languages, prompt injection, 50-way intents, Snake, speed race), scored on accuracy, p(true) and Brier, with a report card. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-27 |
+| [SoundBlaster/SwiftDecision-Examples](https://github.com/SoundBlaster/SwiftDecision-Examples) | 0 | 0 | Showcase with Jev-driven mini-apps  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [sparktype/decide](https://github.com/sparktype/decide) | 0 | 0 | Choice, score, and noul decisions via TypeSafe Jev or a local model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
 | [spietrek-insight/rest-graphql-grpc-ai-routing](https://github.com/spietrek-insight/rest-graphql-grpc-ai-routing) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
 | [spinlockdevelopment/LLMGateway](https://github.com/spinlockdevelopment/LLMGateway) | 0 | 0 | An LLM gateway service for running local and remote models seamlessly with auditing. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-10 |
@@ -2798,6 +2811,8 @@
 | [Sujith1910/clickhouse-jev-router](https://github.com/Sujith1910/clickhouse-jev-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-25 |
 | [sung00819/mental_gdrl](https://github.com/sung00819/mental_gdrl) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
 | [sunidhi-mishra/PokeLife-JEV-AI-Project](https://github.com/sunidhi-mishra/PokeLife-JEV-AI-Project) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
+| [suniljavadi/jev-sql-agent-router](https://github.com/suniljavadi/jev-sql-agent-router) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
+| [sunjongos/jev-typesafe-gatekeeper](https://github.com/sunjongos/jev-typesafe-gatekeeper) | 0 | 0 | World-Class Pure System 1 AI Decision &amp; 90/10 Hybrid Gatekeeper Skill powered by TypeSafe JEV SDK (Noul, Choice, Score, Box) &amp; UCanLabs Benchmark | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [sunmont/enterprise-jev-rag](https://github.com/sunmont/enterprise-jev-rag) | 0 | 0 | "Enterprise-grade System 1 (Jev) / System 2 (Pi) RAG pipeline with vector chunking &amp; DeepSeek Harness (DSH) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [SuparvaCode/leo](https://github.com/SuparvaCode/leo) | 0 | 0 | Leo: open-weight decision model. Typed questions in, calibrated probabilities out, one forward pass. Weights: huggingface.co/Suparva/leo-1.7b | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [SuperInstance/cellforge](https://github.com/SuperInstance/cellforge) | 0 | 0 | Cellular-substrate ML training. The cell matrix outlives every model architecture. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
@@ -2811,6 +2826,7 @@
 | [suprkco/jev-serp-opportunity-lab](https://github.com/suprkco/jev-serp-opportunity-lab) | 0 | 0 | Terminal-based Jev intent triage with typed decisions, explicit simulation mode, review policy and JSON exports. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-28 |
 | [SupunBasnayaka/openrouter-jev-candidate-classifier](https://github.com/SupunBasnayaka/openrouter-jev-candidate-classifier) | 0 | 0 | Two-stage LLM evaluation pipeline utilizing typesafe/jev-1.13 structured decision routing and Llama 3.3 for automated candidate profile scoring. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
 | [surak/semantic-routing-llm-plugin](https://github.com/surak/semantic-routing-llm-plugin) | 0 | 0 | system_one: route each LLM request to the ai-proxy-multi instance a System One model (Jev, Clef) ranks highest — for Apache APISIX | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-16 |
+| [sureshmanem/jev_vs_llm_compare](https://github.com/sureshmanem/jev_vs_llm_compare) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [SuryaThirukonda/hacktx](https://github.com/SuryaThirukonda/hacktx) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-25 |
 | [sutan13/claude-jev-router](https://github.com/sutan13/claude-jev-router) | 0 | 0 | Claude Code plugin: route each prompt to the cheapest Claude model and thinking effort that fits, decided by TypeSafe Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-14 |
 | [Suv4o/ev-charger-jev](https://github.com/Suv4o/ev-charger-jev) | 0 | 0 | Find me a charging stop. Code does the arithmetic, Jev judges the prose. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
@@ -2865,6 +2881,7 @@
 | [Tyler-R-Kendrick/harness](https://github.com/Tyler-R-Kendrick/harness) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-20 |
 | [TyrellD1/typesafe-ai_smoke-test](https://github.com/TyrellD1/typesafe-ai_smoke-test) | 0 | 0 | Smoke test: route prompts to a work or life database with TypeSafe AI (Jev), 30-case eval | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-17 |
 | [tyroneross/rosslabs-model-router](https://github.com/tyroneross/rosslabs-model-router) | 0 | 0 | Standalone Rust model and reasoning-effort routing with optional direct TypeSafe Jev and attested builds | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
+| [TyrusRC/haruspex](https://github.com/TyrusRC/haruspex) | 0 | 0 | A small, open-weight decision model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [uditakankananonononono/atlas-ai](https://github.com/uditakankananonononono/atlas-ai) | 0 | 0 | Human-controlled modular AI work platform - Phase 1 foundation | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
 | [uditakankananonononono/sugarcode-ai](https://github.com/uditakankananonononono/sugarcode-ai) | 0 | 0 | Sugarcode AI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [ukind/pi-model-router](https://github.com/ukind/pi-model-router) | 0 | 0 | Extension for the pi coding agent that intelligently routes each turn to the right LLM tier (high/medium/low) based on task intent, session budget, context size, and custom rules. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-25 |
@@ -2915,6 +2932,7 @@
 | [whitewaterdesign/decision-models-jev](https://github.com/whitewaterdesign/decision-models-jev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
 | [whosydd/pi-web-toolkit](https://github.com/whosydd/pi-web-toolkit) | 0 | 0 | Single pi extension: Context7 library docs + Exa web search + Sourcegraph code search | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
 | [WillChangeThisLater/jqlm](https://github.com/WillChangeThisLater/jqlm) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-12 |
+| [willirath/2026_jev-box-demo](https://github.com/willirath/2026_jev-box-demo) | 0 | 0 | Hotdog / not hotdog demo with TypeSafe Jev (noul + box) via OpenRouter | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [Wing9897/jev.tg](https://github.com/Wing9897/jev.tg) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-20 |
 | [withabdul/gemini-jev](https://github.com/withabdul/gemini-jev) | 0 | 0 | System One probabilistic decision model powered by Google Gemini (Structured Output, Calibrated Confidence &amp; Multimodal) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
 | [withObsrvr/prism](https://github.com/withObsrvr/prism) | 0 | 0 | Soroban-First Block Explorer | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-09 |
@@ -2944,7 +2962,6 @@
 | [yjsplay2002/jev-router-dashboard](https://github.com/yjsplay2002/jev-router-dashboard) | 0 | 0 | Local, privacy-first dashboard for Jev Router classification and model-routing history | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-02 |
 | [ymek/NexMUD-client](https://github.com/ymek/NexMUD-client) | 0 | 0 | Nex MUD Client. A new generation of MUD client. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
 | [yodhcn/decider](https://github.com/yodhcn/decider) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-20 |
-| [yosit/dot-pi](https://github.com/yosit/dot-pi) | 0 | 0 | Pi coding-agent extensions: Claude-Code-style statusline, plus TypeSafe Jev guardrails — auto thinking level, verify-before-done gate, AskUserQuestion enforcer, retry-loop detector | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-25 |
 | [youdotcom-oss/cve-triage-agent](https://github.com/youdotcom-oss/cve-triage-agent) | 0 | 0 | Security-advisory triage agent — You.com real-time search × TypeSafe Jev decision model | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [yourself-q/bunbetu](https://github.com/yourself-q/bunbetu) | 0 | 0 | Gmail auto-labeller on Google Apps Script, using Jev or Clef | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-18 |
 | [yousan/openclaw-jev-leakguard](https://github.com/yousan/openclaw-jev-leakguard) | 0 | 0 | Jev × OpenClaw: stop your agent from posting client names, credentials and internal details to the wrong channel. Judged by Jev — or by Kev on your own machine. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
@@ -2969,28 +2986,28 @@
 | [zozo123/gemma-to-jev](https://github.com/zozo123/gemma-to-jev) | 0 | 0 | Research prototype in Rust + Candle: Gemma 3 4B answers Jev-style typed questions (choice, yes/no, score) from label logits, with no text generation. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [Zuhaib2004/jev-data-quality-triage](https://github.com/Zuhaib2004/jev-data-quality-triage) | 0 | 0 | Deterministic-first CSV/JSON data quality triage with typed Jev decisions, confidence gates, SQLite audit, Docker, and CI | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [YadhuKiran/PRJ_437](https://github.com/YadhuKiran/PRJ_437) | 1 | 0 | Mini project of 7th sem ISE | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
-| [0xH3lium/blinko-mini](https://github.com/0xH3lium/blinko-mini) | 0 | 0 | A single-user Telegram Mini App for capturing blinks and growing notes. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [0xH3lium/blinko-mini](https://github.com/0xH3lium/blinko-mini) | 0 | 0 | A single-user Telegram Mini App for capturing blinks and growing notes. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [Arunlucky2610/AI-JOB-AGNET](https://github.com/Arunlucky2610/AI-JOB-AGNET) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [behaviorengineering/polypus](https://github.com/behaviorengineering/polypus) | 0 | 0 | Local-first, OpenAI-compatible gateway for chat, vision, embeddings, and speech. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [bketelsen/pi-pocket-team](https://github.com/bketelsen/pi-pocket-team) | 0 | 0 | Brian's Pi Pocket drop-in extensions: Team and Homewiki | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [behaviorengineering/polypus](https://github.com/behaviorengineering/polypus) | 0 | 0 | Local-first, OpenAI-compatible gateway for chat, vision, embeddings, and speech. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [bketelsen/pi-pocket-team](https://github.com/bketelsen/pi-pocket-team) | 0 | 0 | Brian's Pi Pocket drop-in extensions: Team and Homewiki | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [codebam/agentic-inbox-codebam](https://github.com/codebam/agentic-inbox-codebam) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [CyanAutomation/senku](https://github.com/CyanAutomation/senku) | 0 | 0 | Senku is a small, typed decision service for Rusty-Fossil, Kaseki-Agent and Soyuz, that provides bounded, evidence-based classifications. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [dmitriii501/videocut](https://github.com/dmitriii501/videocut) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [dmitriii501/videocut](https://github.com/dmitriii501/videocut) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [DMRLZZ/DaveCode](https://github.com/DMRLZZ/DaveCode) | 0 | 1 | Local-first autonomous software engineer and multi-provider AI gateway: one OpenAI-compatible endpoint, quota-aware routing, hot failover, dual-brain context and a self-validating agent loop. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [Dzivilord/Vietnam-LaborLaw-RAG](https://github.com/Dzivilord/Vietnam-LaborLaw-RAG) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
 | [franpfeiffer/reportAR](https://github.com/franpfeiffer/reportAR) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [hoangdangwd/robot-3d-inspector](https://github.com/hoangdangwd/robot-3d-inspector) | 0 | 0 | Three.js robot model and combat animation inspector | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [iamqazolp/pocket-genie](https://github.com/iamqazolp/pocket-genie) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
-| [jurbatista/ficonpa](https://github.com/jurbatista/ficonpa) | 0 | 0 | Filtre contas a pagar através do email e lance no conta azul para fornecedores cadastrados | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
+| [jurbatista/ficonpa](https://github.com/jurbatista/ficonpa) | 0 | 0 | Filtre contas a pagar através do email e lance no conta azul para fornecedores cadastrados | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [korenl137/todoist-skills](https://github.com/korenl137/todoist-skills) | 0 | 0 | Agent skills to add, update, find, complete, and audit Todoist tasks via MCP or CLI. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
 | [mahssan750/gupshup-cx-quality-agent](https://github.com/mahssan750/gupshup-cx-quality-agent) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [moruku36/jev-learning-quest](https://github.com/moruku36/jev-learning-quest) | 0 | 0 | A Japanese learning app that uses Jev AI to choose daily quests for cybersecurity certification prep and AI, cloud, and security skills. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [namhtpyn/tandem](https://github.com/namhtpyn/tandem) | 0 | 0 | Company workspace where human and AI employees work together — Hermes agent runs on your SSH environments | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [royharden/cut-the-crap-feed-reader](https://github.com/royharden/cut-the-crap-feed-reader) | 0 | 0 | Feed reader demo that filters noisy posts using adjustable signal, slop and clickbait rules, with a bundled offline mode. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
-| [seams-tech/speak-to-sign](https://github.com/seams-tech/speak-to-sign) | 0 | 1 | Create and sign a embedded threshold wallet transaction in one go by voice | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [seams-tech/speak-to-sign](https://github.com/seams-tech/speak-to-sign) | 0 | 1 | Create and sign a embedded threshold wallet transaction in one go by voice | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [seyrenus/trace-release](https://github.com/seyrenus/trace-release) | 0 | 0 | Starred Repositories Release Tracker | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [swissspidy/belay](https://github.com/swissspidy/belay) | 0 | 0 | Belay runs an AI task on a small model in the browser and sends the input to a cloud model only when the small model's confidence is below a threshold. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
-| [tankdonut/torus](https://github.com/tankdonut/torus) | 0 | 0 | A pi-based coding agent harness: agent roster, subagent delegation, provider routing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
+| [tankdonut/torus](https://github.com/tankdonut/torus) | 0 | 0 | A pi-based coding agent harness: agent roster, subagent delegation, provider routing | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [weiweidesigner/jev_vis_router](https://github.com/weiweidesigner/jev_vis_router) | 0 | 0 | Standalone JEV visualization routing with chart selection, confidence thresholds, evidence and mark strategies | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
 | [wyq0x55/hinddian](https://github.com/wyq0x55/hinddian) | 0 | 0 | Hindsight + Obsidian dual-pipeline memory: topic notes, session distill, Magpie-style dashboard | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [ashromanov/mapexp](https://github.com/ashromanov/mapexp) | 0 | 0 | Evidence-grounded local incident intelligence: typed LLM decisions, structured synthesis, geographic grounding, and a live Telegram-to-map pipeline. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-26 |
@@ -3054,19 +3071,19 @@ Distill is a lightweight coding agent harness and TUI, built to get far more don
 
 </details>
 
-### gargpratyush/jev-router
-
-<details><summary>README 발췌</summary>
-
-Automatic per-turn model routing for Claude Code and OpenAI Codex. Jev sends simple work to the fast tier and difficult work to the strong tier, while preserving each CLI's native interface, tools, sessions, permissions, and authentication.
-
-</details>
-
 ### yonatangross/orchestkit
 
 <details><summary>README 발췌</summary>
 
 115 skills · 36 agents · 163 hooks
+
+</details>
+
+### gargpratyush/jev-router
+
+<details><summary>README 발췌</summary>
+
+Automatic per-turn model routing for Claude Code and OpenAI Codex. Jev sends simple work to the fast tier and difficult work to the strong tier, while preserving each CLI's native interface, tools, sessions, permissions, and authentication.
 
 </details>
 
@@ -3102,14 +3119,6 @@ A self-hosted implementation of TypeSafe's jev System One API, powered by GLiFor
 
 </details>
 
-### PerryLink/jevcore
-
-<details><summary>README 발췌</summary>
-
-TypeSafe Jev for DeepSeek Harness and any other MCP host.
-
-</details>
-
 ### nidhi-singh02/agent-router
 
 <details><summary>README 발췌</summary>
@@ -3118,11 +3127,11 @@ Local-first, quota-aware routing for AI coding agents in Herdr.
 
 </details>
 
-### yusukebe/hono-jev-router
+### PerryLink/jevcore
 
 <details><summary>README 발췌</summary>
 
-Route HTTP requests by meaning.
+TypeSafe Jev for DeepSeek Harness and any other MCP host.
 
 </details>
 
@@ -3131,6 +3140,14 @@ Route HTTP requests by meaning.
 <details><summary>README 발췌</summary>
 
 Reproduction kit for the Decision Index, a benchmark for typed decision engines: models that take a state and a set of typed questions (multiple-choice choice or yes/no noul primitives with explicit criteria) and return one answer per question with a probability for every supplied option. It lets an
+
+</details>
+
+### yusukebe/hono-jev-router
+
+<details><summary>README 발췌</summary>
+
+Route HTTP requests by meaning.
 
 </details>
 
@@ -3258,7 +3275,7 @@ switch is a harness framework for decision models like Jev. It gives a decision 
 
 <details><summary>README 발췌</summary>
 
-&gt; [!NOTE] &gt; Live index · Last sync: 2026-11-27T03:12:45+08:00 (UTC+8) &gt; · Entries: 778 · Added in the latest update: 2 · Implementation languages: 26
+&gt; [!NOTE] &gt; Live index · Last sync: 2026-11-29T08:25:03+08:00 (UTC+8) &gt; · Entries: 783 · Added in the latest update: 4 · Implementation languages: 26
 
 </details>
 
@@ -3366,6 +3383,14 @@ Local decision models with calibrated probabilities. Send a state (text or JSON)
 
 </details>
 
+### tomerglick57/Jevstiller
+
+<details><summary>README 발췌</summary>
+
+Put Jevstiller in front of a repeated Jev classification call. At first every request still goes to Jev. From Jev's own answers — with their full probability distributions — it trains a small local model on your traffic, checks that the model agrees with Jev within a budget you set, and then answers
+
+</details>
+
 ### devagrawal09/stanley-code
 
 <details><summary>README 발췌</summary>
@@ -3379,14 +3404,6 @@ A Jev-first, self-improving coding agent.
 <details><summary>README 발췌</summary>
 
 Classify text in PHP without paying for an LLM API. Route support tickets, spot churn risk and score urgency, in 100+ languages, on your own server, and get the answers back as typed enums, ints and bools.
-
-</details>
-
-### tomerglick57/Jevstiller
-
-<details><summary>README 발췌</summary>
-
-Put Jevstiller in front of a repeated Jev classification call. At first every request still goes to Jev. From Jev's own answers — with their full probability distributions — it trains a small local model on your traffic, checks that the model agrees with Jev within a budget you set, and then answers
 
 </details>
 
@@ -3406,19 +3423,27 @@ go-agent is a Go framework for building AI agents with pluggable LLM providers, 
 
 </details>
 
-### yeliu84/pi-model-router
-
-<details><summary>README 발췌</summary>
-
-Smart per-turn model router extension for the pi-coding-agent that optimizes your AI budget and usage limits without sacrificing quality by dynamically routing each turn to the optimal LLM tier. It automatically selects between high, medium, and low-tier models based on task intent, session budget, 
-
-</details>
-
 ### yzfly/awesome-jev-zh
 
 <details><summary>README 발췌</summary>
 
 Jev 不生成文本。 第一次看到这句话时我以为是个缺陷，后来才发现这正是它的设计核心。
+
+</details>
+
+### nickvasilescu/os1-her
+
+<details><summary>README 발췌</summary>
+
+Dual-brain realtime voice · Three.js presence · Jev generative UI · Hermes background agent · Composio connectors · Bounded two-computer use
+
+</details>
+
+### yeliu84/pi-model-router
+
+<details><summary>README 발췌</summary>
+
+Smart per-turn model router extension for the pi-coding-agent that optimizes your AI budget and usage limits without sacrificing quality by dynamically routing each turn to the optimal LLM tier. It automatically selects between high, medium, and low-tier models based on task intent, session budget, 
 
 </details>
 
@@ -3438,11 +3463,11 @@ QueQiao-Router 的名字源自“鹊桥相会”的传说：如同喜鹊搭桥�
 
 </details>
 
-### nickvasilescu/os1-her
+### pCwOrM/fractal-neural-synthesis
 
 <details><summary>README 발췌</summary>
 
-Dual-brain realtime voice · Three.js presence · Jev generative UI · Hermes background agent · Composio connectors · Bounded two-computer use
+&gt; Explore the full AST dependency graph and call-flow architecture on a dedicated page (kept off the main README for fast scrolling): &gt; docs/ARCHITECTUREGRAPH.md · Interactive Graph: docs/architecture/graph.html · Call-Flow Explorer: docs/architecture/callflow.html
 
 </details>
 
@@ -3478,19 +3503,19 @@ A tiny "decision model" you can run on your own GPU.
 
 </details>
 
+### fazlerocks/jevmail
+
+<details><summary>README 발췌</summary>
+
+Open-source AI email triage for Gmail. Reach inbox zero by seeing only the mail that needs a reply. Read-only, local, and sorted by Jev, TypeSafe AI's new decision model, through Vercel AI Gateway.
+
+</details>
+
 ### adrianliechti/wingman
 
 <details><summary>README 발췌</summary>
 
 A unified LLM platform — one API, many providers, zero lock-in.
-
-</details>
-
-### alexei-led/claude-router
-
-<details><summary>README 발췌</summary>
-
-For Claude Code users with mixed work: each turn gets a fitting model and effort, picked automatically and shown above your prompt.
 
 </details>
 
@@ -3518,27 +3543,11 @@ Talk to your Mac. Say a command and it runs as AppleScript; say a web task and i
 
 </details>
 
-### fazlerocks/jevmail
+### alexei-led/claude-router
 
 <details><summary>README 발췌</summary>
 
-Open-source AI email triage for Gmail. Reach inbox zero by seeing only the mail that needs a reply. Read-only, local, and sorted by Jev, TypeSafe AI's new decision model, through Vercel AI Gateway.
-
-</details>
-
-### Mr-remon219/search-boost
-
-<details><summary>README 발췌</summary>
-
-&gt; [!NOTE] &gt; Release &amp; Branch Notice: The formerly standalone pi-search-boost and dsh-search-boost projects are merged into one codebase under lib/. Documented commands specifying @latest retrieve the official published npm package. To test code that is not in a published release, check out the branc
-
-</details>
-
-### iamaamir/pi-bifrost
-
-<details><summary>README 발췌</summary>
-
-Getting started · Configuration · Classifier backends · Troubleshooting · Examples · Development
+For Claude Code users with mixed work: each turn gets a fitting model and effort, picked automatically and shown above your prompt.
 
 </details>
 
@@ -3566,6 +3575,14 @@ src="https://github.com/user-attachments/assets/8b2774a7-6439-422e-bbd3-3fdd8511
 
 </details>
 
+### Mr-remon219/search-boost
+
+<details><summary>README 발췌</summary>
+
+&gt; [!NOTE] &gt; Release &amp; Branch Notice: The formerly standalone pi-search-boost and dsh-search-boost projects are merged into one codebase under lib/. Documented commands specifying @latest retrieve the official published npm package. To test code that is not in a published release, check out the branc
+
+</details>
+
 ### awesome-deepseekharness/awesome-deepseek-harness
 
 <details><summary>README 발췌</summary>
@@ -3574,11 +3591,11 @@ Everything is a Plugin.
 
 </details>
 
-### charlesdove977/claude-x-jev
+### pvjbuilds/delegate-router
 
 <details><summary>README 발췌</summary>
 
-&gt; Jev sorts. Claude writes. Jev is a tiny AI that makes one decision at a time, in a third of a second, for a fraction of a cent, and tells you how sure it is. Claude reads, thinks, and writes. This free Claude Code skill puts the two together so Claude only reads what needs a real brain.
+One agent thinks, another types. delegate-router is an open-source agent skill for Claude Code and OpenAI Codex CLI that hands bulky, already-decided coding work to another AI model you already pay for: Codex (GPT models), Google Gemini through the Antigravity agy CLI, or a Claude Opus subagent. You
 
 </details>
 
@@ -3598,22 +3615,6 @@ Everything is a Plugin.
 
 </details>
 
-### pvjbuilds/delegate-router
-
-<details><summary>README 발췌</summary>
-
-One agent thinks, another types. delegate-router is an open-source agent skill for Claude Code and OpenAI Codex CLI that hands bulky, already-decided coding work to another AI model you already pay for: Codex (GPT models), Google Gemini through the Antigravity agy CLI, or a Claude Opus subagent. You
-
-</details>
-
-### hussi9/skill-router
-
-<details><summary>README 발췌</summary>
-
-Your skill first, the process skill second, gates and memory on the card — before any tool fires.
-
-</details>
-
 ### bigai-nlco/GS1
 
 <details><summary>README 발췌</summary>
@@ -3622,19 +3623,11 @@ Your skill first, the process skill second, gates and memory on the card — bef
 
 </details>
 
-### pCwOrM/fractal-neural-synthesis
+### patrol-jev/patrol-jev
 
 <details><summary>README 발췌</summary>
 
-&gt; Explore the full AST dependency graph and call-flow architecture on a dedicated page (kept off the main README for fast scrolling): &gt; docs/ARCHITECTUREGRAPH.md · Interactive Graph: docs/architecture/graph.html · Call-Flow Explorer: docs/architecture/callflow.html
-
-</details>
-
-### togethercomputer/tev1
-
-<details><summary>README 발췌</summary>
-
-We fine-tuned Qwen3.5-4B on Together AI to make decisions: give it context, a question, and 2–24 options, and it returns one answer letter. We're calling it tev1-4B-experimental.
+사진을 올린다 → 순찰일지 글이 나온다 → 한글 파일(.hwpx)로 받거나 본인 부서 양식에 붙인다. 딱 이만큼입니다. 한 달이 지나면 그 일지들을 모아 결과 보고서(글 · 한글 파일)로 셉니다. 순위나 평가는 없고, 숫자와 자리뿐입니다.
 
 </details>
 
@@ -3654,11 +3647,27 @@ OpenJev (Verdict) is an open-source, post-trained foundational decision model de
 
 </details>
 
+### charlesdove977/claude-x-jev
+
+<details><summary>README 발췌</summary>
+
+&gt; Jev sorts. Claude writes. Jev is a tiny AI that makes one decision at a time, in a third of a second, for a fraction of a cent, and tells you how sure it is. Claude reads, thinks, and writes. This free Claude Code skill puts the two together so Claude only reads what needs a real brain.
+
+</details>
+
 ### zzhdbw/laya-Ascend
 
 <details><summary>README 발췌</summary>
 
 Multilingual, non-autoregressive System 1 decision engine. Typed decisions over 100+ languages in a single forward pass — 33 ms — trained with reinforcement learning against strictly proper scoring rules (RLCD), with a router that picks the right checkpoint per request.
+
+</details>
+
+### iamaamir/pi-bifrost
+
+<details><summary>README 발췌</summary>
+
+Getting started · Configuration · Classifier backends · Troubleshooting · Examples · Development
 
 </details>
 
@@ -3675,6 +3684,22 @@ Jev inside Pi. Jev is TypeSafe's judgment model: send it some state and typed qu
 <details><summary>README 발췌</summary>
 
 Open, calibrated System 1 decision models. Ask typed questions (choice, score, noul) about any state (text, email, ticket or JSON) and get a calibrated probability for every option: 17 ms on an NVIDIA GPU, 18 ms on a Mac. Distilled from open teachers, and benchmarked head-to-head against TypeSafe Je
+
+</details>
+
+### hussi9/skill-router
+
+<details><summary>README 발췌</summary>
+
+Your skill first, the process skill second, gates and memory on the card — before any tool fires.
+
+</details>
+
+### togethercomputer/tev1
+
+<details><summary>README 발췌</summary>
+
+We fine-tuned Qwen3.5-4B on Together AI to make decisions: give it context, a question, and 2–24 options, and it returns one answer letter. We're calling it tev1-4B-experimental.
 
 </details>
 
@@ -3702,14 +3727,6 @@ SpotAsk is a free, open-source Mac menu bar app for quick questions: press ⌥Sp
 
 </details>
 
-### patrol-jev/patrol-jev
-
-<details><summary>README 발췌</summary>
-
-사진을 올린다 → 순찰일지 글이 나온다 → 한글 파일(.hwpx)로 받거나 본인 부서 양식에 붙인다. 딱 이만큼입니다. 한 달이 지나면 그 일지들을 모아 결과 보고서(글 · 한글 파일)로 셉니다. 순위나 평가는 없고, 숫자와 자리뿐입니다.
-
-</details>
-
 ### Protocol-Lattice/GoEventBus
 
 <details><summary>README 발췌</summary>
@@ -3723,6 +3740,22 @@ A high-performance event bus for Go with deterministic rules, cached decisions, 
 <details><summary>README 발췌</summary>
 
 Native Pi packages for reusable skills, extensions, and workflow commands.
+
+</details>
+
+### zhihz/openjev
+
+<details><summary>README 발췌</summary>
+
+Give it context, a natural-language question, and candidate answers—get a normalized probability distribution locally, with zero LLM fine-tuning.
+
+</details>
+
+### tc3oliver/laya-apple
+
+<details><summary>README 발췌</summary>
+
+English | 繁體中文 | 简体中文
 
 </details>
 
@@ -3774,14 +3807,6 @@ Lev is a System One decision engine which accepts typed questions over a state, 
 
 </details>
 
-### tc3oliver/laya-apple
-
-<details><summary>README 발췌</summary>
-
-English | 繁體中文 | 简体中文
-
-</details>
-
 ### bnsd55/jevmlx
 
 <details><summary>README 발췌</summary>
@@ -3811,6 +3836,14 @@ src="https://img.shields.io/badge/LINUX-DO-FFB003.svg?logo=data:image/svg%2bxml;
 <details><summary>README 발췌</summary>
 
 一个 FkWeChat 插件：长按任意微信消息 → 调用 TypeSafe Jev 判定模型 → 几秒后在屏幕上弹出结论。不发任何消息、不改聊天记录，对方完全不知道。
+
+</details>
+
+### burnigtm/jev-mcp
+
+<details><summary>README 발췌</summary>
+
+A local stdio MCP server that gives Cursor, Codex, and other MCP clients typed TypeSafe Jev judgments. Jev returns Choice, Score, and Noul answers; the host agent still edits files and runs commands.
 
 </details>
 
@@ -3851,14 +3884,6 @@ Smart LLM router — one call, the right model.
 <details><summary>README 발췌</summary>
 
 &gt; [!NOTE] &gt; This is an unofficial community plugin for OpenCode. It is not affiliated &gt; with or endorsed by Anomaly.
-
-</details>
-
-### burnigtm/jev-mcp
-
-<details><summary>README 발췌</summary>
-
-A local stdio MCP server that gives Cursor, Codex, and other MCP clients typed TypeSafe Jev judgments. Jev returns Choice, Score, and Noul answers; the host agent still edits files and runs commands.
 
 </details>
 
@@ -3934,19 +3959,19 @@ A small async LangGraph workflow that sends a mocked email to TypeSafe's Jev mod
 
 </details>
 
-### tanxarx/awesome-jev
-
-<details><summary>README 발췌</summary>
-
-&gt; A curated list of resources, open-source clones, integrations, and engineering playbooks for Jev — TypeSafe AI's non-generative "System 1" decision model.
-
-</details>
-
 ### openairlabs/fleo-by-flyweel
 
 <details><summary>README 발췌</summary>
 
 The open-source AI SEO + AEO (Answer-Engine Optimization) content engine for any startup, founder, or marketing team.
+
+</details>
+
+### tanxarx/awesome-jev
+
+<details><summary>README 발췌</summary>
+
+&gt; A curated list of resources, open-source clones, integrations, and engineering playbooks for Jev — TypeSafe AI's non-generative "System 1" decision model.
 
 </details>
 
@@ -4086,43 +4111,11 @@ Run System One decision models from Hugging Face on your machine, behind the sam
 
 </details>
 
-### SeemplicityDev/arbetern
-
-<details><summary>README 발췌</summary>
-
-An orchestration platform for AI agents in the enterprise. Each agent lives in its own directory under agents/, with dedicated prompts and a defined professional scope. Arbetern provides the runtime, routing, UI, and integrations — agents bring the expertise.
-
-</details>
-
-### TannerMidd/LANCET-model
-
-<details><summary>README 발췌</summary>
-
-Model: Apache-2.0. Runtime: MIT. You may use, modify and redistribute it, including commercially, under the respective terms. Training data is not included or relicensed.
-
-</details>
-
-### green-dalii/pi-shift-router
-
-<details><summary>README 발췌</summary>
-
-SEO metadata (not user-visible, parsed by crawlers / LLMs): - name: pi-shift-router - type: software / npm package / pi-coding-agent extension / model router / LLM classifier - license: MIT - language: TypeScript - runtime: Node.js &gt;= 24 - dependencies: none at runtime — @earendil-works/pi-tui is a 
-
-</details>
-
 ### JessenReinhart/dsh-tokenslash
 
 <details><summary>README 발췌</summary>
 
 Keep the context that matters. Drop the overhead that doesn't.
-
-</details>
-
-### mithril-lang/typed-decisions
-
-<details><summary>README 발췌</summary>
-
-&gt; Archived (2026-11-25). This research reproduction is no longer &gt; maintained and is read-only. See the mithril-lang repository policy, &gt; docs/operations/repository-policy.md in mithril-lang/mithril-fund &gt; (Item 369). Final commit before archiving: e65215db7e554a31f557936f0bd1d8a0a78b6af5.
 
 </details>
 
@@ -4158,6 +4151,14 @@ Haitatsu is a simple email server written in Go. It receives and stores mail, ex
 
 </details>
 
+### green-dalii/pi-shift-router
+
+<details><summary>README 발췌</summary>
+
+SEO metadata (not user-visible, parsed by crawlers / LLMs): - name: pi-shift-router - type: software / npm package / pi-coding-agent extension / model router / LLM classifier - license: MIT - language: TypeScript - runtime: Node.js &gt;= 24 - dependencies: none at runtime — @earendil-works/pi-tui is a 
+
+</details>
+
 ### mrubens/jevcraft
 
 <details><summary>README 발췌</summary>
@@ -4179,6 +4180,14 @@ A curated list of TypeSafe Jev / System One ecosystem projects — official SDKs
 <details><summary>README 발췌</summary>
 
 A provenance-backed cognition and control plane for agent systems.
+
+</details>
+
+### mithril-lang/typed-decisions
+
+<details><summary>README 발췌</summary>
+
+&gt; Archived (2026-11-25). This research reproduction is no longer &gt; maintained and is read-only. See the mithril-lang repository policy, &gt; docs/operations/repository-policy.md in mithril-lang/mithril-fund &gt; (Item 369). Final commit before archiving: e65215db7e554a31f557936f0bd1d8a0a78b6af5.
 
 </details>
 
@@ -4222,6 +4231,22 @@ A retro 90s Neo-Brutalist micro-decision butler powered by single-step Jev primi
 
 </details>
 
+### solvi-ai/solvi
+
+<details><summary>README 발췌</summary>
+
+Decision systems you can check. You describe what to compute with plain Python functions and checks; a model — an LLM, your own classifier or a small local one — proposes where judgement is needed; solvi's checks decide. Every answer comes with a confidence, a reason you can check (the rule's inputs
+
+</details>
+
+### allenporter/home-assistant-laya
+
+<details><summary>README 발췌</summary>
+
+A fast, fully local conversation agent for Home Assistant Assist powered by the open-weight Laya decision engine.
+
+</details>
+
 ### mrzturn/dsh-switchman
 
 <details><summary>README 발췌</summary>
@@ -4251,14 +4276,6 @@ Auto-model router middleware for the pi coding agent.
 <details><summary>README 발췌</summary>
 
 Try it in your browser · Watch it learn from an LLM · Launch post · Research: when the LLM is wrong
-
-</details>
-
-### nico-c-hublo/pi-pignon
-
-<details><summary>README 발췌</summary>
-
-Pi agent extension that shifts to the right LLM for each prompt, the way a bike changes sprocket (pignon): a small decision model judges how hard the prompt is, and pignon looks the answer up in your routing table.
 
 </details>
 
@@ -4315,14 +4332,6 @@ Manage KixDNS on OpenWrt: DNS service, local-first pipeline, logs and 24-hour st
 <details><summary>README 발췌</summary>
 
 Agentic Coding Harness from the Trenches built in Rust.
-
-</details>
-
-### solvi-ai/solvi
-
-<details><summary>README 발췌</summary>
-
-Decision systems you can check. You describe what to compute with plain Python functions and checks; a model — an LLM, your own classifier or a small local one — proposes where judgement is needed; solvi's checks decide. Every answer comes with a confidence, a reason you can check (the rule's inputs
 
 </details>
 
@@ -4390,6 +4399,14 @@ Use TypeSafe classification and scoring models with LLM.
 
 </details>
 
+### zjunlp/JevLoop
+
+<details><summary>README 발췌</summary>
+
+Every fork in your agent loop is a full LLM call. Not one of them is generation.
+
+</details>
+
 ### sjogreen/tiller_ai_autocat
 
 <details><summary>README 발췌</summary>
@@ -4419,14 +4436,6 @@ Curated patterns, prompts, architectural ideas, and repo reviews extracted from 
 <details><summary>README 발췌</summary>
 
 Ask typed, answerable questions about any text or JSON state, and get structured, probability-backed answers back: yes/no probabilities, a chosen option out of a set you define, or a position on a rubric you define.
-
-</details>
-
-### allenporter/home-assistant-laya
-
-<details><summary>README 발췌</summary>
-
-A fast, fully local conversation agent for Home Assistant Assist powered by the open-weight Laya decision engine.
 
 </details>
 
@@ -4502,14 +4511,6 @@ Your inbox, judged in milliseconds.
 
 </details>
 
-### zjunlp/JevLoop
-
-<details><summary>README 발췌</summary>
-
-Every fork in your agent loop is a full LLM call. Not one of them is generation.
-
-</details>
-
 ### assistant-ui/jevia
 
 <details><summary>README 발췌</summary>
@@ -4523,14 +4524,6 @@ Jevia is an open-source, local-first, outcome-based model router for coding harn
 <details><summary>README 발췌</summary>
 
 A Home Assistant conversation agent that decides with a System One decision model instead of an LLM: TypeSafe's hosted model, or one running on your own hardware through Ollama, so nothing has to leave your home. Device commands and questions about the home are resolved from its typed answers in cod
-
-</details>
-
-### AlphaPerseii3000/jev-effort-router
-
-<details><summary>README 발췌</summary>
-
-Per-turn model and reasoning-effort routing for Hermes Agent — both halves decided by TypeSafe Jev, a "System One" decision model, not an LLM.
 
 </details>
 
@@ -4579,6 +4572,14 @@ A 2D, top-down autonomous car that runs in the browser and uses TypeSafe's Jev (
 <details><summary>README 발췌</summary>
 
 Three forms use Jev to route submissions by context, with openai/gpt-6-luna-fast handling uncertain or failed evaluations. Includes editable samples, routing details, and optional email delivery.
+
+</details>
+
+### AlphaPerseii3000/jev-effort-router
+
+<details><summary>README 발췌</summary>
+
+Per-turn model and reasoning-effort routing for Hermes Agent — both halves decided by TypeSafe Jev, a "System One" decision model, not an LLM.
 
 </details>
 
@@ -4750,6 +4751,14 @@ Every prompt runs as chat, suggest, review, plan or code, on the model it deserv
 
 </details>
 
+### j1s4nn/jev-adaptive-granularity-WM
+
+<details><summary>README 발췌</summary>
+
+Hossen Md Jisan — Department of Artificial Intelligence, Nanjing University of Information Science and Technology (NUIST), Nanjing, China
+
+</details>
+
 ### robertn702/reasoning-router
 
 <details><summary>README 발췌</summary>
@@ -4854,6 +4863,14 @@ Six plugins for Claude Code, each answering one demonstrated friction: unreliabl
 
 </details>
 
+### zcoder-run/rust-sysone
+
+<details><summary>README 발췌</summary>
+
+By the same author of the genai crate (Jeremy Chone).
+
+</details>
+
 ### genai-craft/openvons
 
 <details><summary>README 발췌</summary>
@@ -4867,6 +4884,14 @@ Six plugins for Claude Code, each answering one demonstrated friction: unreliabl
 <details><summary>README 발췌</summary>
 
 Ein Hook plus Skill, der für jeden Prompt in Claude Code fragt: Welches Claude-Modell braucht diese Aufgabe wirklich? Die Antwort liefert Jev von TypeSafe AI in unter einer halben Sekunde. Liegt die Stufe unter deinem Session-Modell und ist die Aufgabe in sich geschlossen, gibt Claude sie an einen S
+
+</details>
+
+### nico-c-hublo/pi-pignon
+
+<details><summary>README 발췌</summary>
+
+Pi agent extension that shifts to the right LLM for each prompt, the way a bike changes sprocket (pignon): a small decision model judges how hard the prompt is, and pignon looks the answer up in your routing table.
 
 </details>
 
@@ -4923,14 +4948,6 @@ Aletheia is a browser extension that checks whether article text looks AI-genera
 <details><summary>README 발췌</summary>
 
 The "Missing Manual" for Sunnypilot. A community-driven encyclopedia, interactive 3D driving simulator, telemetry replay analyzer, and configuration consultant decoding the settings, toggles, supported cars, and driving models of the sunnypilot ecosystem.
-
-</details>
-
-### simota/tenbin
-
-<details><summary>README 발췌</summary>
-
-A repository for using TypeSafe AI (System One API, model Jev) from a coding agent at design time. It has three parts.
 
 </details>
 
@@ -5126,6 +5143,14 @@ Language: English | 日本語
 
 </details>
 
+### simota/tenbin
+
+<details><summary>README 발췌</summary>
+
+A repository for using TypeSafe AI (System One API, model Jev) from a coding agent at design time. It has three parts.
+
+</details>
+
 ### tobert/kaijutsu
 
 <details><summary>README 발췌</summary>
@@ -5147,14 +5172,6 @@ The kernel’s central responsibility is coordinating anticipation and commitmen
 <details><summary>README 발췌</summary>
 
 &gt; System-1 (jev-1.13.0) for Fast Calibrated Judgment (~260ms) + System-2 (gemini-3.8-flash) for Synthesis &gt; &gt; Most AI agents fail in production because a System-2 LLM (Gemini) is forced to handle System-1 control-flow tasks: intent routing, input validation, tool-write gating, and multi-ticket batch
-
-</details>
-
-### zcoder-run/rust-sysone
-
-<details><summary>README 발췌</summary>
-
-By the same author of the genai crate (Jeremy Chone).
 
 </details>
 
@@ -5222,11 +5239,11 @@ A free, open-source, local decision engine for AI agents. Foq turns a text into 
 
 </details>
 
-### luizqueiroz-br/telegramonitor
+### cbeyondcloud/TokenLean
 
 <details><summary>README 발췌</summary>
 
-Monitor de chats de uma conta do Telegram que envia as mensagens para uma plataforma de CTI. Usa MTProto (grammers), não a API de bots — então enxerga todos os chats da sua conta.
+Cut your LLM token bill 30–70% with a one-line code change and zero quality loss.
 
 </details>
 
@@ -5235,14 +5252,6 @@ Monitor de chats de uma conta do Telegram que envia as mensagens para uma plataf
 <details><summary>README 발췌</summary>
 
 Make compound decisions with System One models and rules you write.
-
-</details>
-
-### akamai-developers/jev-model-router
-
-<details><summary>README 발췌</summary>
-
-A lightweight model router built as a single WebAssembly component with Spin and TypeScript.
 
 </details>
 
@@ -5366,11 +5375,11 @@ Jev decide, el LLM razona. Tres demos con servicios reales (Jev, Claude, Jira y 
 
 </details>
 
-### screen-devs/aggregate-mail
+### jorgefspereira/opencode-auto-jev
 
 <details><summary>README 발췌</summary>
 
-An installable desktop email client for Windows, with a macOS build target, based on Ryan Vogel's video. Electron with React and TypeScript, a bundled mail service, and encrypted SQLite storage. The installed app needs no browser, terminal, or separate Node installation.
+An OpenCode plugin that adds an Auto (Jev) virtual model to the normal model picker. When you pick Auto, each of your turns is sent to TypeSafe AI (Jev), which picks one of your configured real models for that prompt. OpenCode then calls that real model as usual — native credentials, auth adapters, 
 
 </details>
 
@@ -5422,14 +5431,6 @@ Use the capacity you already have. Adapt across clusters when one falls short.
 
 </details>
 
-### cbeyondcloud/TokenLean
-
-<details><summary>README 발췌</summary>
-
-Cut your LLM token bill 30–70% with a one-line code change and zero quality loss.
-
-</details>
-
 ### DataZooDE/anofox-decide
 
 <details><summary>README 발췌</summary>
@@ -5443,22 +5444,6 @@ Ask a yes/no question, pick one of the options you define, or rate a text on an 
 <details><summary>README 발췌</summary>
 
 &gt; Promotion statement: this project is fully open source (MIT) and is promoted on public boards under the LINUX DO community open-source promotion rules. Thanks to the community for the feedback behind it.
-
-</details>
-
-### dorkitude/decision-model-testing
-
-<details><summary>README 발췌</summary>
-
-title: Decision Model Testing type: public-release-documentation
-
-</details>
-
-### fini/warped-sys1-lab
-
-<details><summary>README 발췌</summary>
-
-A local workbench for experimenting with TypeSafe's System One model Jev.
 
 </details>
 
@@ -5483,22 +5468,6 @@ Kai is Hanzo AI's decision model. You send a state (text, an object or an array)
 <details><summary>README 발췌</summary>
 
 OpenRouter4J is a fluent Java wrapper for the OpenRouter API. It builds on top of the lightweight api-base library which handles HTTP communication, authentication and exponential backoff. The goal is to provide a type safe and convenient way to access hundreds of AI models through OpenRouter from J
-
-</details>
-
-### juanlentino/signal-and-noise-tools
-
-<details><summary>README 발췌</summary>
-
-The plugin that runs juanlentino.com, one person's WordPress site, built in the open. It isn't a product and isn't on WordPress.org; the code is public so the approach can be read and borrowed. The look lives in the companion Signal &amp; Noise theme; this plugin owns everything the site does.
-
-</details>
-
-### JZKK720/cubecloud-skills-bundle-kit
-
-<details><summary>README 발췌</summary>
-
-&gt; One-command setup for a full VS Code Copilot Chat agent-skills stack on Windows — 287 bundled skills (332 on disk), 21 CLIs, 12 MCP servers, and a 74-site design-system library, all security-gated.
 
 </details>
 
@@ -5710,14 +5679,6 @@ Classifies 1,000 recent arXiv AI papers into 24 topics with one Jev decision per
 
 </details>
 
-### valentynkit/jev-plays-pokemon-red
-
-<details><summary>README 발췌</summary>
-
-Pokemon Red played by a model that only outputs probabilities. Code reads the Game Boy's memory into a typed snapshot and hands the model a menu of the moves that are actually legal; it returns a probability for each one. The bars are those probabilities.
-
-</details>
-
 ### joevidev/ui-generator-instinct-jev
 
 <details><summary>README 발췌</summary>
@@ -5750,6 +5711,14 @@ Route every turn of your coding agent to the cheapest model that can finish it.
 
 </details>
 
+### screen-devs/aggregate-mail
+
+<details><summary>README 발췌</summary>
+
+An installable desktop email client for Windows, with a macOS build target, based on Ryan Vogel's video. Electron with React and TypeScript, a bundled mail service, and encrypted SQLite storage. The installed app needs no browser, terminal, or separate Node installation.
+
+</details>
+
 ### shashikantdev3/decision-models-lab
 
 <details><summary>README 발췌</summary>
@@ -5763,6 +5732,14 @@ Fast decisions with Jev and Decision-1, careful reasoning with Claude, and a cle
 <details><summary>README 발췌</summary>
 
 An LLM agent that lives in QQ group chats, and remembers them.
+
+</details>
+
+### luizqueiroz-br/telegramonitor
+
+<details><summary>README 발췌</summary>
+
+Monitor de chats de uma conta do Telegram que envia as mensagens para uma plataforma de CTI. Usa MTProto (grammers), não a API de bots — então enxerga todos os chats da sua conta.
 
 </details>
 
@@ -5806,14 +5783,6 @@ Automatic model routing for Claude Code, OpenAI Codex, the Grok CLI and opencode
 
 </details>
 
-### jorgefspereira/opencode-auto-jev
-
-<details><summary>README 발췌</summary>
-
-An OpenCode plugin that adds an Auto (Jev) virtual model to the normal model picker. When you pick Auto, each of your turns is sent to TypeSafe AI (Jev), which picks one of your configured real models for that prompt. OpenCode then calls that real model as usual — native credentials, auth adapters, 
-
-</details>
-
 ### kyle-chalmers/typesafe-jev-incident-router
 
 <details><summary>README 발췌</summary>
@@ -5827,6 +5796,14 @@ An OpenCode plugin that adds an Auto (Jev) virtual model to the normal model pic
 <details><summary>README 발췌</summary>
 
 Android 短信与通知降噪应用。消息在设备上由 Laya Multilingual LiteRT 模型分类，再按用户设置的动作与置信度门槛处理。联网仅用于下载模型，不使用 API Key 或云端判断，不上传短信或通知内容。下载支持系统网络、直连和手动代理。
+
+</details>
+
+### valentynkit/jev-plays-pokemon-red
+
+<details><summary>README 발췌</summary>
+
+Pokemon Red played by a model that only outputs probabilities. Code reads the Game Boy's memory into a typed snapshot and hands the model a menu of the moves that are actually legal; it returns a probability for each one. The bars are those probabilities.
 
 </details>
 
@@ -5867,6 +5844,14 @@ Jev-GamePilot is a universal autonomous AI gaming agent powered by Laya (local s
 <details><summary>README 발췌</summary>
 
 50 things you can do with tev1 (Together AI's open-weight decision model) running locally through Ollama: ticket triage, moderation, routing, guardrails, log triage, code review helpers, agent controls, and six games where every move is one model call. No chat, no prompts to engineer: you send some 
+
+</details>
+
+### 16SULPHUR/gutcheck
+
+<details><summary>README 발췌</summary>
+
+An open-source decision gateway for AI agents and apps. Send a piece of text and a few typed questions, and get back fast, calibrated answers from Laya, each with a verdict on whether it is safe to act on.
 
 </details>
 
@@ -6022,6 +6007,22 @@ ThinkLess is an open-source decision plane for AI agents. The routine judgments 
 
 </details>
 
+### juanlentino/signal-and-noise-tools
+
+<details><summary>README 발췌</summary>
+
+The plugin that runs juanlentino.com, one person's WordPress site, built in the open. It isn't a product and isn't on WordPress.org; the code is public so the approach can be read and borrowed. The look lives in the companion Signal &amp; Noise theme; this plugin owns everything the site does.
+
+</details>
+
+### JZKK720/cubecloud-skills-bundle-kit
+
+<details><summary>README 발췌</summary>
+
+&gt; One-command setup for a full VS Code Copilot Chat agent-skills stack on Windows — 287 bundled skills (332 on disk), 21 CLIs, 12 MCP servers, and a 74-site design-system library, all security-gated.
+
+</details>
+
 ### kierandotai/jev-scout
 
 <details><summary>README 발췌</summary>
@@ -6102,14 +6103,6 @@ The decision layer for pi. Calibrated choice / yes-no / score decisions over any
 
 </details>
 
-### q3learners/jev-demofast
-
-<details><summary>README 발췌</summary>
-
-One sentence in, a narrated product demo out. Tell it what to show and to whom. It explores your site, writes the voice-over a founder would give, drives a real browser through it, and hands you an MP4.
-
-</details>
-
 ### ronpinkas/jsfe
 
 <details><summary>README 발췌</summary>
@@ -6123,14 +6116,6 @@ ESM TypeScript library for workflow + tool orchestration.
 <details><summary>README 발췌</summary>
 
 rev/eyes is a conversational assistant for Even G2 glasses and the web. It turns short spoken or typed requests into useful context, persistent memories, reminders, and ongoing watches while keeping the workspace synchronized across the glasses and browser.
-
-</details>
-
-### smartmemory/compose
-
-<details><summary>README 발췌</summary>
-
-&gt; Describe what you want. Compose decomposes it, forces the design decisions before any code is written, hands each step to the right agent, and refuses to advance until that step proves it is done. What comes back is a feature folder with the design, the blueprint, the plan, the code, the tests, an
 
 </details>
 
@@ -6198,11 +6183,11 @@ A Claude Code plugin that picks the Claude model for each message, so your subsc
 
 </details>
 
-### Geneonosis/neutron-email-triage
+### mike-nott/smart-listening
 
 <details><summary>README 발췌</summary>
 
-Jev-first email classification for Proton Mail via Proton Mail Bridge. This independent React + TypeScript + Electron application also provides a CLI. The React renderer is bundled with Vite; Electron and CLI TypeScript are compiled into dist/.
+A Home Assistant custom integration and Voice PE firmware package that removes the wake word. You talk to your assistant the way you would talk to a person in the room ("Nova, what time is it?"), with no chime and no pause. The Voice PE sends the speech it hears to speech-to-text, and Smart Listenin
 
 </details>
 
@@ -6286,6 +6271,14 @@ A small, runnable example that uses TypeSafe's Jev model to route support turns 
 
 </details>
 
+### BrendanH18/jev-lab
+
+<details><summary>README 발췌</summary>
+
+Explore typed AI decisions in a local, interactive workbench.
+
+</details>
+
 ### deepnoodle-ai/decide
 
 <details><summary>README 발췌</summary>
@@ -6314,7 +6307,7 @@ Sortroom sorts your IMAP inbox into folders. A classification model reads each n
 
 <details><summary>README 발췌</summary>
 
-A self-hosted, extensible agentic AI platform in TypeScript. CLI · Web UI · 19 chat gateways · multi-agent workflows · persistent memory · 75+ tools · MCP client &amp; server
+A self-hosted, extensible agentic AI platform in TypeScript. CLI · Web UI (with hands-free voice mode) · 19 chat gateways · multi-agent workflows · persistent memory · 83 tools · self-extending tools · MCP client &amp; server
 
 </details>
 
@@ -6339,14 +6332,6 @@ agrouter picks the coding-agent CLI, model and reasoning effort for a prompt by 
 <details><summary>README 발췌</summary>
 
 Agent Skills maintained by xjccc-skills, packaged so they install with the official plugin commands in Claude Code and Codex.
-
-</details>
-
-### zirubak/ziru-jev-codex-router
-
-<details><summary>README 발췌</summary>
-
-Current public prerelease: v0.1.0-preview.3 — gateway security hardening, dependency updates and four routing modes. Changes, validation and known limits.
 
 </details>
 
@@ -6478,6 +6463,14 @@ Route each Claude Code task to the right model, and watch the session live above
 
 </details>
 
+### shinyanakashima/30daymapchallenge-2026day27-jev-geoparquet
+
+<details><summary>README 발췌</summary>
+
+#30DayMapChallenge 2026 Day 27「New tool」
+
+</details>
+
 ### SimplyVisio/jev-ai-agent-platform
 
 <details><summary>README 발췌</summary>
@@ -6518,6 +6511,14 @@ Companion Source Code repository for Mastering TypeSafe Jev book.
 
 </details>
 
+### vite-hub/email-labeller
+
+<details><summary>README 발췌</summary>
+
+Email labeller labels new Gmail Inbox messages, on Cloudflare Workers, Vercel, or in one Docker container. Your rules run first. When no rule matches, Jev, TypeSafe's classification model, picks one of your labels from their descriptions and says how sure it is. Rules can also archive, mark as read,
+
+</details>
+
 ### Manavarya09/verdict
 
 <details><summary>README 발췌</summary>
@@ -6531,14 +6532,6 @@ Replace LLM calls for routing, guardrails, triage and policy checks with typed a
 <details><summary>README 발췌</summary>
 
 On-call tooling built on Jev, TypeSafe's System One decision model, with one rule throughout: the model judges, plain code decides. Jev answers narrow, typed questions with probabilities; auditable code turns them into actions.
-
-</details>
-
-### tomek7667/cbjev
-
-<details><summary>README 발췌</summary>
-
-Every question of a call shares one encoding of the state: 3 ms for one question, 11 ms for ten questions over a 500-token document. A self-hosted, Jev-compatible, faster and better-calibrated successor to Laya .
 
 </details>
 
@@ -6595,14 +6588,6 @@ Automatic model and reasoning effort selection for Codex CLI.
 <details><summary>README 발췌</summary>
 
 A Home Assistant custom conversation integration powered by TypeSafe AI System One (Jev model family) for fast, structured intent routing, entity resolution, and device control.
-
-</details>
-
-### Andrea-Bruno/harness-superfast
-
-<details><summary>README 발췌</summary>
-
-A white paper on speeding up AI agent harnesses with a fast "System One" decision model.
 
 </details>
 
@@ -6683,14 +6668,6 @@ A Claude Code plugin that shows a short overview card above the prompt while Cla
 <details><summary>README 발췌</summary>
 
 Industrial Decision Foundation Layer &amp; Safe Inference Runtime for System One Fast-Thinking Models
-
-</details>
-
-### dipseth/decision-pipeline
-
-<details><summary>README 발췌</summary>
-
-A small TypeScript core for LLM features you can trace, tune and trust.
 
 </details>
 
@@ -6787,6 +6764,14 @@ My omp user config. This repo is ~/.omp, the live agent directory; no symlink la
 <details><summary>README 발췌</summary>
 
 Witty AI companion and specialized osu! tracking bot for Discord — featuring cognitive reflective memory, 5-dimension skill analytics, multi-LLM load balancing, granular auto-moderation, and real-time telemetry.
+
+</details>
+
+### jkudish/laravel-ai-pricing
+
+<details><summary>README 발췌</summary>
+
+Laravel AI Pricing tells you what an AI request cost, or what a future request is expected to cost. Use it after a Laravel AI response with cost(). Use quote() before a request when you need an estimate for a budget, model picker, or guardrail.
 
 </details>
 
@@ -6958,6 +6943,14 @@ JevDotNet is an opinionated, convention-based .NET client for the Jev API by Typ
 
 </details>
 
+### smartmemory/compose
+
+<details><summary>README 발췌</summary>
+
+&gt; Describe what you want. Compose decomposes it, forces the design decisions before any code is written, hands each step to the right agent, and refuses to advance until that step proves it is done. What comes back is a feature folder with the design, the blueprint, the plan, the code, the tests, an
+
+</details>
+
 ### swisnl/DecisionEngine
 
 <details><summary>README 발췌</summary>
@@ -6971,6 +6964,14 @@ Typed, probabilistic decisions for application code: Choice / Score / Noul quest
 <details><summary>README 발췌</summary>
 
 A Claude Code mod that asks Jev (TypeSafe) how much effort each prompt needs, then sends every request of that turn at that effort. The main loop's model is never changed. Off by default; turn it on with /jev on.
+
+</details>
+
+### zirubak/ziru-jev-codex-router
+
+<details><summary>README 발췌</summary>
+
+Current public prerelease: v0.1.0-preview.3 — gateway security hardening, dependency updates and four routing modes. Changes, validation and known limits.
 
 </details>
 
@@ -7086,6 +7087,14 @@ Internal Chrome extension for live Google Meet transcription and meeting intelli
 
 </details>
 
+### tomek7667/cbjev
+
+<details><summary>README 발췌</summary>
+
+Every question of a call shares one encoding of the state: 3 ms for one question, 11 ms for ten questions over a 500-token document. A self-hosted, Jev-compatible, faster and better-calibrated successor to Laya .
+
+</details>
+
 ### xafold/jev-router
 
 <details><summary>README 발췌</summary>
@@ -7107,14 +7116,6 @@ TypeSafe Jev (System One) decision layers for Hermes Agent: typed decisions (boo
 <details><summary>README 발췌</summary>
 
 Harness for System One Models. Runs allowlisted shell commands using decision trees.
-
-</details>
-
-### Indigma-Innovations/SeLMRoute
-
-<details><summary>README 발췌</summary>
-
-SeLMRoute studies multi-LLM routing through an explicit probabilistic semantic state. A typed decision model describes a query through 16 interpretable judgments, the resulting 40-dimensional ProbabilityMass representation is passed to a supervised performance predictor, and a routing policy selects
 
 </details>
 
@@ -7195,6 +7196,14 @@ The standard library for System One models. For now that means Jev, from TypeSaf
 <details><summary>README 발췌</summary>
 
 Jev-class judgment from frozen open models — computation, not training.
+
+</details>
+
+### Indigma-Innovations/SeLMRoute
+
+<details><summary>README 발췌</summary>
+
+SeLMRoute studies multi-LLM routing through an explicit probabilistic semantic state. A typed decision model describes a query through 16 interpretable judgments, the resulting 40-dimensional ProbabilityMass representation is passed to a supervised performance predictor, and a routing policy selects
 
 </details>
 
@@ -7326,19 +7335,19 @@ HekaJev answers questions about Git history. It filters and classifies commits, 
 
 </details>
 
-### Ravinder82/jev-flash-router
-
-<details><summary>README 발췌</summary>
-
-Zero-token-output decision router MCP server powered by TypeSafe Jev.
-
-</details>
-
 ### zerone-agents/jev-model-router
 
 <details><summary>README 발췌</summary>
 
 A lightweight, open-source model router for AI agents. Keep your OpenAI Chat Completions or Anthropic Messages client, choose a model explicitly, or use auto for automatic model selection on each request.
+
+</details>
+
+### akamai-developers/jev-model-router
+
+<details><summary>README 발췌</summary>
+
+A lightweight model router built as a single WebAssembly component with Spin and TypeScript.
 
 </details>
 
@@ -7419,14 +7428,6 @@ Live demo: https://ai-healthcare-triage.streamlit.app
 <details><summary>README 발췌</summary>
 
 pi-fusion-router 是面向 Pi Coding Agent 的多模型动态路由器。选择虚拟模型 router/fusion 后，路由器会根据任务复杂度、上下文与偏好设置，自动为每次请求匹配最合适的物理模型与思考深度。
-
-</details>
-
-### s-bed/ninfer-v100-improved
-
-<details><summary>README 발췌</summary>
-
-A C++/CUDA inference engine for the Qwen3.5 model family (Qwen3.6 and Qwen3.8 27B, Qwen3.6-35B-A3B, their fine-tunes and Ternary Bonsai 2), Qwen3.8-Flash-Next, Gemma 4 26B-A4B, Recursive's Flint and DeepSeek-V4.1-Flash, on NVIDIA GPUs from Volta to consumer Blackwell, from 8 GB of memory. It serves 
 
 </details>
 
@@ -7518,6 +7519,14 @@ Local markdown mirror of docs.typesafe.ai, crawled with grub-crawler on 2026-09-
 
 </details>
 
+### dorkitude/decision-model-testing
+
+<details><summary>README 발췌</summary>
+
+title: Decision Model Testing type: public-release-documentation
+
+</details>
+
 ### Embodied-AI-System/Qwen3.5-OneForward
 
 <details><summary>README 발췌</summary>
@@ -7531,6 +7540,14 @@ Zero-training, zero-decoding typed decisions from Qwen3.5-2B logits.
 <details><summary>README 발췌</summary>
 
 grep for the questions you cannot write as a pattern.
+
+</details>
+
+### fini/warped-sys1-lab
+
+<details><summary>README 발췌</summary>
+
+A local workbench for experimenting with TypeSafe's System One model Jev.
 
 </details>
 
@@ -7635,6 +7652,14 @@ A Chrome extension that scores every message in your Gmail with TypeSafe's Jev m
 <details><summary>README 발췌</summary>
 
 A Pi extension that discovers models from the Tailscale Aperture catalog instead of duplicating its model list in ~/.pi/agent/models.json.
+
+</details>
+
+### Ravinder82/jev-flash-router
+
+<details><summary>README 발췌</summary>
+
+Zero-token-output decision router MCP server powered by TypeSafe Jev.
 
 </details>
 
@@ -7894,14 +7919,6 @@ A small tool you can host on your own site. Someone pastes a job description, an
 
 </details>
 
-### BrendanH18/jev-lab
-
-<details><summary>README 발췌</summary>
-
-Explore typed AI decisions in a local, interactive workbench.
-
-</details>
-
 ### BumbleBee-ZDS/laya_decision
 
 <details><summary>README 발췌</summary>
@@ -7923,6 +7940,14 @@ A web application that scrapes, archives, and provides searchable access to lice
 <details><summary>README 발췌</summary>
 
 pi-jev-router is a pi extension. It registers one virtual model, jev/auto, and picks a physical model for every request pi sends to it.
+
+</details>
+
+### CardSorting/GALXAI-SHOP
+
+<details><summary>README 발췌</summary>
+
+| Region | Language | File Link | |---|---|---| | East Asia | 简体中文 (Simplified Chinese) | README.zh-CN.md | | | 繁體中文 (Traditional Chinese) | README.zh-TW.md | | | 日本語 (Japanese) | README.ja-JP.md | | | 한국어 (Korean) | README.ko-KR.md | | Southeast Asia &amp; South Asia | Tiếng Việt (Vietnamese) | README.
 
 </details>
 
@@ -8014,6 +8039,14 @@ MDLT, AITU · Assignment 1 (TypeSafe Jev, a "System One" model, vs an LLM) and A
 
 </details>
 
+### dilneiss/alr
+
+<details><summary>README 발췌</summary>
+
+Production agents spend the majority of their inference budget repeating bounded, repeatable decisions: routing incoming tickets into known queues, testing structured policy predicates, scoring ordinal risk, and rejecting unfamiliar requests before downstream side effects execute.
+
+</details>
+
 ### eddygarcas/ronny-zig
 
 <details><summary>README 발췌</summary>
@@ -8102,14 +8135,6 @@ Routing, triage and guardrail calls do not need a chat model. A decision model t
 
 </details>
 
-### gregb100/gavel
-
-<details><summary>README 발췌</summary>
-
-Use this new OpenClaw plutin and Skill combo to stop burning LLM calls on classification. Route bugs, triage failures, and gate PRs in 200ms for $0.00002.
-
-</details>
-
 ### guchengod/typesafe-sdk-go
 
 <details><summary>README 발췌</summary>
@@ -8142,19 +8167,19 @@ Pick the model for a subagent based on what the task actually needs, using TypeS
 
 </details>
 
-### hiinguyen/Friday
-
-<details><summary>README 발췌</summary>
-
-Always-on voice wake word for Linux (Hyprland/Wayland). Say "Friday" and an Iron Man style HUD takes over the focused monitor. Keep talking and the command is transcribed onto the HUD. Once you enroll your voice, commands from anyone else are ignored.
-
-</details>
-
 ### hiitsmax/ucable
 
 <details><summary>README 발췌</summary>
 
 uCable takes the videos of the last 14 days from your subscriptions and puts them on a schedule. Each channel is a topic. A model (Jev) tags each video. The scheduler, plain code, decides the order and remembers what you already watched.
+
+</details>
+
+### HillPhelmuth/DecisionsDotNet
+
+<details><summary>README 발췌</summary>
+
+Ask an LLM yes/no, choice, and score questions from C# and get calibrated probabilities back as typed answers you can branch on. .NET 10 SDKs for TypeSafe AI's Jev models, the Decisions and Extractions APIs from OpenRouter and OpenAI, and Microsoft's decision models in Microsoft Foundry and Azure Op
 
 </details>
 
@@ -8299,14 +8324,6 @@ SPDX-FileCopyrightText: Copyright (c) 2026 Josh Symonds SPDX-License-Identifier:
 <details><summary>README 발췌</summary>
 
 Try it: Sutura Case Lab — five CI repair, refusal, and no-patch cases with labeled evidence, no account needed.
-
-</details>
-
-### kazuma761/Jevo-autorouting
-
-<details><summary>README 발췌</summary>
-
-&gt; New machine? Follow SETUP.md: install, ports, keys, jevo-claude, and troubleshooting, written so Claude Code can follow it step by step.
 
 </details>
 
@@ -8702,6 +8719,14 @@ Assemble, validate, and deploy markdown content across AI coding providers.
 
 </details>
 
+### s-bed/ninfer-v100-improved
+
+<details><summary>README 발췌</summary>
+
+A C++/CUDA inference engine for the Qwen3.5 model family (Qwen3.6 and Qwen3.8 27B, Qwen3.6-35B-A3B, their fine-tunes and Ternary Bonsai 2), Qwen3.8-Flash-Next, Gemma 4 26B-A4B, Recursive's Flint and DeepSeek-V4.1-Flash, on NVIDIA GPUs from Volta to consumer Blackwell, from 8 GB of memory. It serves 
+
+</details>
+
 ### sangdth/jarvis
 
 <details><summary>README 발췌</summary>
@@ -8942,14 +8967,6 @@ Free decision model provided
 
 </details>
 
-### 16SULPHUR/gutcheck
-
-<details><summary>README 발췌</summary>
-
-An open-source decision gateway for AI agents and apps. Send a piece of text and a few typed questions, and get back fast, calibrated answers from Laya, each with a verdict on whether it is safe to act on.
-
-</details>
-
 ### 455-dIAO/jev-codex-router-skill
 
 <details><summary>README 발췌</summary>
@@ -9150,6 +9167,14 @@ A Hermes Agent skill that turns an intention into a finish line an agent can be 
 
 </details>
 
+### q3learners/jev-demofast
+
+<details><summary>README 발췌</summary>
+
+One sentence in, a narrated product demo out. Tell it what to show and to whom. It explores your site, writes the voice-over a founder would give, drives a real browser through it, and hands you an MP4.
+
+</details>
+
 ### Quintui/jev-use-cases
 
 <details><summary>README 발췌</summary>
@@ -9299,6 +9324,14 @@ A streaming event bus whose routing, subscription and consumption are decided by
 <details><summary>README 발췌</summary>
 
 Local classification API - using GLiNER2 - backed by GLiNER2.5-Decide model - serving a Typesafe Ai's Jev (System One) compatible endpoint at POST /v1/systemone
+
+</details>
+
+### Geneonosis/neutron-email-triage
+
+<details><summary>README 발췌</summary>
+
+Jev-first email classification for Proton Mail via Proton Mail Bridge. This independent React + TypeScript + Electron application also provides a CLI. The React renderer is bundled with Vite; Electron and CLI TypeScript are compiled into dist/.
 
 </details>
 
@@ -9638,19 +9671,19 @@ smalljev semantic-v9 — the open TypeSafe Jev that runs on your mama's phone. 2
 
 </details>
 
-### itzmail/poc-smart-search
-
-<details><summary>README 발췌</summary>
-
-Smart Search untuk aplikasi manajemen sekolah (Pintro): mengubah pertanyaan bahasa alami pengguna menjadi aksi terstruktur berupa navigasi menu, deep-link dengan filter terisi, atau aksi cetak/unduh rapor.
-
-</details>
-
 ### jai/gchat-mentions
 
 <details><summary>README 발췌</summary>
 
 &gt; Poll unread Google Chat mentions from the terminal, save JSON status for agents, and escalate urgent messages.
+
+</details>
+
+### jgavinray/agentic-os
+
+<details><summary>README 발췌</summary>
+
+A local-first agent observability and orchestration substrate for LLM clients. It provides OpenAI-compatible and Anthropic-compatible proxy endpoints, direct multi-backend TensorFold/vLLM/OpenAI fleet routing (or LiteLLM passthrough), persistent engineering memory, semantic and full-text recall, aut
 
 </details>
 
@@ -9694,6 +9727,14 @@ Preen is a Thunderbird add-on that sorts your mail with an AI model. For each me
 
 </details>
 
+### junkaleb-hash/jev-omp
+
+<details><summary>README 발췌</summary>
+
+Install · How It Works · Quota Balance · Commands · pstack for OMP
+
+</details>
+
 ### k-tech/worktrace
 
 <details><summary>README 발췌</summary>
@@ -9715,6 +9756,14 @@ A lightweight, pure-Markdown LLM skill that turns a conversational chat model in
 <details><summary>README 발췌</summary>
 
 What it is: An experimental Hermes Agent plugin for bounded Jev worker checkpoints, route advisories, and related opt-in tools. Who it is for: Hermes operators testing the documented Jev producer/consumer integrations. Requirements: A Hermes Agent host that supports the hooks in plugin.yaml; no Herm
+
+</details>
+
+### kongpop10/local-harness-api
+
+<details><summary>README 발췌</summary>
+
+Model-agnostic, OpenAI-compatible adaptive verification, neuro-symbolic sandbox, and System-One decision-plane gateway for local Ignis inference servers — adding zero extra VRAM.
 
 </details>
 
@@ -9782,6 +9831,14 @@ Candidate: Muhammad Ahmed Asim (ahmedniz72@gmail.com) Pack ID: 217 | Anchor Busi
 
 </details>
 
+### maly/remail
+
+<details><summary>README 발췌</summary>
+
+Lokální testovací nástroj: připojí několik Gmail schránek (jen gmail.readonly), stáhne do lokální cache příchozí zprávy za posledních 90 dní (nejvýš 5 000 nejnovějších) a nad nimi opakovaně ověřuje maskování URL ([URL]) bez dalšího stahování z Gmailu. Test 2 umí jednotlivou zprávu z cache na výslovn
+
+</details>
+
 ### maolbsMd/astrbot_plugin_jev_router
 
 <details><summary>README 발췌</summary>
@@ -9814,14 +9871,6 @@ Install &amp;nbsp;&amp;nbsp; For AI agents &amp;nbsp;&amp;nbsp; FAQ &amp;nbsp;&a
 
 </details>
 
-### mike-nott/smart-listening
-
-<details><summary>README 발췌</summary>
-
-A Home Assistant custom integration and Voice PE firmware package that removes the wake word. You talk to your assistant the way you would talk to a person in the room ("Nova, what time is it?"), with no chime and no pause. The Voice PE sends the speech it hears to speech-to-text, and Smart Listenin
-
-</details>
-
 ### mmyddd/astrbot_plugin_systemone_keyreply
 
 <details><summary>README 발췌</summary>
@@ -9835,6 +9884,14 @@ A Home Assistant custom integration and Voice PE firmware package that removes t
 <details><summary>README 발췌</summary>
 
 Adaptive agent &amp; model scheduler for coding-agent CLIs.
+
+</details>
+
+### musey168/muse-action
+
+<details><summary>README 발췌</summary>
+
+聊天应用弹出一条消息 → 悬浮窗立刻告诉你这句话的真实意图、风险几级、该怎么回。
 
 </details>
 
@@ -9875,14 +9932,6 @@ An AI-powered personal lifting coach that tracks your weightlifting sessions.
 <details><summary>README 발췌</summary>
 
 A small, working AI engineering POC that shows how a shopping assistant can remember a customer's preferences across conversations and application restarts using Mem0 Cloud through its official MCP server, local Ollama (Llama 3.1) for language understanding, LangGraph for orchestration, FastAPI for 
-
-</details>
-
-### psthi/hermes-jev-routing
-
-<details><summary>README 발췌</summary>
-
-Per-turn model routing for Hermes Agent powered by TypeSafe Jev via OpenRouter.
 
 </details>
 
@@ -9990,14 +10039,6 @@ Claude Code plugins by Sebastian Krupa.
 
 </details>
 
-### shinyanakashima/30daymapchallenge-2026day27-jev-geoparquet
-
-<details><summary>README 발췌</summary>
-
-#30DayMapChallenge 2026 Day 27「New tool」
-
-</details>
-
 ### shirstejal-code/mess-decider-final
 
 <details><summary>README 발췌</summary>
@@ -10030,11 +10071,11 @@ Fast, typed decisions for agents and apps, computed on your own machine.
 
 </details>
 
-### sjaffry/model-routing-with-adk-jev
+### SkyNet-Hackaton/AI
 
 <details><summary>README 발췌</summary>
 
-Cost-aware prompt routing in Google ADK (&gt;= 2.13.0) using TypeSafe's Jev System-1 decision model (TypesafeClassifier) to dynamically route requests between fast and frontier Gemini models.
+Самостоятельный сервис интеллектуального анализа для Core v0.4 (SkyNet Signal / Olsia). Учебный контур, только вымышленные данные.
 
 </details>
 
@@ -10059,14 +10100,6 @@ A lightweight, zero-dependency Antigravity plugin (Option B — Effort Guard) th
 <details><summary>README 발췌</summary>
 
 Six agent skills for planning, implementation, review, and PR validation:
-
-</details>
-
-### stilllostinla/pi-pocket-pipelines
-
-<details><summary>README 발췌</summary>
-
-A visual, durable LLM workflow editor for Pi Pocket, as a drop-in extension.
 
 </details>
 
@@ -10110,14 +10143,6 @@ RouteSense is a pi extension that adds routesense/default and independently conf
 
 </details>
 
-### Valkea/System1Router
-
-<details><summary>README 발췌</summary>
-
-Sets the reasoning effort of every prompt you send to Claude Code or OpenCode, automatically.
-
-</details>
-
 ### Verrat0/s1gate
 
 <details><summary>README 발췌</summary>
@@ -10147,14 +10172,6 @@ A 115.3M-parameter from-scratch Port-Hamiltonian Liquid-Cayley + RoPE System One
 <details><summary>README 발췌</summary>
 
 TanStack Start app with React, Vite, and strict TypeScript.
-
-</details>
-
-### writersrinivasan/jev-thepotential
-
-<details><summary>README 발췌</summary>
-
-A colourful Next.js 16 app for learning JEV, TypeSafe AI's non-generative "System One" decision model. It covers what JEV is, how and where to implement it, the nuances to watch for, industrial use cases, and how JEV relates to LLMs (alternative vs. technique vs. token-optimisation bridge). It inclu
 
 </details>
 
@@ -10398,11 +10415,11 @@ Per-turn model and reasoning-effort routing for DeepSeek Harness, decided by one
 
 </details>
 
-### Pukujan/agent-custom-setup
+### ddlaws0n/jevportfolio
 
 <details><summary>README 발췌</summary>
 
-&gt; One hotload pack that gives several coding agents a shared way to work one repository — roles, a decision boss, lease failover, and proposals that become PRs — installed into any repo without vendoring anything.
+A portfolio triage engine built on TypeSafe's Jev.
 
 </details>
 
@@ -10411,6 +10428,14 @@ Per-turn model and reasoning-effort routing for DeepSeek Harness, decided by one
 <details><summary>README 발췌</summary>
 
 A Pi extension that registers the virtual models laya/auto and jev/auto. On every new user message, a classifier - local Laya by default (Apache-2.0 ONNX System 1 decision model, free, in-process), optionally the remote Jev Decisions API via an explicit config switch - picks the execution model from
+
+</details>
+
+### Pukujan/agent-custom-setup
+
+<details><summary>README 발췌</summary>
+
+&gt; One hotload pack that gives several coding agents a shared way to work one repository — roles, a decision boss, lease failover, and proposals that become PRs — installed into any repo without vendoring anything.
 
 </details>
 
@@ -10443,6 +10468,14 @@ trutina-4b is a typed decision model: give it a state (text, optionally with ima
 <details><summary>README 발췌</summary>
 
 An OpenCode v2 plugin that uses Jev to classify shell permission requests against the active agent definition and its filesystem policy.
+
+</details>
+
+### Andrea-Bruno/harness-superfast
+
+<details><summary>README 발췌</summary>
+
+A white paper on speeding up AI agent harnesses with a fast "System One" decision model.
 
 </details>
 
@@ -10531,6 +10564,14 @@ A Claude Code harness where Jev, TypeSafe's decision model, gates tool calls and
 <details><summary>README 발췌</summary>
 
 Flock Safety ALPR cameras log every passing plate. Ghost Route makes that exposure visible and avoidable: it overlays known cameras on a map and ranks real driving routes by how many you'll pass — with AI-powered ranking when you bring a key, and a solid deterministic fallback when you don't.
+
+</details>
+
+### dipseth/decision-pipeline
+
+<details><summary>README 발췌</summary>
+
+A small TypeScript core for LLM features you can trace, tune and trust.
 
 </details>
 
@@ -11014,14 +11055,6 @@ Control Chrome or Edge from a local side panel with guarded browser actions, fil
 
 </details>
 
-### KanavjeetS/Equilibrium-Latent-MoE-Decision-Engine-ELMDE-
-
-<details><summary>README 발췌</summary>
-
-ELMDE is an R&amp;D prototype of a non-autoregressive decision model. Instead of generating an answer token by token, it encodes the input once, compresses the encoder states into a low-rank attention memory (Multi-Head Latent Attention), refines a small set of latent "slots" with a weight-tied recurren
-
-</details>
-
 ### ferraroroberto/local-llm-hub
 
 <details><summary>README 발췌</summary>
@@ -11035,6 +11068,22 @@ A tiny local HTTP hub that routes POST /v1/messages (Anthropic shape) and POST /
 <details><summary>README 발췌</summary>
 
 Automated PR code review. Each PR is diffed, split into context-aware chunks, reviewed through the OpenCode CLI, and posted back as one structured review. A full review can approve; incremental reviews only comment.
+
+</details>
+
+### KanavjeetS/Equilibrium-Latent-MoE-Decision-Engine-ELMDE-
+
+<details><summary>README 발췌</summary>
+
+ELMDE is an R&amp;D prototype of a non-autoregressive decision model. Instead of generating an answer token by token, it encodes the input once, compresses the encoder states into a low-rank attention memory (Multi-Head Latent Attention), refines a small set of latent "slots" with a weight-tied recurren
+
+</details>
+
+### dantedeprenda/routing-success-prediction
+
+<details><summary>README 발췌</summary>
+
+Few-label question features learn difficulty, not complementarity
 
 </details>
 
@@ -11510,6 +11559,14 @@ An experiment: determine the provision type of a sentence from a standard (DIN) 
 
 </details>
 
+### athenawin00-boop/lorebook-triage
+
+<details><summary>README 발췌</summary>
+
+로어북 전체를 매번 집어넣는 대신, 매 턴마다 "지금 이 장면에 진짜 필요한 것"만 골라서 넣습니다.
+
+</details>
+
 ### attraction-final/attraction-reservation
 
 <details><summary>README 발췌</summary>
@@ -11563,6 +11620,14 @@ Put cards in Ready. Get merged PRs with evidence.
 <details><summary>README 발췌</summary>
 
 Score → Noul → spike → Choice: a cortical microcircuit built from JEV's typed primitives.
+
+</details>
+
+### bhadkamkar9snehil/Nexus
+
+<details><summary>README 발췌</summary>
+
+Nexus gives Codex and Claude Code a shared set of Windows tools for finding files, searching text, using browsers and desktop apps, investigating networks, and making bounded decisions with TypeSafe Jev. The Nexus desktop app shows tool activity and component health. The loopback runtime is an inter
 
 </details>
 
@@ -11862,14 +11927,6 @@ An intent-guided, tiered routing layer for a local-first AI agent — where intu
 
 </details>
 
-### CoresoftHQ/pi-litellm-autorouter
-
-<details><summary>README 발췌</summary>
-
-A pi extension that picks the cheapest model able to handle each prompt, automatically - in-process, no proxy required.
-
-</details>
-
 ### CR0ZER/NHL-Predictor
 
 <details><summary>README 발췌</summary>
@@ -11966,14 +12023,6 @@ Talk to your Claude Code sessions with the Pebble Index 01 ring.
 
 </details>
 
-### dantedeprenda/routing-success-prediction
-
-<details><summary>README 발췌</summary>
-
-Few-label question features learn difficulty, not complementarity
-
-</details>
-
 ### dantetekanem/pi-jev-lazy-load
 
 <details><summary>README 발췌</summary>
@@ -11987,14 +12036,6 @@ A Pi extension that prepares tool declarations and complete skill instructions b
 <details><summary>README 발췌</summary>
 
 Welcome to your new TanStack Start app!
-
-</details>
-
-### DarkLvrd/model-router
-
-<details><summary>README 발췌</summary>
-
-model-router is an extension for the Pi coding agent that picks a cheaper model for small requests. Before each message runs, an LLM classifier (TypeSafe's Jev model) sizes the job. If the classifier is confident and the message makes sense on its own, the session switches to the model mapped to tha
 
 </details>
 
@@ -12030,6 +12071,14 @@ NanoGPT provider for pi, plus the request-size guard for images.
 
 </details>
 
+### Deepusleepy/jeff
+
+<details><summary>README 발췌</summary>
+
+A chatbot that cannot write.
+
+</details>
+
 ### dev-ansung/moshi-pilot
 
 <details><summary>README 발췌</summary>
@@ -12043,14 +12092,6 @@ The bilingual voice co-pilot for foreign services. You make the call from your o
 <details><summary>README 발췌</summary>
 
 A keyboard-first, mouse-friendly email client that treats your inbox as a to-do list.
-
-</details>
-
-### dev-mskhan/daymark
-
-<details><summary>README 발췌</summary>
-
-Two Minds, One Trip.
 
 </details>
 
@@ -12150,14 +12191,6 @@ An offline-first BYOK (bring your own key) research toolkit for comparing multil
 
 </details>
 
-### dotpopo/call-pele-answer
-
-<details><summary>README 발췌</summary>
-
-call-pele-answer 是一个给 AI 编程助手（Claude Code、Codex CLI、Cursor、OpenCode 等）用的解释技能。 你像平常一样提问，Agent 把回答写成 Markdown，技能把它逐块拆开，给每一块挑最合适的呈现方式——文字、表格、流程图、状态图、时间线、滑块、标签页、分步播放——再组合成一页离线 HTML。页面自带调色器和批注，用得越多，它越快。
-
-</details>
-
 ### DoubleP14/project_2
 
 <details><summary>README 발췌</summary>
@@ -12211,14 +12244,6 @@ Experiments that combine the CityBikes v2 API with TypeSafe's Jev model (Choice 
 <details><summary>README 발췌</summary>
 
 AI sales assistant for small Vietnamese fashion shops. Next.js (App Router) + TypeScript, Supabase, Claude API, deployed on Vercel.
-
-</details>
-
-### eddoww/cliproxyapi-combo-router
-
-<details><summary>README 발췌</summary>
-
-A CLIProxyAPI v8 plugin that adds model combos and capability-aware routing to the proxy.
 
 </details>
 
@@ -12278,14 +12303,6 @@ copilot-proxy-rs is an experimental local Rust proxy that exposes OpenAI, Anthro
 
 </details>
 
-### eordano/litellm-landing
-
-<details><summary>README 발췌</summary>
-
-A dependency-free browser test bench for an OpenAI-compatible endpoint. Each page is a single self-contained HTML file -- no build step, no framework, no bundler. Point it at any server that speaks the OpenAI API (LiteLLM, vLLM, llama.cpp, Ollama, OpenAI itself) and exercise it from the browser.
-
-</details>
-
 ### erisleci/kosovo-import-cost
 
 <details><summary>README 발췌</summary>
@@ -12315,14 +12332,6 @@ Meet Zug: a Discord companion for your World of Warcraft Forever guild. Ask a qu
 <details><summary>README 발췌</summary>
 
 Compile your recurring AI decisions into deterministic local Boolean reflexes — and keep a cloud LLM only for the cases that are actually ambiguous.
-
-</details>
-
-### exMemory/PAI_Report_public
-
-<details><summary>README 발췌</summary>
-
-Physical AI 応用1の提出用コードです。MuJoCo 上の Unitree G1 に対し、 学習済み RL 歩行ポリシーと共通キック動作を下位制御として使用し、 上位の参照ルール方策 / Gemini / Jev を比較します。 最終ルールは 60秒以内・キック回数無制限・転倒したら終了 です。
 
 </details>
 
@@ -12654,14 +12663,6 @@ Jobs in the Netherlands for international students: internships, traineeships, e
 
 </details>
 
-### hank-go1/tiny-world
-
-<details><summary>README 발췌</summary>
-
-Give a world a direction and watch its residents choose what to do. Tiny World pairs an interactive simulation with structured decisions from OpenAI Decisions or TypeSafe's Jev.
-
-</details>
-
 ### hanzpo/job-form-autofill
 
 <details><summary>README 발췌</summary>
@@ -12814,6 +12815,14 @@ The Agent Hub: specialist agents (Knowledge Coach, People Advisor, World Intelli
 
 </details>
 
+### IC-Alchemy/AndroidOpenRouterAgent
+
+<details><summary>README 발췌</summary>
+
+The app embeds OpenRouter’s official TypeScript Agent SDK in a bundled, isolated Android WebView. Agent requests go directly from the phone to OpenRouter. Kotlin handles Android UI, model discovery, credential storage, and sandbox file downloads.
+
+</details>
+
 ### idan2025/tier-router
 
 <details><summary>README 발췌</summary>
@@ -12862,14 +12871,6 @@ Cited answers from SEC filings, internal research and the web. Every figure is c
 
 </details>
 
-### JacobNWolf/opencode-subagent-router
-
-<details><summary>README 발췌</summary>
-
-Route simple OpenCode subagent tasks onto a faster, cheaper model. Hard work stays on the parent.
-
-</details>
-
 ### jakemctigue/feature-ladder
 
 <details><summary>README 발췌</summary>
@@ -12883,14 +12884,6 @@ An orchestration ladder for adding features to your applications with Claude sub
 <details><summary>README 발췌</summary>
 
 Opt-in adaptive model routing for stock Pi 1.5 using the public virtual-model API. It registers one selectable model, jev/auto. Routing does nothing until you select it. A separate, default-off assignment-scoring service runs only on an explicit integration request (including with a physical selecti
-
-</details>
-
-### JamesLove03/cis6614
-
-<details><summary>README 발췌</summary>
-
-This project evaluates Jev as a prompt-injection detector through Python and LangChain. A, B, and C use the same sampled prompts and labels, with different ways of asking Jev to classify them. The local chatbot API demonstrates routing with canned IT/HR responses; it does not test a generative chatb
 
 </details>
 
@@ -12982,6 +12975,14 @@ Pricelog is an open record of how AI products price. Every week it captures the 
 
 </details>
 
+### jjsurmeda/veriforge
+
+<details><summary>README 발췌</summary>
+
+Inline citations, self-reflective claim verification, explicit abstention, and a live forensic trace—powered by a dedicated decision model and guarded by a CI eval gate.
+
+</details>
+
 ### jleifeld/maclaya
 
 <details><summary>README 발췌</summary>
@@ -13011,14 +13012,6 @@ A simple, collaborative shopping list app. Create templates, share with family, 
 <details><summary>README 발췌</summary>
 
 This document explains the technical architecture, classification mechanisms, and biological rationale behind the General Viral Gene Annotator pipeline in jev sequence alignment.py.
-
-</details>
-
-### JohnsonRan/pi-cliproxyapi-provider
-
-<details><summary>README 발췌</summary>
-
-Pi provider extension that discovers models from CLIProxyAPI and registers them for use in pi. It supports catalog-driven OpenAI Fast mode and also ships a small TUI helper that shows elapsed runtime and a TPS summary after each agent turn.
 
 </details>
 
@@ -13190,6 +13183,14 @@ TicketMaestro is a support portal for NorthLink Internet, a fictional Canadian i
 
 </details>
 
+### khal1dkh0n/inference-arbiter
+
+<details><summary>README 발췌</summary>
+
+One question in, one answer out, zero autonomous loops. By default the harness picks the strategy the Phase 2 evals measured best: one mid-tier call for a question without sources, one call with the sources pasted in when they fit the context window, and a grounded pipeline with citations when they 
+
+</details>
+
 ### kIieret/clef-desktop-usage
 
 <details><summary>README 발췌</summary>
@@ -13315,14 +13316,6 @@ license: apache-2.0 basemodel: chaoliangUNSW/Jev-Style-2B-Decision-v3 basemodelr
 <details><summary>README 발췌</summary>
 
 Multilingual, non-autoregressive System 1 decision engine. Typed decisions over 100+ languages in a single forward pass — 33 ms — trained with reinforcement learning against strictly proper scoring rules (RLCD), with a router that picks the right checkpoint per request.
-
-</details>
-
-### lgranie/pi-decision-provider
-
-<details><summary>README 발췌</summary>
-
-Extension that enables declaring classifier/decision models in models.json, bypassing pi 1.0's limitation where only built-in providers (TypeSafe Jev) can be used as classifiers.
 
 </details>
 
@@ -13494,6 +13487,14 @@ An open field guide and toolkit for making AI cartoon episodes: routing work to 
 
 </details>
 
+### MausumiCD/OmniRouter
+
+<details><summary>README 발췌</summary>
+
+Created by Diego Souza
+
+</details>
+
 ### maxmaxme/zen-autotag
 
 <details><summary>README 발췌</summary>
@@ -13662,6 +13663,14 @@ A local, attended invoice assistant for property managers. Upload one PDF or a b
 
 </details>
 
+### mokashiswapnil/prod-ready-ai
+
+<details><summary>README 발췌</summary>
+
+A production-grade, enterprise-ready multi-agent collective implemented with FastAPI, PostgreSQL (asyncpg / SQLAlchemy Async + pgvector), Redis (redis.asyncio), Stateless MCP (2026-07-28 Spec), GitOps Agent Manifests, Progressive Disclosure Skills (skills.d/), Meta's Rule of Two, Dual-LLM Quarantine
+
+</details>
+
 ### mommocmoc/jev-usage-router
 
 <details><summary>README 발췌</summary>
@@ -13694,19 +13703,19 @@ A self-hosted email system shared by humans and AI agents. Humans read, compose,
 
 </details>
 
-### mrzturn/pi-switchman
-
-<details><summary>README 발췌</summary>
-
-pi 的上下文经济学引擎——dsh-switchman 调度理念的 pi 原生重设计。
-
-</details>
-
 ### msuzun/DesktopAI-Release
 
 <details><summary>README 발췌</summary>
 
 An experimental Windows desktop companion for voice conversation, permission-based screen context, and optional local visual memory. React and TypeScript provide an English/Turkish interface; Tauri and Rust own capture, credentials, provider transport, memory, and action policy.
+
+</details>
+
+### mubashir1osmani/lol
+
+<details><summary>README 발췌</summary>
+
+Every Friday at 9:00 AM America/Toronto, combine contributors from the official release notes and #oss-contributions, verify their PRs on GitHub, and post in #announcements:
 
 </details>
 
@@ -13894,14 +13903,6 @@ lazycontroller is a drop-in replacement for the openai Python client. When your 
 
 </details>
 
-### NikitaSkripchenko/codex-update-bot
-
-<details><summary>README 발췌</summary>
-
-A Cloudflare Worker that watches configured X/Twitter accounts, classifies each new authored tweet, and sends a Telegram alert.
-
-</details>
-
 ### nikolarss0n/python-live-playground
 
 <details><summary>README 발췌</summary>
@@ -13938,7 +13939,7 @@ Production uses VPS PostgreSQL (database sigpik) since 2026-10-20. The historica
 
 <details><summary>README 발췌</summary>
 
-An enterprise multi-hospital, multi-tenant Electronic Health Records (EHR) and clinical operating platform. Maintained by NITIN0601 under the Homoproject repository. Built on a decoupled microservice architecture to support independent horizontal and vertical scaling across frontend, backend, databa
+An in-development multi-hospital Electronic Health Records (EHR) and clinical platform. Maintained by NITIN0601 under the Homoproject repository.
 
 </details>
 
@@ -14142,14 +14143,6 @@ Schema-defined, server-owned chat workflows for Effect applications.
 
 </details>
 
-### patwater/blyg-caster
-
-<details><summary>README 발췌</summary>
-
-blygcaster is a fork of Blygger Studio (below) that also reads Farcaster and cross-posts to it. Everything Studio does stays as it is: publishing, subscribing, quoting, stubbing, pinning and forking. Three things are added:
-
-</details>
-
 ### paulmeller/awesome-decisions-api
 
 <details><summary>README 발췌</summary>
@@ -14283,14 +14276,6 @@ Monitor local de salidas de red hacia proveedores cloud IA (OpenAI/Azure, Anthro
 <details><summary>README 발췌</summary>
 
 A bounded derivative validation from the AIBL / SimBench runtime-governance research line.
-
-</details>
-
-### pournasserian/decision-models-vs-small-llms
-
-<details><summary>README 발췌</summary>
-
-A rerunnable comparison of the new "decision models" (Jev, Kev, Laya, Mammoth-1) with small, cheap LLMs (Claude Haiku 5.5, Gemini 3.5 Flash Lite, GPT-5.4 nano, Qwen3.6 35B-A3B, Gemma 4 26B-A4B) on six decisions an agent makes between its generative steps: routing, classification, a guardrail, an ord
 
 </details>
 
@@ -14507,14 +14492,6 @@ Classify customer feedback with Jev, an LLM, or Azure intent classification. Com
 <details><summary>README 발췌</summary>
 
 A weight-and-balance paperwork app for a fictional regional turboprop operator, extended with an AI weekly operations report written two ways: by Claude alone, and by Claude working from per-flight decisions made by Jev.
-
-</details>
-
-### RaresKeY/jev-api
-
-<details><summary>README 발췌</summary>
-
-A Python evaluation harness for typed decisions from Jev, native llama.cpp endpoints and local specialist models. It compares model answers with frozen fixtures and original public benchmark labels, retaining validation failures and reporting per-field accuracy, exact-case accuracy and latency.
 
 </details>
 
@@ -14787,6 +14764,14 @@ A virtual model for pi that sends every request to the right physical model base
 <details><summary>README 발췌</summary>
 
 &gt; Security / deployment: This is a single trusted-operator demo, not a multi-tenant payment service. Production now requires SAAFOPERATORPASSWORD (&gt;=24 characters) over HTTPS and fails closed without it. Demo evidence expires after 30 days during maintenance; authorization budgets are retained to pr
+
+</details>
+
+### safi633/omniroute
+
+<details><summary>README 발췌</summary>
+
+Created by Diego Souza
 
 </details>
 
@@ -15086,14 +15071,6 @@ Most messages to a finance assistant are easy to classify. Is the user recording
 
 </details>
 
-### SoundBlaster/SwiftDecision-Examples
-
-<details><summary>README 발췌</summary>
-
-Small applications that demonstrate model decisions composed with SpecificationCore rules.
-
-</details>
-
 ### sourabh-virdi/jevons-loop
 
 <details><summary>README 발췌</summary>
@@ -15230,14 +15207,6 @@ A tiny Model Context Protocol (MCP) server that gives AI agents and other MCP cl
 
 </details>
 
-### suniljavadi/jev-sql-agent-router
-
-<details><summary>README 발췌</summary>
-
-A runnable SQL assistant combining an LLM proposal with TypeSafe's Jev decision model. Local mode runs without credentials or external services using deterministic mock providers and seeded SQLite data. The live adapter follows TypeSafe's documented System One API: it sends a typed Choice question a
-
-</details>
-
 ### sunilmehta-si/jev-inference-router
 
 <details><summary>README 발췌</summary>
@@ -15251,14 +15220,6 @@ An observable decision layer for local GPU inference. TypeSafe Jev chooses the h
 <details><summary>README 발췌</summary>
 
 Typed, provider-neutral risk assessments for conversational applications.
-
-</details>
-
-### sunjongos/jev-typesafe-gatekeeper
-
-<details><summary>README 발췌</summary>
-
-&gt; "만능 천재 LLM(System 2)을 부르기 전에, 1초·0.03원짜리 판단 신동 JEV(System 1)로 90%의 물량을 먼저 쳐내라!" &gt; TypeSafe AI (typesafe-sdk) × UCanLabs 90/10 Hybrid Gatekeeper Architecture 기반의 초경량·초고속 판단(Decision &amp; Classification) 전담 AI 에이전트 스킬
 
 </details>
 
@@ -15278,14 +15239,6 @@ A second version of where you already are: your real place, but playable, imagin
 
 </details>
 
-### sureshmanem/jev_vs_llm_compare
-
-<details><summary>README 발췌</summary>
-
-Question: for a structured decision made from messy text, how does TypeSafe's Jev ("System One": typed questions in, calibrated probabilities out) compare with an LLM on accuracy, costly mistakes, stability, cost and latency?
-
-</details>
-
 ### sususu98/pi-jev-navigator
 
 <details><summary>README 발췌</summary>
@@ -15299,6 +15252,14 @@ Context routing for Pi Coding Agent using TypeSafe Jev: code directories, SOP sk
 <details><summary>README 발췌</summary>
 
 Created by Diego Souza
+
+</details>
+
+### Syair/CodeWiki
+
+<details><summary>README 발췌</summary>
+
+AI-generated code changes faster than most teams can keep their documentation accurate. CodeWiki turns a local Git repository into a navigable, Notion-style wiki that explains the system rather than mirroring its folders.
 
 </details>
 
@@ -15598,14 +15559,6 @@ Laya is an open-weights (Apache-2.0) decision model. You give it a piece of text
 
 </details>
 
-### TyrusRC/haruspex
-
-<details><summary>README 발췌</summary>
-
-&gt; A small, local, calibrated decision layer for security operations. It returns typed &gt; verdicts, and it abstains when it isn't sure.
-
-</details>
-
 ### umarali/zameen-rentals
 
 <details><summary>README 발췌</summary>
@@ -15774,14 +15727,6 @@ A decision model plays games inside a world model.
 
 </details>
 
-### willirath/2026_jev-box-demo
-
-<details><summary>README 발췌</summary>
-
-- Code: - Idea: - App: , or on GEOMAR GitLab Pages at
-
-</details>
-
 ### wilyan09007/Dreaming
 
 <details><summary>README 발췌</summary>
@@ -15866,7 +15811,7 @@ Selftest-lite is a SvelteKit web app for generating and taking AI-powered multip
 
 <details><summary>README 발췌</summary>
 
-把外部监听器提交的微信消息合并成批次，用 Google Gemini Decisions 或 Jev 初筛预约、邀请、计划、截止及其更新的线索，再通过 Hermes 原生 Kanban 统一交给主助理；由主助理分类、拆分、关联已有任务并委派专业 agent。
+持续维护的产品目标和待实现需求见 微信日程记录插件需求。其中包括明确时间的日历记录条件，以及根据来源判断事件重要性、识别课程和实验室会议等必需安排的后续需求。下文说明当前实现，不代表需求已全部完成。
 
 </details>
 
@@ -16050,7 +15995,7 @@ Voice-controlled desktop automation for Windows 10/11 combining a native Rust + 
 
 <details><summary>README 발췌</summary>
 
-Zazzles is a modular security project for analyzing application code, checking deployed endpoints, and remediating findings. Code Scan is available today. Fix and Endpoint Probe are planned modules.
+Zazzles is a modular security project for analyzing application code, checking deployed endpoints, and remediating findings. Code Scan is available today. Dependency Audit, Zazzles Agent and Endpoint Probe are planned modules.
 
 </details>
 
@@ -16502,14 +16447,6 @@ A browser agent that chooses instead of generating.
 
 </details>
 
-### ddlaws0n/jevportfolio
-
-<details><summary>README 발췌</summary>
-
-A portfolio triage engine built on TypeSafe's Jev.
-
-</details>
-
 ### de-niji/jev-hermes
 
 <details><summary>README 발췌</summary>
@@ -16790,6 +16727,14 @@ A small experimental project exploring TypeSafe / Jev semantic gates and semanti
 
 </details>
 
+### hiinguyen/Friday
+
+<details><summary>README 발췌</summary>
+
+Always-on voice wake word for Linux (Hyprland/Wayland). Say "Friday" and an Iron Man style HUD takes over the focused monitor. Keep talking and the command is transcribed onto the HUD. Once you enroll your voice, commands from anyone else are ignored.
+
+</details>
+
 ### hrodic/laya-docker
 
 <details><summary>README 발췌</summary>
@@ -16875,6 +16820,14 @@ A real-time, explainable card-fraud triage engine built on TypeSafe's Jev API. S
 <details><summary>README 발췌</summary>
 
 &gt; "You ask the question. System 1 decides how to research it. System 2 verifies and synthesizes the evidence."
+
+</details>
+
+### kazuma761/Jevo-autorouting
+
+<details><summary>README 발췌</summary>
+
+&gt; New machine? Follow SETUP.md: install, ports, keys, jevo-claude, and troubleshooting, written so Claude Code can follow it step by step.
 
 </details>
 
@@ -17886,6 +17839,14 @@ Subscribe to any public Telegram channel, filter every new post with Jev (TypeSa
 
 </details>
 
+### itzmail/poc-smart-search
+
+<details><summary>README 발췌</summary>
+
+Smart Search untuk aplikasi manajemen sekolah (Pintro): mengubah pertanyaan bahasa alami pengguna menjadi aksi terstruktur berupa navigasi menu, deep-link dengan filter terisi, atau aksi cetak/unduh rapor.
+
+</details>
+
 ### ivipinmishra/decision-models-showdown
 
 <details><summary>README 발췌</summary>
@@ -18062,6 +18023,14 @@ Plugin OpenCode V2 untuk routing otomatis model OnToken berdasarkan klasifikasi 
 
 </details>
 
+### psthi/hermes-jev-routing
+
+<details><summary>README 발췌</summary>
+
+Per-turn model routing for Hermes Agent powered by TypeSafe Jev via OpenRouter.
+
+</details>
+
 ### pxp888/kev-router
 
 <details><summary>README 발췌</summary>
@@ -18126,11 +18095,27 @@ Enterprise knowledge retrieval featuring neuro-inspired memory decay and active 
 
 </details>
 
+### sjaffry/model-routing-with-adk-jev
+
+<details><summary>README 발췌</summary>
+
+Cost-aware prompt routing in Google ADK (&gt;= 2.13.0) using TypeSafe's Jev System-1 decision model (TypesafeClassifier) to dynamically route requests between fast and frontier Gemini models.
+
+</details>
+
 ### Sogrey/danmaku-workbench
 
 <details><summary>README 발췌</summary>
 
 &gt; 弹幕意图分析 + 置信度分流系统 —— 模型负责判断，程序负责分流，人员负责跟进。
+
+</details>
+
+### stilllostinla/pi-pocket-pipelines
+
+<details><summary>README 발췌</summary>
+
+A visual, durable LLM workflow editor for Pi Pocket, as a drop-in extension.
 
 </details>
 
@@ -18150,6 +18135,14 @@ A Claude Code plugin that keeps your main session on one frontier model and rout
 
 </details>
 
+### Valkea/System1Router
+
+<details><summary>README 발췌</summary>
+
+Sets the reasoning effort of every prompt you send to Claude Code or OpenCode, automatically.
+
+</details>
+
 ### wjdjdakf17/jev-vs-laya
 
 <details><summary>README 발췌</summary>
@@ -18158,11 +18151,27 @@ Jev(TypeSafe AI의 "System One Model")를 공부한 기록 — 한국어 스터�
 
 </details>
 
+### writersrinivasan/jev-thepotential
+
+<details><summary>README 발췌</summary>
+
+A colourful Next.js 16 app for learning JEV, TypeSafe AI's non-generative "System One" decision model. It covers what JEV is, how and where to implement it, the nuances to watch for, industrial use cases, and how JEV relates to LLMs (alternative vs. technique vs. token-optimisation bridge). It inclu
+
+</details>
+
 ### yuias/gmail-auto-labeling
 
 <details><summary>README 발췌</summary>
 
 Automatically labels new mail in one personal Gmail inbox. Gmail pushes change notifications through Pub/Sub to a Cloudflare Worker; a Durable Object owns the history cursor, fetches new messages, classifies them with Jev (TypeSafe's System One model), and adds up to two category labels (Receipt, Sh
+
+</details>
+
+### JacobNWolf/opencode-subagent-router
+
+<details><summary>README 발췌</summary>
+
+Adaptive, self-learning subagent routing for OpenCode V2. Simple subagent tasks run on faster, cheaper models; hard work stays on the parent — and when a cheap model struggles on a class of task, the router remembers locally and automatically steps up a rung next time.
 
 </details>
 
@@ -18187,14 +18196,6 @@ title: Saracura kind: reference area: product project: saracura collection: sara
 <details><summary>README 발췌</summary>
 
 A local, offline desktop application built using Electron, designed to automate the process of converting raw book manuscripts into multi-speaker, context-aware screenplay audiobooks. It coordinates local instances of Laya Fast Decision Engine (for sub-25ms dialogue attribution and emotional staging
-
-</details>
-
-### huyan1458/ai_co_discuss
-
-<details><summary>README 발췌</summary>
-
-One room for all your AI agents.
 
 </details>
 
@@ -18958,14 +18959,6 @@ A self-hosted email system shared by humans and AI agents. Humans read and reply
 
 </details>
 
-### athenawin00-boop/lorebook-triage
-
-<details><summary>README 발췌</summary>
-
-로어북 전체를 매번 집어넣는 대신, 매 턴마다 "지금 이 장면에 진짜 필요한 것"만 골라서 넣습니다.
-
-</details>
-
 ### AtticusG3/okx-jev-desk
 
 <details><summary>README 발췌</summary>
@@ -19566,6 +19559,14 @@ A visual, interactive demo of using Jev to assess task complexity, then applying
 
 </details>
 
+### CoresoftHQ/pi-litellm-autorouter
+
+<details><summary>README 발췌</summary>
+
+A pi extension that picks the cheapest model able to handle each prompt, automatically - in-process, no proxy required.
+
+</details>
+
 ### CoryHawkless/laya-jev-homeautomation
 
 <details><summary>README 발췌</summary>
@@ -19811,6 +19812,14 @@ By Daniel Wipert. Repository: jev.sorter.
 <details><summary>README 발췌</summary>
 
 The portable half of jev-harness, adapted for AI agents without Claude Code hooks: heuristic + Jev-backed task routing, effort-tiered subagent delegation, a dedupe ledger, schema-validated handoffs, terse STATUS reports, failure-category escalation, and a Jev-driven browser loop ported from jev-ultr
+
+</details>
+
+### DarkLvrd/model-router
+
+<details><summary>README 발췌</summary>
+
+model-router is an extension for the Pi coding agent that picks a cheaper model for small requests. Before each message runs, an LLM classifier (TypeSafe's Jev model) sizes the job. If the classifier is confident and the message makes sense on its own, the session switches to the model mapped to tha
 
 </details>
 
@@ -20110,6 +20119,14 @@ T01–T10/T05H are complete. T10 stabilization passed under feature freeze. Actu
 
 </details>
 
+### dotpopo/call-pele-answer
+
+<details><summary>README 발췌</summary>
+
+call-pele-answer 是一个给 AI 编程助手（Claude Code、Codex CLI、Cursor、OpenCode 等）用的解释技能。 你像平常一样提问，Agent 把回答写成 Markdown，技能把它逐块拆开，给每一块挑最合适的呈现方式——文字、表格、流程图、状态图、时间线、滑块、标签页、分步播放——再组合成一页离线 HTML。页面自带调色器和批注，用得越多，它越快。
+
+</details>
+
 ### dracero/videos_OKF
 
 <details><summary>README 발췌</summary>
@@ -20214,6 +20231,14 @@ Experiment code for attacks that place decision-shaping policy text in business 
 
 </details>
 
+### eddoww/cliproxyapi-combo-router
+
+<details><summary>README 발췌</summary>
+
+A CLIProxyAPI v8 plugin that adds model combos and capability-aware routing to the proxy.
+
+</details>
+
 ### Edwardlee-AI/zeabur-laya-service
 
 <details><summary>README 발췌</summary>
@@ -20294,6 +20319,14 @@ A hands-on walkthrough of Jev, TypeSafe's structured-decision model, and its Lan
 
 </details>
 
+### eordano/litellm-landing
+
+<details><summary>README 발췌</summary>
+
+A dependency-free browser test bench for an OpenAI-compatible endpoint. Each page is a single self-contained HTML file -- no build step, no framework, no bundler. Point it at any server that speaks the OpenAI API (LiteLLM, vLLM, llama.cpp, Ollama, OpenAI itself) and exercise it from the browser.
+
+</details>
+
 ### eortizs/jev-json-builder
 
 <details><summary>README 발췌</summary>
@@ -20355,6 +20388,14 @@ Typed judgments in, control flow out. A support ticket goes through two Jev call
 <details><summary>README 발췌</summary>
 
 Four skills I use when designing, reviewing or quoting AI agents, chatbots, RAG systems and automations. Each is a working checklist with sources — verified against primary sources (OWASP, the MCP specification, EU and Polish law) on 2026-10-03.
+
+</details>
+
+### exMemory/PAI_Report_public
+
+<details><summary>README 발췌</summary>
+
+Physical AI 応用1の提出用コードです。MuJoCo 上の Unitree G1 に対し、 学習済み RL 歩行ポリシーと共通キック動作を下位制御として使用し、 上位の参照ルール方策 / Gemini / Jev を比較します。 最終ルールは 60秒以内・キック回数無制限・転倒したら終了 です。
 
 </details>
 
@@ -20950,6 +20991,14 @@ Agents: read AGENTS.md and LEARNINGS.md first (what odds is, where files are, ho
 
 </details>
 
+### hank-go1/tiny-world
+
+<details><summary>README 발췌</summary>
+
+Give a world a direction and watch its residents choose what to do. Tiny World pairs an interactive simulation with structured decisions from OpenAI Decisions or TypeSafe's Jev.
+
+</details>
+
 ### hanselhansel/jev-opportunity-atlas
 
 <details><summary>README 발췌</summary>
@@ -21502,6 +21551,14 @@ A fast natural-language browser testing CLI. Playwright observes the current pag
 
 </details>
 
+### JamesLove03/cis6614
+
+<details><summary>README 발췌</summary>
+
+This project evaluates Jev as a prompt-injection detector through Python and LangChain. A, B, and C use the same sampled prompts and labels, with different ways of asking Jev to classify them. The local chatbot API demonstrates routing with canned IT/HR responses; it does not test a generative chatb
+
+</details>
+
 ### jamesyt727-boop/jw-bookmarks
 
 <details><summary>README 발췌</summary>
@@ -21915,6 +21972,14 @@ Testing whether TypeSafe's Jev can handle comments on our Swedish social media a
 <details><summary>README 발췌</summary>
 
 A proof-of-concept residential permit portal for the Moorestown Township, NJ Construction Office, built by the Moorestown AI Task Force for Township officials to review. It sits alongside the official SDL portal and doesn't replace it. Submissions here are not official permit applications.
+
+</details>
+
+### JohnsonRan/pi-cliproxyapi-provider
+
+<details><summary>README 발췌</summary>
+
+Pi provider extension that discovers models from CLIProxyAPI and registers them for use in pi. It supports catalog-driven OpenAI Fast mode and also ships a small TUI helper that shows elapsed runtime and a TPS summary after each agent turn.
 
 </details>
 
@@ -22403,6 +22468,14 @@ A Streamlit-based interface for comparing TypeSafe/Jev with OpenAI GPT-5.6 Luna 
 <details><summary>README 발췌</summary>
 
 refsure is a command-line tool plus an agent skill. Claude Code, Codex and other agents running in Orca terminals, or beside an agent-browser session, call it while they work in a browser tab. It answers the questions agents most often get wrong, or burn tokens on: which control means X, how to get 
+
+</details>
+
+### lgranie/pi-decision-provider
+
+<details><summary>README 발췌</summary>
+
+Extension that enables declaring classifier/decision models in models.json, bypassing pi 1.0's limitation where only built-in providers (TypeSafe Jev) can be used as classifiers.
 
 </details>
 
@@ -23190,6 +23263,14 @@ Have an independent model review operations before oh-my-pi executes a tool. Rec
 
 </details>
 
+### mrzturn/pi-switchman
+
+<details><summary>README 발췌</summary>
+
+pi 的上下文经济学引擎——dsh-switchman 调度理念的 pi 原生重设计。
+
+</details>
+
 ### MSFT-TKENDRICK/JEV-examples
 
 <details><summary>README 발췌</summary>
@@ -23510,6 +23591,14 @@ A cinematic 3D town where AI residents hear, question, investigate, and spread y
 
 </details>
 
+### NikitaSkripchenko/codex-update-bot
+
+<details><summary>README 발췌</summary>
+
+A Cloudflare Worker that watches configured X/Twitter accounts, classifies each new authored tweet, and sends a Telegram alert.
+
+</details>
+
 ### nikojim/jev
 
 <details><summary>README 발췌</summary>
@@ -23814,6 +23903,14 @@ Goal: ONE roughly 50-million-parameter bidirectional decision model split across
 
 </details>
 
+### patwater/blyg-caster
+
+<details><summary>README 발췌</summary>
+
+blygcaster is a fork of Blygger Studio (below) that also reads Farcaster and cross-posts to it. Everything Studio does stays as it is: publishing, subscribing, quoting, stubbing, pinning and forking. Three things are added:
+
+</details>
+
 ### PauloBTX/exemplo-hev-roteamento
 
 <details><summary>README 발췌</summary>
@@ -24003,6 +24100,14 @@ MAVI promises a 5-day placement and a 14-day risk-free trial. The trial is where
 <details><summary>README 발췌</summary>
 
 Jev Router for Windows is a graphical setup and control panel for people who want to use TypeSafe Jev with coding-agent workflows on Windows without manually editing config files, managing environment variables, or working in PowerShell.
+
+</details>
+
+### pournasserian/decision-models-vs-small-llms
+
+<details><summary>README 발췌</summary>
+
+A rerunnable comparison of the new "decision models" (Jev, Kev, Laya, Mammoth-1) with small, cheap LLMs (Claude Haiku 5.5, Gemini 3.5 Flash Lite, GPT-5.4 nano, Qwen3.6 35B-A3B, Gemma 4 26B-A4B) on six decisions an agent makes between its generative steps: routing, classification, a guardrail, an ord
 
 </details>
 
@@ -24275,6 +24380,14 @@ Batch classifier for plant operations text using Nimble via local Ollama (/v1/sy
 <details><summary>README 발췌</summary>
 
 Listen - Score - Act — collect Yelp reviews and Google News, score each item across seven typed dimensions, and route it to DISCARD, QUEUE, ANALYZE, or ESCALATE. One command, one HTTP call, one clean JSON payload.
+
+</details>
+
+### RaresKeY/jev-api
+
+<details><summary>README 발췌</summary>
+
+A Python evaluation harness for typed decisions from Jev, native llama.cpp endpoints and local specialist models. It compares model answers with frozen fixtures and original public benchmark labels, retaining validation failures and reporting per-field accuracy, exact-case accuracy and latency.
 
 </details>
 
@@ -25214,6 +25327,14 @@ Two AI classifiers. Byte-identical inputs. One answer key. Watch them fight live
 
 </details>
 
+### SoundBlaster/SwiftDecision-Examples
+
+<details><summary>README 발췌</summary>
+
+Small applications that demonstrate model decisions composed with SpecificationCore rules.
+
+</details>
+
 ### sparktype/decide
 
 <details><summary>README 발췌</summary>
@@ -25358,6 +25479,22 @@ Decode any YouTube creator's Shorts with Laya (the open-source System 1 decision
 
 </details>
 
+### suniljavadi/jev-sql-agent-router
+
+<details><summary>README 발췌</summary>
+
+A runnable SQL assistant combining an LLM proposal with TypeSafe's Jev decision model. Local mode runs without credentials or external services using deterministic mock providers and seeded SQLite data. The live adapter follows TypeSafe's documented System One API: it sends a typed Choice question a
+
+</details>
+
+### sunjongos/jev-typesafe-gatekeeper
+
+<details><summary>README 발췌</summary>
+
+&gt; "만능 천재 LLM(System 2)을 부르기 전에, 1초·0.03원짜리 판단 신동 JEV(System 1)로 90%의 물량을 먼저 쳐내라!" &gt; TypeSafe AI (typesafe-sdk) × UCanLabs 90/10 Hybrid Gatekeeper Architecture 기반의 초경량·초고속 판단(Decision &amp; Classification) 전담 AI 에이전트 스킬
+
+</details>
+
 ### sunmont/enterprise-jev-rag
 
 <details><summary>README 발췌</summary>
@@ -25459,6 +25596,14 @@ An automated, AI-driven technical screening tool built with Python and OpenRoute
 <details><summary>README 발췌</summary>
 
 Documentation: https://surak.github.io/semantic-routing-llm-plugin/
+
+</details>
+
+### sureshmanem/jev_vs_llm_compare
+
+<details><summary>README 발췌</summary>
+
+Question: for a structured decision made from messy text, how does TypeSafe's Jev ("System One": typed questions in, calibrated probabilities out) compare with an LLM on accuracy, costly mistakes, stability, cost and latency?
 
 </details>
 
@@ -25894,6 +26039,14 @@ A standalone Rust library and JSON CLI that selects a model and reasoning effort
 
 </details>
 
+### TyrusRC/haruspex
+
+<details><summary>README 발췌</summary>
+
+&gt; A small, local, calibrated decision layer for security operations. It returns typed &gt; verdicts, and it abstains when it isn't sure.
+
+</details>
+
 ### uditakankananonononono/atlas-ai
 
 <details><summary>README 발췌</summary>
@@ -26294,6 +26447,14 @@ jqlm is gojq — which is a pure-Go, bug-for-bug implementation of jq — with L
 
 </details>
 
+### willirath/2026_jev-box-demo
+
+<details><summary>README 발췌</summary>
+
+- Code: - Idea: - App: , or on GEOMAR GitLab Pages at
+
+</details>
+
 ### Wing9897/jev.tg
 
 <details><summary>README 발췌</summary>
@@ -26523,14 +26684,6 @@ A skill for Claude Code and Codex that picks the reasoning effort for each turn 
 <details><summary>README 발췌</summary>
 
 把 Mapika/decider 的 torch 引擎部署路径打成 Docker 镜像。 decider 本身是 PyPI 上的 decider-ai 发布轮子（版本由 DECIDERVERSION 钉死），基础镜像是 pytorch/pytorch:2.7.1-cuda12.6-cudnn9-runtime——torch 2.7.1 / CUDA 12.6 / cuDNN 9 / triton 3.3.1 与 Python 都来自它，本镜像自己不再装 torch。镜像不含权重。
-
-</details>
-
-### yosit/dot-pi
-
-<details><summary>README 발췌</summary>
-
-My pi setup as a pi package: a Claude-Code-style statusline, and a set of guardrails for the coding loop powered by TypeSafe Jev — a fast classifier that returns typed decisions with calibrated probabilities in ~70-500ms for a fraction of a cent.
 
 </details>
 

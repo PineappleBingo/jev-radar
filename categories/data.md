@@ -1,30 +1,30 @@
-# 🗂️ 데이터 정제·라벨링 (274)
+# 🗂️ 데이터 정제·라벨링 (277)
 
 [← README](../README.md)
 
 | 리포 | ⭐ | 🍴 | 요약 | 태그 | 최근 푸시 |
 |---|---:|---:|---|---|---|
-| [OmniJev/OneJev](https://github.com/OmniJev/OneJev) | 288 | 31 | 🚀🚀 A multimodal System One decision model that gives calibrated answers to typed questions about screens, photos, video and text in one forward pass. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +5](../README.md#legend "최근 7일 동안 별이 5개 늘었습니다") | 2026-11-27 |
+| [OmniJev/OneJev](https://github.com/OmniJev/OneJev) | 289 | 31 | 🚀🚀 A multimodal System One decision model that gives calibrated answers to typed questions about screens, photos, video and text in one forward pass. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [🔥 +5](../README.md#legend "최근 7일 동안 별이 5개 늘었습니다") | 2026-11-28 |
 | [keltokhy/jgrep](https://github.com/keltokhy/jgrep) | 141 | 6 | grep, but the pattern is a description. Filters lines by meaning with TypeSafe's Jev decision model: ~200 ms and a thousandth of a cent per line. | [✅](../README.md#legend "코드 확인: 코드에서 Jev API 호출을 찾았습니다") [`noul`](../README.md#legend "예/아니오 확률을 묻습니다") | 2026-10-17 |
 | [sileod/tasksource](https://github.com/sileod/tasksource) | 237 | 14 | Datasets collection and preprocessings framework for NLP extreme multitask learning | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-26 |
-| [JayziLi/AnimaVN](https://github.com/JayziLi/AnimaVN) | 178 | 8 | 一个AI视觉小说引擎——支持语音，立绘，bgm切换和实时cg生成。提供一种AI角色扮演的新玩法 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
+| [JayziLi/AnimaVN](https://github.com/JayziLi/AnimaVN) | 182 | 8 | 一个AI视觉小说引擎——支持语音，立绘，bgm切换和实时cg生成。提供一种AI角色扮演的新玩法 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
 | [amponce/archive-movie-browser](https://github.com/amponce/archive-movie-browser) | 160 | 43 | Internet Archive에 등록된 퍼블릭 도메인 영화를 TMDB 메타데이터와 연동해 탐색하고 가상 채널로 시청하는 웹 플레이어다.<br>Archive.org의 특정 업로드 영상이 실제 TMDB의 어떤 영화에 해당하는지 여부를 식별한다.<br>Jev로 오프라인 식별한 인덱스를 활용하며, 동기화된 가상 TV 채널, M3U 및 XMLTV 피드, MCP 서버 인터페이스를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
-| [Jigsaw-Code/sensemaking-tools](https://github.com/Jigsaw-Code/sensemaking-tools) | 120 | 41 | 구글 Jigsaw가 대규모 설문 응답과 온라인 대화 데이터를 분석해 주제 분류와 요약 통찰을 도출하도록 돕는 오픈소스 도구 모음이다.<br>수집한 자유 서술형 응답이 유효한지 모더레이션 여부를 가리고, 인용구가 논리성이나 호기심 측면에서 고품질인지 점수로 매긴다.<br>Gemini API를 이용해 주제 발견, 인용구 추출, 모의 배심원 기법 기반의 합의점 도출 및 대시보드 시각화까지 이어지는 전 과정을 파이프라인으로 구성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [AkashPriyadarshii/jev-curate](https://github.com/AkashPriyadarshii/jev-curate) | 116 | 16 | 대규모 합성 데이터와 사전 학습용 Parquet·JSONL 데이터를 Jev 모델로 빠르게 정제하는 파이프라인 도구다.<br>각 데이터 행이 루브릭에 부합하는지 여부나 추론 오류 유무를 범주 선택과 서열 점수 및 확률로 판별한다.<br>Rust 스트리밍 코어로 개발했으며 한 번의 HTTP 요청 안에서 여러 루브릭 질문을 동시에 처리해 처리 속도를 높인다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-11-27 |
+| [Jigsaw-Code/sensemaking-tools](https://github.com/Jigsaw-Code/sensemaking-tools) | 121 | 40 | 구글 Jigsaw가 대규모 설문 응답과 온라인 대화 데이터를 분석해 주제 분류와 요약 통찰을 도출하도록 돕는 오픈소스 도구 모음이다.<br>수집한 자유 서술형 응답이 유효한지 모더레이션 여부를 가리고, 인용구가 논리성이나 호기심 측면에서 고품질인지 점수로 매긴다.<br>Gemini API를 이용해 주제 발견, 인용구 추출, 모의 배심원 기법 기반의 합의점 도출 및 대시보드 시각화까지 이어지는 전 과정을 파이프라인으로 구성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
+| [AkashPriyadarshii/jev-curate](https://github.com/AkashPriyadarshii/jev-curate) | 116 | 16 | 대규모 합성 데이터와 사전 학습용 Parquet·JSONL 데이터를 Jev 모델로 빠르게 정제하는 파이프라인 도구다.<br>각 데이터 행이 루브릭에 부합하는지 여부나 추론 오류 유무를 범주 선택과 서열 점수 및 확률로 판별한다.<br>Rust 스트리밍 코어로 개발했으며 한 번의 HTTP 요청 안에서 여러 루브릭 질문을 동시에 처리해 처리 속도를 높인다. | [❌](../README.md#legend "코드에서 못 찾음: 코드 검색으로는 Jev 호출이 보이지 않습니다. 문서에서만 언급했을 수 있습니다") | 2026-11-28 |
 | [compozy/kb](https://github.com/compozy/kb) | 117 | 13 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
 | [GoBeromsu/obsidian-metadata-auto-classifier](https://github.com/GoBeromsu/obsidian-metadata-auto-classifier) | 59 | 4 | 옵시디언 노트 본문을 분석해 기존 태그와 프론트매터 속성을 자동으로 분류하고 채워주는 플러그인이다.<br>각 후보 메타데이터 값이 현재 노트 내용과 부합하는지 예/아니오 확률로 판단하게 한다.<br>일반 생성형 챗 모델 대신 결정 전용 모델 API를 써서 확신도가 높은 기존 값만 선택하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
-| [equationalapplications/curated-thoughts](https://github.com/equationalapplications/curated-thoughts) | 24 | 5 | 로컬 문서를 감시·색인해 위키 형태의 지식 베이스를 구축하는 Tauri 기반 로컬 우선 데스크톱 세컨드 브레인 앱<br>축적된 비정형 팩트 데이터를 더 빠르고 저렴하게 분류하기 위해 사실 유형(fact-typing)을 판별하도록 요청함<br>작업·에피소드·의미 기억의 3단계 구조와 사람 검토 큐를 결합했으며, Jev 엔드포인트를 전용 팩트 분류기로 옵션 지원함 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [equationalapplications/curated-thoughts](https://github.com/equationalapplications/curated-thoughts) | 24 | 5 | 로컬 문서를 감시·색인해 위키 형태의 지식 베이스를 구축하는 Tauri 기반 로컬 우선 데스크톱 세컨드 브레인 앱<br>축적된 비정형 팩트 데이터를 더 빠르고 저렴하게 분류하기 위해 사실 유형(fact-typing)을 판별하도록 요청함<br>작업·에피소드·의미 기억의 3단계 구조와 사람 검토 큐를 결합했으며, Jev 엔드포인트를 전용 팩트 분류기로 옵션 지원함 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
 | [nomanjack/smart-paste](https://github.com/nomanjack/smart-paste) | 46 | 6 | A little less copy-paste | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-19 |
 | [bskkimm/DriveSceneMiner](https://github.com/bskkimm/DriveSceneMiner) | 10 | 0 | 자율주행 연구자가 차량 주행 로그를 분석해 순간별 주행 조작을 분류하고 장면 단위로 라벨링하는 도구다.<br>차량 관측 기록을 바탕으로 각 순간의 횡방향 및 종방향 주행 조작 결정을 선택지 중에서 분류하도록 요청한다.<br>nuPlan과 Autoware 데이터를 공통 스키마로 변환해 Jev로 빠르게 일괄 분류하고 웹 뷰어로 동기화해 검토한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
 | [DreamLab-AI/ontomark-obsidian](https://github.com/DreamLab-AI/ontomark-obsidian) | 10 | 2 | 옵시디언 마크다운 노트의 프론트매터를 분석해 로컬 온톨로지 추론과 SPARQL 질의를 제공하는 플러그인이다.<br>README에 판단 지점 설명이 없다.<br>노트 변경 시 로컬 OWL 2 EL 추론 엔진이 실시간으로 계층을 파악하며 외부 모델을 연결해 본문 인용 기반의 사실 추출도 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
 | [nexibeo/jev-cookbook](https://github.com/nexibeo/jev-cookbook) | 40 | 3 | Practical, tested recipes for TypeSafe's Jev decision model on OpenRouter: support triage, database indexing, file organizing, tagging, taxonomies, dedupe, PII detection, extraction, search re-ranking and a browser agent. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
-| [dark-hxx/jev-safety-gateway](https://github.com/dark-hxx/jev-safety-gateway) | 31 | 2 | 位于 nginx 与大模型后端之间的前置过滤反向代理：逐请求提取用户输入交给 JEV 判定，有害拦截、正常透明放行 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
+| [dark-hxx/jev-safety-gateway](https://github.com/dark-hxx/jev-safety-gateway) | 32 | 3 | 位于 nginx 与大模型后端之间的前置过滤反向代理：逐请求提取用户输入交给 JEV 判定，有害拦截、正常透明放行 | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-08 |
 | [lzq-0529/jev-span](https://github.com/lzq-0529/jev-span) | 16 | 3 | 텍스트를 구두점으로 분할해 후보 구간을 만들고 Jev API에 객관식 질문을 던져 개체명 경계와 유형을 판별하는 제로샷 개체명 인식 도구다.<br>텍스트의 각 후보 구간이 지정된 개체 유형에 해당하는지 여부와 정확한 경계 및 유형을 다지선다 choice와 확률로 판단하게 한다.<br>추가 학습이나 GPU 없이 텍스트 분할과 다지선다 질문 조합만으로 개체 구간을 추출하며 결정 과정을 트리 형태로 추적할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-28 |
 | [caiweihan/jev-account-filter](https://github.com/caiweihan/jev-account-filter) | 45 | 0 | 동영상 플랫폼 기반 데이터셋 구축 과정에서 제목과 썸네일 정보만 활용해 특정 도메인 계정을 선별하는 도구다.<br>계정 메타데이터와 영상 썸네일을 바탕으로 해당 계정의 카테고리 분류와 도메인 관련성 확률을 판단하게 한다.<br>영상을 내려받거나 시청하지 않고도 계정을 분류하며, 수집 데이터와 선별 규칙을 분리해 기준을 바꿔가며 재검증할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [goodrahstar/jev-column-race](https://github.com/goodrahstar/jev-column-race) | 25 | 3 | Jev vs Gemini 3.8 Flash: labelling 1,000 app reviews, 4.1× faster and 7× cheaper | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-17 |
 | [ai4curation/jevotron](https://github.com/ai4curation/jevotron) | 13 | 2 | 구조화된 파일이나 데이터베이스 필드에 들어 있는 이상치를 감지해 검토 대상을 추려 주는 CLI 도구다.<br>각 필드 값이 안내 지침과 예시에 부합하는 정상 데이터인지 아니면 이상치인지 판별하게 한다.<br>DuckDB를 사용해 로컬에서 SQL로 결과를 필터링하며 SQLite 캐시로 이전 판단 결과를 재사용한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-11 |
 | [GoCarbonTracker/go-carbon-tracker](https://github.com/GoCarbonTracker/go-carbon-tracker) | 9 | 0 | Documentation and demos for a climate-disclosure research prototype that traces report claims to source evidence before regulatory or audit review. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
-| [RichmondAlake/llmcamp_ai_hub](https://github.com/RichmondAlake/llmcamp_ai_hub) | 6 | 2 | Hands-on agent memory notebooks and an interactive appbook for context engineering. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
+| [RichmondAlake/llmcamp_ai_hub](https://github.com/RichmondAlake/llmcamp_ai_hub) | 6 | 2 | Hands-on agent memory notebooks and an interactive appbook for context engineering. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [anatems1/TopicJev](https://github.com/anatems1/TopicJev) | 9 | 0 | 기존 토픽 모델이 군집화한 문서가 해당 주제 설명에 실제로 부합하는지 검증하고 이상치를 걸러내는 라이브러리다.<br>문서가 특정 토픽 키워드나 설명 문장을 지지하는지 판별해 해당 주제로 확정할지 기타 항목으로 제외할지 결정한다.<br>제로샷 함의 모델과 토큰 압축 모듈을 결합해 대형 언어 모델 호출 비용 없이 로컬 환경에서도 가볍게 작동한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-06 |
 | [kraayenjon/jev-linkedin-saved-classifier](https://github.com/kraayenjon/jev-linkedin-saved-classifier) | 9 | 0 | 로그인된 크롬에서 링크드인 저장 글을 긁어와 지정한 범주로 분류하고 검색 가능한 대시보드로 만들어 주는 도구다.<br>수집한 링크드인 저장 게시물이 사용자가 정의한 카테고리 목록 중 어디에 속하는지 단일 선택으로 분류하게 한다.<br>별도 헤드리스 브라우저 대신 실행 중인 크롬 세션에 직접 연결하고 불규칙한 스크롤과 대기 시간을 넣어 계정 제재 위험을 낮췄다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [peterrauscher/BookmarX](https://github.com/peterrauscher/BookmarX) | 3 | 0 | X(트위터) 북마크를 스캔해 사용자가 만들어 둔 기존 폴더로 자동 분류하고 정리하도록 돕는 크롬 확장 프로그램이다.<br>북마크 본문과 작성자 정보를 바탕으로 사용자의 기존 X 폴더 목록 중 어느 폴더에 넣는 것이 적절한지 판단하게 한다.<br>별도 백엔드 서버 없이 브라우저 로컬에서 동작하며 신뢰도 기준에 미달한 분류 추천은 즉시 반영하지 않고 검토 항목에 남겨 둔다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-20 |
@@ -41,12 +41,13 @@
 | [DreamBlooms/Jev-AutoYOLO](https://github.com/DreamBlooms/Jev-AutoYOLO) | 3 | 0 | Images or videos in → YOLO model out / 图片视频扔进去 → YOLO 模型训出来 \| A one-key integrated pipeline for the automated labelling and training of YOLO, based on the capabilities of Jev bBox. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [one-zero-eight/hackathon-innoglobalhack-avito](https://github.com/one-zero-eight/hackathon-innoglobalhack-avito) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [pasangimhana/fly-x-jev](https://github.com/pasangimhana/fly-x-jev) | 7 | 2 | Pavlovian conditioning on the MaleCNS fruit fly connectome, with TypeSafe's Jev picking which descending neuron fires | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
+| [GXG-CS/BLADE](https://github.com/GXG-CS/BLADE) | 6 | 0 | BLADE: Blame Localization via Audited Dependency Evidence | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [hemanth/nullspan](https://github.com/hemanth/nullspan) | 1 | 0 | 텍스트에서 생성 토큰 없이 글자 오프셋 기반으로 정형 데이터를 추출하고 타입 기반 판단을 내리는 엔진이다.<br>추출한 수치의 수학적 정합성을 noul로 검증하고 후속 처리 동작을 choice로 고르며 위험 수준을 score로 평가한다.<br>텍스트를 직접 생성하지 않고 오프셋 위치와 결측 확률인 p_null을 계산해 환각과 프롬프트 주입을 줄인다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [riurretx/arxiv-knowledge-graph](https://github.com/riurretx/arxiv-knowledge-graph) | 1 | 0 | arXiv 논문을 수집해 지식 그래프로 구축하고 웹 브라우저에서 탐색하게 돕는 데이터 파이프라인이다.<br>수집한 논문이 대상 연구 주제에 맞는지 평가해 승인 확률이 90% 이상인지 판별한다.<br>JEV로 관련 논문을 먼저 걸러내어 후속 GPT 호출 비용과 Neo4j 무료 티어의 저장 한도를 아낀다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-18 |
+| [TheHazeEffect/jev-world-map](https://github.com/TheHazeEffect/jev-world-map) | 1 | 0 | 국가에 관한 질문을 입력하면 Jev 모델로 전 세계 193개국에 대한 참·거짓 확률을 계산해 D3 지도 위에 시각화하는 데모 웹 애플리케이션이다.<br>각 국가의 통계 데이터에 기반해 사용자가 제시한 조건 문장이 해당 국가에 맞는지 여부를 noul 확률값으로 묻는다.<br>193개국 데이터와 개별 질문을 단일 Jev 요청에 담아 평가하고, NDJSON 스트리밍으로 브라우저 지도에 결과를 점진적으로 반영한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
 | [arnodjiang/Vision-JEV](https://github.com/arnodjiang/Vision-JEV) | 6 | 1 | General Vision QA By JEV | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-26 |
 | [parth-kp/spendflow](https://github.com/parth-kp/spendflow) | 2 | 0 | SpendFlow: Multi-tenant procure-to-pay app (Rails 8 API + React/TS) with AASM-based multi-level approvals, Pundit RBAC, 3-way invoice matching, and LLM-powered invoice extraction and PO matching via Sidekiq jobs. It includes an audit trail, query tuning with measured 39% latency gains, RSpec tests and Docker deployment. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [FogMoe/necro](https://github.com/FogMoe/necro) | 5 | 0 | Abandoned Qwen3.5-0.8B LoRA fine-tuning experiments for Jev-like typed judgments, with datasets, adapters, evaluations, and a full retrospective. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
-| [GXG-CS/BLADE](https://github.com/GXG-CS/BLADE) | 5 | 0 | BLADE: Blame Localization via Audited Dependency Evidence | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-13 |
 | [1jehuang/jev-pr-labeler](https://github.com/1jehuang/jev-pr-labeler) | 5 | 1 | Semantic GitHub PR labels using Jev's typed decisions, with conceptual scope instead of line counts | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-19 |
 | [halfspin-qc/jev-reviews](https://github.com/halfspin-qc/jev-reviews) | 2 | 0 | 구글 지도 식당 리뷰를 수집해 감성과 항목별 점수를 분석하고 보여주는 웹 애플리케이션이다.<br>리뷰 감성을 choice로 분류하고 음식·서비스 등 5개 항목을 score로 매기며 추천이나 불만 여부를 noul 확률로 판별한다.<br>일반 생성형 언어모델 대신 TypeSafe Jev API를 써서 토큰 비용과 추론 지연 시간을 줄이도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-22 |
 | [iamjonatha/jev-book-tags](https://github.com/iamjonatha/jev-book-tags) | 2 | 0 | 전자책 관리 도구 calibre에서 TypeSafe JEV를 이용해 도서의 주제와 장르 태그를 추천받고 검토하는 플러그인이다.<br>도서 메타데이터와 본문 발췌문을 바탕으로 책이 설정된 범주나 장르 태그에 해당하는지 분류하게 한다.<br>범주별 확률 임계값을 지정해 신뢰도가 높은 태그만 거르고 메타데이터에 적용하기 전에 결과를 직접 검토할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-01 |
@@ -57,19 +58,18 @@
 | [alperiox/audio-jevlike](https://github.com/alperiox/audio-jevlike) | 3 | 0 | Prosodia: an audio-native Jev-shaped decision model — typed calibrated decisions from speech, no ASR | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
 | [deeplearningguy/doubtbench](https://github.com/deeplearningguy/doubtbench) | 3 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [sliday/jev-chess-algo](https://github.com/sliday/jev-chess-algo) | 3 | 1 | How jevchess.com asks JEV for a chess move: every legal move as the options of one typed Choice question, plus the hanging-piece check that describes them. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-21 |
-| [aAnish07/google-photos-cleanup](https://github.com/aAnish07/google-photos-cleanup) | 0 | 0 | 구글 드라이브 속 사진을 스캔해 자동 분류하고 불필요한 사진을 웹 화면에서 골라 휴지통으로 일괄 이동시키는 도구다.<br>각 사진에 대해 photo_type, keep_signal, has_text, quality_signal이라는 네 가지 choice 질문을 던져 분류한다.<br>영구 삭제 대신 30일 복구가 가능한 휴지통 이동 방식을 택하고 오프라인 테스트용 StubClassifier를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [aAnish07/google-photos-cleanup](https://github.com/aAnish07/google-photos-cleanup) | 0 | 0 | 구글 드라이브 속 사진을 스캔해 자동 분류하고 불필요한 사진을 웹 화면에서 골라 휴지통으로 일괄 이동시키는 도구다.<br>각 사진에 대해 photo_type, keep_signal, has_text, quality_signal이라는 네 가지 choice 질문을 던져 분류한다.<br>영구 삭제 대신 30일 복구가 가능한 휴지통 이동 방식을 택하고 오프라인 테스트용 StubClassifier를 지원한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [AlexisLeite/MTGenAI](https://github.com/AlexisLeite/MTGenAI) | 0 | 0 | Excel 파일에 정리된 논문 제목과 초록을 읽어 TypeSafe Jev API로 체계적 문헌 검토 포함 여부를 분류하는 TypeScript 스크립트다.<br>논문의 제목과 초록을 기반으로 기준을 평가해 include, maybe, exclude 중 하나를 choice 질문으로 판단시킨다.<br>로컬 엑셀 시트 연동, 자동 백업, 지문 기반 캐싱을 갖추었으며 40개 캘리브레이션 데이터로 프롬프트를 조정한 뒤 Jev 결정을 직접 기록한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-25 |
-| [AliAbdallah454/job-applier](https://github.com/AliAbdallah454/job-applier) | 0 | 0 | 구직자가 여러 채용 공고를 수집하고 분류하기 위해 쓰는 백엔드 도구다.<br>수집된 채용 공고의 연차 수준과 계약 형태, 기술 적합도와 주요 직무 구분을 판단한다.<br>Greenhouse나 Workday 등 8개 채용 플랫폼의 공고를 긁어와 DynamoDB에 적재하고 CDK 기반 ECS 파이프라인으로 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
+| [AliAbdallah454/job-applier](https://github.com/AliAbdallah454/job-applier) | 0 | 0 | 구직자가 여러 채용 공고를 수집하고 분류하기 위해 쓰는 백엔드 도구다.<br>수집된 채용 공고의 연차 수준과 계약 형태, 기술 적합도와 주요 직무 구분을 판단한다.<br>Greenhouse나 Workday 등 8개 채용 플랫폼의 공고를 긁어와 DynamoDB에 적재하고 CDK 기반 ECS 파이프라인으로 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
 | [beastyrabbit/paperless-llm](https://github.com/beastyrabbit/paperless-llm) | 0 | 0 | Paperless-ngx 문서 관리 시스템에 올라온 문서의 OCR과 메타데이터 추출을 자동화하는 Node.js 도구다.<br>문서가 사전에 정의된 닫힌 집합 메타데이터 목록 중 어디에 해당하는지 분류하도록 묻는다.<br>Mistral OCR 및 일반 LLM 추출 사이에 엄격한 검증 게이트를 두고 SQLite로 작업 이력을 추적한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-22 |
-| [dillondesilva/systemone-sample-pruning](https://github.com/dillondesilva/systemone-sample-pruning) | 0 | 0 | Alpaca 52k 데이터셋에서 생성형 모델 대신 결정 모델로 품질 점수를 매겨 학습 데이터를 선별하는 실험 도구다.<br>주어진 지시문과 입력에 대해 AI 비서의 응답이 정확도 측면에서 고품질인지 noul로 묻고 참일 확률을 받는다.<br>전체 데이터에 일괄 임계값을 두는 대신 64개씩 묶은 배치 안에서 확률 순으로 상위 k개를 골라내는 방식을 쓴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [dillondesilva/systemone-sample-pruning](https://github.com/dillondesilva/systemone-sample-pruning) | 0 | 0 | Alpaca 52k 데이터셋에서 생성형 모델 대신 결정 모델로 품질 점수를 매겨 학습 데이터를 선별하는 실험 도구다.<br>주어진 지시문과 입력에 대해 AI 비서의 응답이 정확도 측면에서 고품질인지 noul로 묻고 참일 확률을 받는다.<br>전체 데이터에 일괄 임계값을 두는 대신 64개씩 묶은 배치 안에서 확률 순으로 상위 k개를 골라내는 방식을 쓴다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [dmlab-work/module-catalog-enrich](https://github.com/dmlab-work/module-catalog-enrich) | 0 | 0 | 상품 설명 텍스트를 읽고 비어 있는 쇼핑몰 필터 속성값을 기존 옵션 목록에서 자동으로 채워주는 Magento 2 확장 모듈이다.<br>상품명과 상세 설명을 바탕으로 지정한 속성 옵션 중 어떤 값이 맞는지 choice 선택이나 Yes/No 확률로 묻는다.<br>옵션 순서를 바꾼 두 번의 질의가 임계값 이상으로 일치할 때만 값을 채택하고 사람이 거부한 값은 건드리지 않는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-03 |
 | [EziosWJ/systemone-opinion-intelligence](https://github.com/EziosWJ/systemone-opinion-intelligence) | 0 | 0 | 웨이보 댓글 데이터를 수집해 AI 분석과 인간 검토를 거쳐 보고서를 뽑는 여론 판단 데모 웹 플랫폼이다.<br>댓글의 주제 관련성, 반어법 가능성, 복핵 우선순위 같은 텍스트 특성을 noul 형태 등으로 묻도록 설계했다.<br>실제 LLM 호출 대신 MSW 메모리 모의 데이터와 TypeSafe Jev용 Noul Provider 인터페이스만 먼저 구현했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-05 |
-| [freakngenius/jev-workspace](https://github.com/freakngenius/jev-workspace) | 0 | 0 | 입력한 링크나 파일에서 항목을 수집해 TypeSafe Jev 모델로 대량 분류하고 결과를 검토하는 로컬 작업 공간이다.<br>각 항목이 결과에 포함될지 묻는 예/아니오 확률과 함께 최대 여섯 개의 세부 질문 및 페르소나별 일치 여부를 판단하게 한다.<br>사용자 컴퓨터에서 직접 실행되며 Jev가 분류한 항목 중 불확실한 결과를 Claude에 넘겨 추가 검토하도록 구성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
-| [fuselayer/xitter-dl](https://github.com/fuselayer/xitter-dl) | 0 | 0 | 브라우저 유저스크립트로 수집한 X 북마크를 로컬 SQLite에 저장하고 검색하는 데스크톱 앱이다.<br>각 북마크 게시물이 사용자가 작성한 폴더 설명 중 어느 폴더에 속하는지 선택지로 묻고 적합도를 채점한다.<br>공식 API 없이 브라우저 통신을 가로채 로컬에 저장하며 폴더 경로와 설명 문장을 기준으로 분류를 요청한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [fuselayer/xitter-dl](https://github.com/fuselayer/xitter-dl) | 0 | 0 | 브라우저 유저스크립트로 수집한 X 북마크를 로컬 SQLite에 저장하고 검색하는 데스크톱 앱이다.<br>각 북마크 게시물이 사용자가 작성한 폴더 설명 중 어느 폴더에 속하는지 선택지로 묻고 적합도를 채점한다.<br>공식 API 없이 브라우저 통신을 가로채 로컬에 저장하며 폴더 경로와 설명 문장을 기준으로 분류를 요청한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [gautam0222/JEV_DataQualityGate](https://github.com/gautam0222/JEV_DataQualityGate) | 0 | 0 | 이커머스 트랜잭션 데이터 배치를 상위 단계로 넘기기 전에 품질을 검증하고 분류하는 파이썬 파이프라인 도구다.<br>배치 요약 프로필을 바탕으로 가장 중요한 데이터 문제(Choice), 오류 격리 후 나머지 승급 가능 여부(Noul), 위험 심각도(Score)를 판단하게 한다.<br>모든 행 데이터를 API로 보내지 않고 요약 프로필만 전달하며 Jev의 판단보다 결정론적 하드 규칙이 항상 우선한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-09 |
 | [gbesse/jev-medicament-doc-shift](https://github.com/gbesse/jev-medicament-doc-shift) | 0 | 0 | 프랑스 의약품 공식 설명서와 문서의 판본 간 변경 사항을 비교해 유형별로 분류하는 라이브러리다.<br>문서 변경 내역이 안전성 변경이나 용법 변경 등 어떤 범주에 해당하는지 분류하도록 Jev에 묻는다.<br>결정론적 규칙을 먼저 적용해 불필요한 모델 호출을 막고 신뢰도가 낮으면 사람의 검토 플래그를 붙인다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [geod-dev/box-scraping](https://github.com/geod-dev/box-scraping) | 0 | 0 | 경쟁 이커머스 사이트들의 포장재 카탈로그와 가격 변동 이력을 수집하여 기준 상품과 자동으로 매칭하는 스크래퍼 시스템이다.<br>타사 상품과 기준 상품의 매칭 결과를 Jev가 검토하여 두 상품이 동일한 상품인지 판단하도록 묻는다.<br>임베딩 검색과 어휘·규격 비교를 거쳐 모호한 매칭 결과를 ai_review 작업에서 Jev에게 넘겨 자동으로 검토한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-24 |
-| [ianTPE/hn-topic-race](https://github.com/ianTPE/hn-topic-race) | 0 | 0 | 해커뉴스 게시물과 댓글에서 특정 기술 용어가 언급된 비중의 변화를 보여주는 단일 HTML 기반 바 차트 레이스 시각화 도구다.<br>README에 판단 지점 설명이 없다.<br>빌드 도구나 외부 스크립트 없이 최신 브라우저의 HTML-in-Canvas 기능을 활용해 캔버스 안에 상호작용 가능한 DOM 요소를 직접 렌더링한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [ianTPE/hn-topic-race](https://github.com/ianTPE/hn-topic-race) | 0 | 0 | 해커뉴스 게시물과 댓글에서 특정 기술 용어가 언급된 비중의 변화를 보여주는 단일 HTML 기반 바 차트 레이스 시각화 도구다.<br>README에 판단 지점 설명이 없다.<br>빌드 도구나 외부 스크립트 없이 최신 브라우저의 HTML-in-Canvas 기능을 활용해 캔버스 안에 상호작용 가능한 DOM 요소를 직접 렌더링한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [jadeforrest/jev-utilities](https://github.com/jadeforrest/jev-utilities) | 0 | 0 | TypeSafe Jev 모델을 써서 여러 데이터를 정의된 라벨로 분류하고 CLI나 라이브러리로 처리하는 도구다.<br>각 입력 데이터 상태에 대해 사용자가 지정한 질문과 라벨 목록 중 어느 쪽에 속하는지 choice 방식으로 묻는다.<br>신뢰도가 임계값 미만인 항목은 억지로 추정하지 않고 검토 플래그를 붙여 사람에게 넘기도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [lawrence3699/jev-style-2b-v4-training](https://github.com/lawrence3699/jev-style-2b-v4-training) | 0 | 0 | Jev-Style-2B-Decision-v4 모델을 학습하기 위해 여러 데이터셋을 모아 정제한 훈련 데이터셋과 학습 코드 저장소다.<br>입력된 텍스트나 이미지 데이터를 바탕으로 사전 정의된 선택지 고르기(choice), 점수 매기기(score), 예/아니오 판별(noul) 중 하나를 판단하게 한다.<br>선택지별 보정 확률을 학습시키려고 TypeSafe Jev API에서 증류한 소프트 라벨을 약 33만 건 포함한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [MaziarAshtari/TreasureHunter](https://github.com/MaziarAshtari/TreasureHunter) | 0 | 0 | X(구 트위터) 실시간 검색 결과를 수집해 무료 서버나 크레딧 같은 혜택 글만 골라 웹 화면과 텔레그램으로 알려주는 셀프호스팅 봇이다.<br>게시글 본문과 링크 정보를 전달한 뒤 해당 글이 무료 혜택이나 프로모션 정보를 안내하는지 noul(예/아니오 확률)로 판단하게 한다.<br>twscrape로 쿠키 기반 스크래핑을 수행하며 산출된 확률이 임계값을 넘을 때만 승인 상태로 분류해 실시간 알림을 보낸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
@@ -78,11 +78,10 @@
 | [ochoad24/PalmFlow](https://github.com/ochoad24/PalmFlow) | 0 | 0 | 팜유 운송 기록을 분석해 계량 오차와 사기 위험을 탐지하는 로컬 System One 기반 모니터링 데모 앱이다.<br>무게 및 시간 이상 여부, 기록 품질, 사기 위험도와 검토 우선순위를 분류와 점수 형태로 판정하게 한다.<br>수치 검증과 금융 계산은 규칙 기반 코드로 처리하고 모델은 위험도 평가와 우선순위 지정에만 활용한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-16 |
 | [ranpin/jevCabin](https://github.com/ranpin/jevCabin) | 0 | 1 | 차량 탑승자의 발화에서 탑승 인물의 이름, 신분, 좌석 위치 정보를 정형 데이터로 추출하는 차량용 어시스턴트 프로젝트다.<br>발화 속 후보 단어가 실제 탑승자 이름인지, 특정 신분이나 좌석 위치에 해당하는지를 확률과 선택지로 묻는다.<br>대형 프롬프트와 LLM 파싱 대신 경량 모델 Laya를 사용해 구조화 오류를 없애고 지연 시간을 44ms 수준으로 줄였다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [saiganesh-m/catalog_ingestion_poc](https://github.com/saiganesh-m/catalog_ingestion_poc) | 0 | 0 | 공급업체마다 헤더와 형식이 다른 엑셀 상품 목록을 단일 스키마로 매핑하고 유효성을 검사해 적재하는 파이프라인 개념 검증 프로젝트다.<br>엑셀 열이 sku나 unit_price 같은 목표 필드 중 무엇인지 choice로 고르고, 신뢰도가 낮거나 충돌하는 열의 적합 여부를 noul로 판단한다.<br>열 매핑 의미 판단은 Jev 모델에 맡기고 실제 값 검증과 확정 권한은 파이썬 코드가 엄격히 분리해 맡는다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [shantanusoam/sayonyx-tendring](https://github.com/shantanusoam/sayonyx-tendring) | 0 | 0 | 여러 공공 조달 포털의 입찰 공고와 내역서를 수집해 원장을 기록하고 품목 일치 여부를 평가하는 파이썬 엔진이다.<br>조달 공고의 품목 규격과 카탈로그 SKU가 일치하는지 여부를 결정형 판단 API나 LLM에 묻는다.<br>오프라인 결정 규칙과 Jev 및 Gemini Decision 같은 모델 판단을 연동하며 불일치나 충돌을 원장에 추적한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
+| [shantanusoam/sayonyx-tendring](https://github.com/shantanusoam/sayonyx-tendring) | 0 | 0 | 여러 공공 조달 포털의 입찰 공고와 내역서를 수집해 원장을 기록하고 품목 일치 여부를 평가하는 파이썬 엔진이다.<br>조달 공고의 품목 규격과 카탈로그 SKU가 일치하는지 여부를 결정형 판단 API나 LLM에 묻는다.<br>오프라인 결정 규칙과 Jev 및 Gemini Decision 같은 모델 판단을 연동하며 불일치나 충돌을 원장에 추적한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [taliesinb/papyrus](https://github.com/taliesinb/papyrus) | 0 | 0 | 로컬 환경에서 논문과 책 같은 문서를 정리하고 전문 검색과 MCP 서버를 제공하는 개인 서재 도구다.<br>스캔한 문서가 서재에 보관할 가치가 있는 자료인지와 문서의 종류가 무엇인지 확률로 판별한다.<br>추출 모델과 결정 모델을 분리해 로컬 LM Studio나 애플 기반 모델로 동작하도록 설계했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-02 |
 | [tedngai/entity-graph](https://github.com/tedngai/entity-graph) | 0 | 0 | 비정형 문서에서 개체와 관계를 추출해 검증하고 지식 그래프로 구축·시각화하는 도구다.<br>추출한 관계 제안이 실제 사실인지와 유사한 개체 쌍을 병합할지 분리할지 판정한다.<br>API 키가 없으면 로컬 GLiNER 모델을 쓰고 키가 있으면 Jev로 사실 판정과 개체 정렬을 처리한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [TheAngryPit/mailcrawl](https://github.com/TheAngryPit/mailcrawl) | 0 | 0 | 내보낸 지메일 데이터를 외부 네트워크 연결 없이 검색 가능한 로컬 SQLite 색인으로 아카이빙하는 도구다.<br>README에 판단 지점 설명이 없다.<br>수집 경로에서 언어 모델과 네트워크 호출을 배제하고 엄격한 로컬 파일 권한과 읽기 전용 원칙을 적용한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-01 |
-| [TheHazeEffect/jev-world-map](https://github.com/TheHazeEffect/jev-world-map) | 0 | 0 | 국가에 관한 질문을 입력하면 Jev 모델로 전 세계 193개국에 대한 참·거짓 확률을 계산해 D3 지도 위에 시각화하는 데모 웹 애플리케이션이다.<br>각 국가의 통계 데이터에 기반해 사용자가 제시한 조건 문장이 해당 국가에 맞는지 여부를 noul 확률값으로 묻는다.<br>193개국 데이터와 개별 질문을 단일 Jev 요청에 담아 평가하고, NDJSON 스트리밍으로 브라우저 지도에 결과를 점진적으로 반영한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-26 |
 | [tunacetinkaya/Jev-AI](https://github.com/tunacetinkaya/Jev-AI) | 0 | 0 | Google 설문지 응답을 실시간으로 가져와 JEV 모델로 분석한 뒤 웹 대시보드에 표시하는 교육용 데모 프로젝트다.<br>응답자의 성향 분류(choice), 교육 내 AI 수용도 점수(score), 답변 추가 검증 필요 여부(noul)를 판단한다.<br>화이트리스트 대기 없이 OpenRouter의 typesafe/jev-1.13 엔드포인트를 호출하며 FastAPI로 결과를 시각화한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
 | [Wangmingzhuang1/YH-CoralExtract](https://github.com/Wangmingzhuang1/YH-CoralExtract) | 0 | 0 | 산호 골격 지구화학 공개 데이터와 논문 부록에서 코어, 프록시, 연대 정보를 추출하고 정제하는 파이프라인이다.<br>추출한 명제나 후보 데이터가 원문 증거에 부합하는 참인지 거짓인지를 판별해 확률 형태의 신뢰도로 평가하도록 묻는다.<br>생성 모델과 판별 모델을 분리하고, 3단계 검토와 변경 불가능한 폐기 원장 기록을 통해 데이터 추적 가능성을 보장한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [Yugikira/leximeter](https://github.com/Yugikira/leximeter) | 0 | 0 | 연구자가 정성적 텍스트를 구조화된 데이터로 변환할 수 있도록 측정과 정제 파이프라인을 제공하는 파이썬 라이브러리다.<br>텍스트의 속성 점수 매기기나 라벨 분류 및 조건 필터링에서 참/거짓 판단이나 척도 평가를 묻는다.<br>GABRIEL을 리팩터링해 모델 결합을 끊고 고정 프롬프트 전두부 설계를 적용해 KV 캐시 적중률을 크게 끌어올렸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-27 |
@@ -117,7 +116,8 @@
 | [dimash-bot/decision-models-real-data](https://github.com/dimash-bot/decision-models-real-data) | 0 | 0 | Pre-registered comparison of 7 OpenRouter decision models (Jev, Liquid d1, Perplexity Decider, GPT-6 Luna, Drex Max) on 2,826 real GitHub, Firefox and CVE decisions. Author works at Nace.AI. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-06 |
 | [dracero/terreno_cultivable](https://github.com/dracero/terreno_cultivable) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-27 |
 | [DrNOFX97/SentryLens](https://github.com/DrNOFX97/SentryLens) | 0 | 0 | Dashboard de Cibersegurança ligado ao Wazuh — projeto CET | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-10 |
-| [elephant-evergreen/just-pagination](https://github.com/elephant-evergreen/just-pagination) | 0 | 0 | Turn pages in Chrome with the arrow keys. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-28 |
+| [elephant-evergreen/just-pagination](https://github.com/elephant-evergreen/just-pagination) | 0 | 0 | Turn pages in Chrome with the arrow keys. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-29 |
+| [engindenizdogu/personal-news](https://github.com/engindenizdogu/personal-news) | 0 | 0 | Personal news digest that learns what one reader finds relevant from their ratings alone (EM 626 project). Collects RSS/Atom feeds, extracts article text, enriches items with LLM-tagged entities, and builds a heterogeneous graph to compare GNN relevance models (GraphSAGE, HGT) against non-graph baselines. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [fadil013/skipper](https://github.com/fadil013/skipper) | 0 | 0 | Skips YouTube sponsors on videos nobody has labeled yet (fork of valentynkit/jev-skip) | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-15 |
 | [gbesse/jev-guardrails-fr-arena](https://github.com/gbesse/jev-guardrails-fr-arena) | 0 | 0 | Compare règles, Jev et un serveur Shieldstral sur les mêmes cas français. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
 | [gbesse/jev-qualiscope-action](https://github.com/gbesse/jev-qualiscope-action) | 0 | 0 | Transforme un signal Qualiscope en niveau d’action explicite soumis à revue humaine. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-12 |
@@ -128,14 +128,15 @@
 | [IN0977-TAES-I/jev-evaluator](https://github.com/IN0977-TAES-I/jev-evaluator) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-24 |
 | [JadFelemban4/GRAD-project](https://github.com/JadFelemban4/GRAD-project) | 0 | 0 | H/tau preview-value criterion, BSc graduation project, King Abdulaziz University. Validated B58 engine simulator, read-only OBD-II logging. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [jamiesanson/norn](https://github.com/jamiesanson/norn) | 0 | 0 | Automatically apply commit message conventions | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-08 |
-| [JosephCai-Meridian/Jev_pipeline](https://github.com/JosephCai-Meridian/Jev_pipeline) | 0 | 0 | The pipeline from data preprocessing to Jev evaluation. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
+| [jordanbmcgowen/DineScores](https://github.com/jordanbmcgowen/DineScores) | 0 | 0 | Health inspections for all | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-29 |
 | [kariato/gt-practice-repo](https://github.com/kariato/gt-practice-repo) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
+| [keshav-v9/amazon-product-trade-bot](https://github.com/keshav-v9/amazon-product-trade-bot) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-28 |
 | [KISHAN8888/browser-use-jev](https://github.com/KISHAN8888/browser-use-jev) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-07 |
 | [klpontz/daily-record](https://github.com/klpontz/daily-record) | 0 | 0 | Pulls the day's Slack and Asana activity, summarizes it through the Claude API, and writes it to a daily log. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-19 |
 | [MilviaStarlight/ypoai-collection-engine](https://github.com/MilviaStarlight/ypoai-collection-engine) | 0 | 0 | Deterministic, token-free collection lanes for the Yellow Pages of AI directory | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-17 |
 | [mperera000/building-backstory](https://github.com/mperera000/building-backstory) | 0 | 0 | Point your phone at a San Francisco building and hear its fact-checked story | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-13 |
 | [okohlbacher/prose-auto](https://github.com/okohlbacher/prose-auto) | 0 | 0 | Propose ProSE search settings from a mass spectrometry run and its study metadata | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-22 |
-| [phareim/sfl](https://github.com/phareim/sfl) | 0 | 0 | Save For  Later | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-21 |
+| [phareim/sfl](https://github.com/phareim/sfl) | 0 | 0 | Save For  Later | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-21 |
 | [professionaltarun2004/Jev-Control-Plane](https://github.com/professionaltarun2004/Jev-Control-Plane) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-04 |
 | [Shinjo009/CURA](https://github.com/Shinjo009/CURA) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") [🆕](../README.md#legend "최근 7일 안에 처음 발견했습니다") | 2026-11-23 |
 | [shiomi-toru/jev-dojo](https://github.com/shiomi-toru/jev-dojo) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-11-23 |
@@ -164,6 +165,7 @@
 | [udiram/RadKev](https://github.com/udiram/RadKev) | 1 | 0 | RadKev: an open-weight decision model for radiology. Code, results, figures and manuscript source; weights on Hugging Face. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-07 |
 | [yubow47-bot/case-citation-pipeline](https://github.com/yubow47-bot/case-citation-pipeline) | 1 | 0 | Pipeline that extracts and counts case citations from court judgments and builds an auditable citation network.  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-23 |
 | [ArmyUser/audience-reaction](https://github.com/ArmyUser/audience-reaction) | 0 | 0 | 유튜브 영상 댓글을 분석해 감정, 반응 유형, 주제별 의견을 구조화된 보고서로 정리하는 연구용 프로토타입이다.<br>개별 댓글의 감정(positive, neutral, negative), 댓글 유형, 질문·요청 여부, 대상별 감정 및 주제 분류를 묻는다.<br>단일 프롬프트 대신 분류·주제 발견·정리·할당 단계로 파이프라인을 나누고 규칙 기반 코드로 최종 수치를 집계한다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-12 |
+| [freakngenius/jev-workspace](https://github.com/freakngenius/jev-workspace) | 0 | 0 | 입력한 링크나 파일에서 항목을 수집해 TypeSafe Jev 모델로 대량 분류하고 결과를 검토하는 로컬 작업 공간이다.<br>각 항목이 결과에 포함될지 묻는 예/아니오 확률과 함께 최대 여섯 개의 세부 질문 및 페르소나별 일치 여부를 판단하게 한다.<br>사용자 컴퓨터에서 직접 실행되며 Jev가 분류한 항목 중 불확실한 결과를 Claude에 넘겨 추가 검토하도록 구성했다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [gbaeke/decision-classify](https://github.com/gbaeke/decision-classify) | 0 | 0 | Microsoft-Decision-1과 Jev 모델을 써서 대량의 문서를 정해진 유형으로 일괄 분류하고 게임 조종을 실험해보는 웹 도구다.<br>문서에서 추출한 텍스트가 사전에 정의된 문서 유형 목록 중 어디에 속하는지 choice 방식으로 묻는다.<br>MarkItDown으로 문서 텍스트를 추출해 분류하며 모델 응답 지연이 게임과 같은 실시간 제어에 미치는 한계를 아케이드 모드로 직접 비교할 수 있다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-15 |
 | [gbesse/emotion-lens-lab](https://github.com/gbesse/emotion-lens-lab) | 0 | 0 | 텍스트 자체의 표현과 등장인물의 심리, 여러 독자의 반응을 분리해 기록하고 비교하는 감정 주석 도구다.<br>주어진 본문 구절이 특정 관점에서 기쁨, 두려움, 슬픔, 분노, 중립, 혼합, 불확실 중 어느 감정에 해당하는지 choice로 묻는다.<br>텍스트 구절을 유니코드 코드 포인트 단위로 묶어 변경 시 주석을 무효화하며, 분석 결과를 옵시디언 마크다운과 SVG 곡선으로 내보낸다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-19 |
 | [gbesse/jev-air-episode-context](https://github.com/gbesse/jev-air-episode-context) | 0 | 0 | 공공 대기질 측정 데이터를 바탕으로 대기 오염 현상의 일관성을 분류해 사람이 검토하도록 돕는 Node.js 라이브러리다.<br>대기 오염 현상 데이터의 일관성 여부나 사람이 직접 재검토해야 하는 상태인지를 의미론적으로 판단한다.<br>결정론적인 수치 계산은 코드로 처리하고 모호한 해석만 모델에 맡기며 신뢰도가 낮으면 사람의 검토 플래그를 켠다. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
@@ -233,6 +235,7 @@
 | [imranrkhan13/tomorrow-family](https://github.com/imranrkhan13/tomorrow-family) | 0 | 0 | Fictional prescription-reading demo: source-linked readings with separate Jev and Lev text checks. Human review required; not medical advice. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-04 |
 | [jaltez/drosophila](https://github.com/jaltez/drosophila) | 0 | 0 | Deterministic whole-brain simulation of adult Drosophila from real connectomes (MaleCNS v1.0, FlyWire v783). Archived research snapshot — read-only, no maintenance. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-24 |
 | [Jameshskelton/Jev_analyses](https://github.com/Jameshskelton/Jev_analyses) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-05 |
+| [JosephCai-Meridian/Jev_pipeline](https://github.com/JosephCai-Meridian/Jev_pipeline) | 0 | 0 | The pipeline from data preprocessing to Jev evaluation. | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-29 |
 | [joydeep10/Landing-page-saas-homepage-optimizer-](https://github.com/joydeep10/Landing-page-saas-homepage-optimizer-) | 0 | 0 | under construction  | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-30 |
 | [kaitoy/jev-mnist](https://github.com/kaitoy/jev-mnist) | 0 | 0 | Handwritten Digit Recognition on the MNIST Dataset with Jev | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-10-18 |
 | [kangsolder001/jev-labeling](https://github.com/kangsolder001/jev-labeling) | 0 | 0 | — | [⏳](../README.md#legend "확인 대기: 아직 코드를 확인하지 않았습니다") | 2026-09-29 |
@@ -575,6 +578,14 @@ A browser demo of a small robot walking down a road, driven by wiring from the r
 
 </details>
 
+### GXG-CS/BLADE
+
+<details><summary>README 발췌</summary>
+
+Code for the paper BLADE: Auditing Information Use for Failure Attribution in LLM Multi-Agent Systems.
+
+</details>
+
 ### hemanth/nullspan
 
 <details><summary>README 발췌</summary>
@@ -588,6 +599,14 @@ Single-pass System One structured extraction, multi-numeric contract disambiguat
 <details><summary>README 발췌</summary>
 
 Grafo de conocimiento automático sobre papers de arXiv (agentes de IA, RAG, grafos de conocimiento y dinámica no lineal), con citas cruzadas y un explorador web público.
+
+</details>
+
+### TheHazeEffect/jev-world-map
+
+<details><summary>README 발췌</summary>
+
+Ask a yes/no question about every country in the world, and watch Jev answer it on a map.
 
 </details>
 
@@ -612,14 +631,6 @@ Raise it. Approve it. Order it. Receive it. Match it. Pay it. A procure-to-pay a
 <details><summary>README 발췌</summary>
 
 Necro uses Qwen3.5-0.8B to make choices, answer yes/no questions, and assign ordered scores locally. Give it context, a question, and candidate answers to get a structured result with probabilities. It scores answer labels directly, without generating an explanation or parsing generated JSON.
-
-</details>
-
-### GXG-CS/BLADE
-
-<details><summary>README 발췌</summary>
-
-Code for the paper BLADE: Auditing Information Use for Failure Attribution in LLM Multi-Agent Systems.
 
 </details>
 
@@ -739,7 +750,7 @@ Document OCR and metadata processing for Paperless-ngx 3.5.1. One Node process s
 
 <details><summary>README 발췌</summary>
 
-Data-curation experiment reproducing the AlpaGasus (Chen et al., ICLR 2024) instruction-filtering loop on Alpaca-52k, replacing generative LLM scoring (ChatGPT 0–5 ratings) with a System One decision model (noul utility probabilities via Liquid AI d1 / TypeSafe JEV) and stack-rank batch pruning.
+Data-curation experiment reproducing the AlpaGasus (Chen et al., ICLR 2024) instruction-filtering loop on Alpaca-52k, replacing generative LLM scoring (ChatGPT 0–5 ratings) with Liquid AI d1 (a 3B System One decision model) and stack-rank batch pruning.
 
 </details>
 
@@ -756,14 +767,6 @@ Data-curation experiment reproducing the AlpaGasus (Chen et al., ICLR 2024) inst
 <details><summary>README 발췌</summary>
 
 &gt; 当前设计方向：SystemOne概率判断→筛选策略→最终结果，无人工审核前置。流程、v2展示契约与客户页面已实施，静态展示数据已接入；自动筛选执行器、真实Jev与LLM仍未实现；下述原有V1交互为保留基线。
-
-</details>
-
-### freakngenius/jev-workspace
-
-<details><summary>README 발췌</summary>
-
-Give Jev a mission and some links. It gathers every item, judges each one in a fraction of a second, and shows the whole thing live: counters climbing, a tile for every item lighting up as it is judged, throughput against the rate limit, and the API bill ticking up to the fraction of a cent. When it
 
 </details>
 
@@ -900,14 +903,6 @@ Study, analyze, and visualize complex relationships between entities.
 <details><summary>README 발췌</summary>
 
 Local-first archive for mail you already exported. Pulls a local export into one searchable SQLite index, with provenance, and with no network on the read path.
-
-</details>
-
-### TheHazeEffect/jev-world-map
-
-<details><summary>README 발췌</summary>
-
-Ask a yes/no question about every country in the world, and watch Jev answer it on a map.
 
 </details>
 
@@ -1191,6 +1186,14 @@ Use ← and → in Chrome to turn pages in search results and other lists, or to
 
 </details>
 
+### engindenizdogu/personal-news
+
+<details><summary>README 발췌</summary>
+
+A personal news digest that learns what one reader finds relevant from their ratings, using graph models. Scope, pipeline and timeline: PROJECTPLAN.md.
+
+</details>
+
 ### fadil013/skipper
 
 <details><summary>README 발췌</summary>
@@ -1271,11 +1274,11 @@ In Norse mythology, the norns decide the fate of everything. This one just decid
 
 </details>
 
-### JosephCai-Meridian/Jev_pipeline
+### jordanbmcgowen/DineScores
 
 <details><summary>README 발췌</summary>
 
-Sample MP4 videos, stack RGB frames into PyTorch tensors, and classify gym exercises using TypeSafe Jev with user-defined candidate options.
+Multi-city restaurant health inspection scores with proprietary safety grading. Shows weighted scores, grade badges (A Safe, B Good, C Caution, F Avoid), infraction detection, and violation summaries for ~100 metros and eight whole states: NYC and New York State, Chicago, San Francisco, San Jose, Lo
 
 </details>
 
@@ -1284,6 +1287,14 @@ Sample MP4 videos, stack RGB frames into PyTorch tensors, and classify gym exerc
 <details><summary>README 발췌</summary>
 
 A reproducible snapshot of the labelled email dataset, JEV and Gemma notebooks, Gemini Decision 1 comparison, and calculation code from kariato/GTPracticum. The source checkout was at commit fe537a0d3a9160cc6806196659de8b0820645bb8. Completed experiment outputs that were ignored in the original repo
+
+</details>
+
+### keshav-v9/amazon-product-trade-bot
+
+<details><summary>README 발췌</summary>
+
+Does the tone of Amazon product reviews lead company fundamentals?
 
 </details>
 
@@ -1556,6 +1567,14 @@ A pipeline that finds case citations in court judgments, works out which differe
 <details><summary>README 발췌</summary>
 
 An AI-powered sentiment analysis platform built on Jev and Sonnet.
+
+</details>
+
+### freakngenius/jev-workspace
+
+<details><summary>README 발췌</summary>
+
+Give Jev a mission and some links. It gathers every item, judges each one in a fraction of a second, and shows the whole thing live: counters climbing, a tile for every item lighting up as it is judged, throughput against the rate limit, and the API bill ticking up to the fraction of a cent. When it
 
 </details>
 
@@ -2100,6 +2119,14 @@ Deterministic whole-brain simulation of adult Drosophila melanogaster, built on 
 <details><summary>README 발췌</summary>
 
 A semantic cache stores (query, response) pairs and serves a stored response when a new query looks "similar enough." Embedding similarity makes "similar enough" cheap — and wrong. This repo is the experiment behind the article in drafts/articledraft.md: it measures how often a cosine-similarity cac
+
+</details>
+
+### JosephCai-Meridian/Jev_pipeline
+
+<details><summary>README 발췌</summary>
+
+Sample MP4 videos, stack RGB frames into PyTorch tensors, and classify gym exercises using TypeSafe Jev with user-defined candidate options.
 
 </details>
 
